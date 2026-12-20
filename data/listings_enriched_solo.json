@@ -8127,9 +8127,9 @@
   "agency": "GA Realty - MELBOURNE",
   "photos": [
    "268908917/86ffd2cd98b809621a30f3be-ddfaf28a_2Dbc98_2D2886_2D5ec2_2D22c2f6ba36a7-1794873564-primary.jpg",
-   "268908926/1bb673adf325623fa59168af-7a52f694_2Ddd1c_2Da038_2Db03b_2Ddc2c8ad025f9-1794873569-primary.jpg",
    "268908918/667c7c93b7b636881046fdc9-5f84dcd0_2De9b9_2D479f_2D97c9_2D8ed9c5680bda-1794873567-primary.jpg",
-   "268908921/1386a881b0be7f0141e5769a-174a0e82_2D20fd_2Db6b4_2Da9f8_2Da6711c7225b4-1794873569-primary.jpg"
+   "269461015/e1263ea607f1bbd01e3fb05d-832c4746_2D80f9_2D2a90_2D7bc4_2D4de1430e0aaa-1797758380-primary.jpg",
+   "269461014/0d29d85f05d756da4dbbda50-7021046b_2D9df6_2D48e7_2D9a76_2Db2afd7a269de-1797758380-primary.jpg"
   ],
   "region": "South-east",
   "lga": "Monash",
@@ -51357,7 +51357,7 @@
   "pets": false,
   "lat": -37.82215,
   "lng": 145.030043,
-  "available": "20th December 2026",
+  "available": "now",
   "listed": "2026-12-16",
   "walk_score": 93,
   "transit_score": 73,
@@ -56182,127 +56182,6 @@
    "population": 22322
   },
   "first_seen": "2026-10-24"
- },
- {
-  "id": 6517703,
-  "url": "https://www.rent.com.au/property/20-47-49-robinson-rd-hawthorn-vic-3122-6517703",
-  "type": "Apartment",
-  "street": "20/47-49 Robinson Road",
-  "suburb": "Hawthorn",
-  "postcode": "3122",
-  "rent_text": "$580 Per Week Partly Furnished",
-  "rent": 580,
-  "beds": 2,
-  "baths": 1,
-  "cars": 2,
-  "pets": false,
-  "lat": -37.833072,
-  "lng": 145.041322,
-  "available": "now",
-  "listed": "2026-10-19",
-  "walk_score": 59,
-  "transit_score": 68,
-  "agency": "JWC Property Group",
-  "photos": [
-   "268357413/63be52f80a1b584619073a9e-d38b2e27-1792367369-primary.jpg",
-   "268357729/f4fb9465311556c4bec9c87e-5b2b8021-1792367561-primary.jpg",
-   "268357727/1831e0cc499b36a685d285c1-6482c428-1792367561-primary.jpg",
-   "268357734/ae38e18fb3ac8d40cade7f6f-a7f50150-1792367564-primary.jpg"
-  ],
-  "region": "East",
-  "lga": "Boroondara",
-  "cbd_km": 6.7,
-  "near": {
-   "supermarket": {
-    "m": 1032,
-    "name": "Ritchies IGA"
-   },
-   "fresh": {
-    "m": 611,
-    "name": "Il Migliore"
-   },
-   "pharmacy": {
-    "m": 556,
-    "name": "David Ford Pharmacy"
-   },
-   "gp": {
-    "m": 1398,
-    "name": ""
-   },
-   "cafe": {
-    "m": 481,
-    "name": "Choi's"
-   },
-   "park": {
-    "m": 308,
-    "name": ""
-   },
-   "gym": {
-    "m": 264,
-    "name": ""
-   },
-   "library": {
-    "m": 1274,
-    "name": "Hawthorn Community Precinct"
-   },
-   "train": {
-    "m": 1346,
-    "name": "Kooyong"
-   },
-   "tram": {
-    "m": 498,
-    "name": "Stop 35: Robinson Road"
-   },
-   "bus": {
-    "m": 410,
-    "name": "Scotch Circuit/Auburn Road"
-   },
-   "bar": {
-    "m": 523,
-    "name": "Riversdale Hotel"
-   },
-   "cinema": {
-    "m": 1652,
-    "name": "Village Rivoli"
-   }
-  },
-  "counts": {
-   "cafe": 9,
-   "bar": 1,
-   "bus": 0,
-   "tram": 4,
-   "shops": 3
-  },
-  "met": [
-   "fresh",
-   "pharmacy",
-   "cafe",
-   "park",
-   "gym",
-   "pt"
-  ],
-  "twenty": 67,
-  "transit": 60,
-  "roads": {
-   "motorway": 656,
-   "motorway_name": "CityLink",
-   "major": 383,
-   "major_name": "Riversdale Road",
-   "rail": 985
-  },
-  "quiet": 100,
-  "noise_flags": [],
-  "air": 100,
-  "air_flags": [],
-  "safety": 75,
-  "crime": {
-   "rate": 87.5,
-   "burglary": 8.8,
-   "assault": 5.9,
-   "offences": 1954,
-   "population": 22322
-  },
-  "first_seen": "2026-10-20"
  },
  {
   "id": 3862333,
@@ -77710,6 +77589,133 @@
   "first_seen": "2026-10-27"
  },
  {
+  "id": 6464243,
+  "url": "https://www.rent.com.au/property/110-120a-greville-st-prahran-vic-3181-6464243",
+  "type": "Apartment",
+  "street": "110/120A Greville Street",
+  "suburb": "Prahran",
+  "postcode": "3181",
+  "rent_text": "$495 pw",
+  "rent": 495,
+  "beds": 1,
+  "baths": 1,
+  "cars": 0,
+  "pets": false,
+  "lat": -37.849349,
+  "lng": 144.990999,
+  "available": "now",
+  "listed": "2026-12-21",
+  "walk_score": 97,
+  "transit_score": 80,
+  "agency": "TWIG Real Estate",
+  "photos": [
+   "267469031/684079b397241ee71073e2ce-29HIzR89bIKVvkdf9u2IDFoRaSXDtfXBCvNkDoTNy58-1787030589-primary.jpg",
+   "267469039/b7b1b66124cc048a5558a6ba-Zz5yZ7xJo_R7xqVQ-focnh-QYxS9jzeRZobJwDCTfiM-1787030592-primary.jpg",
+   "267469033/99eefaa617cb77be2fc34af8-DSmDaZNxSmnzuyLMM6Q1mw_0Wxnj_xS8aU8-xsWRgwc-1787030592-primary.jpg",
+   "267469038/3d0378e1f82f69961f9ed2bd-pr-4aDskijDoFIYBDhZaJBoFzse7HQTNQvBCOprxlzY-1787030592-primary.jpg"
+  ],
+  "region": "Inner city",
+  "lga": "Stonnington",
+  "cbd_km": 4.0,
+  "near": {
+   "supermarket": {
+    "m": 336,
+    "name": "Woolworths"
+   },
+   "fresh": {
+    "m": 171,
+    "name": "Wild Flour"
+   },
+   "pharmacy": {
+    "m": 354,
+    "name": "Priceline Pharmacy"
+   },
+   "gp": {
+    "m": 318,
+    "name": "High Street Medical Clinic"
+   },
+   "cafe": {
+    "m": 48,
+    "name": "Chez Mademoiselle"
+   },
+   "park": {
+    "m": 136,
+    "name": ""
+   },
+   "gym": {
+    "m": 347,
+    "name": "Revl Training"
+   },
+   "library": {
+    "m": 245,
+    "name": "Prahran Library"
+   },
+   "train": {
+    "m": 3844,
+    "name": "Ripponlea"
+   },
+   "tram": {
+    "m": 318,
+    "name": "Stop 46: Chatham Street"
+   },
+   "bus": {
+    "m": 415,
+    "name": "Prahran Market/Commercial Rd"
+   },
+   "bar": {
+    "m": 136,
+    "name": "Ladro"
+   },
+   "cinema": {
+    "m": 1057,
+    "name": "Village Cinemas"
+   }
+  },
+  "counts": {
+   "cafe": 53,
+   "bar": 22,
+   "bus": 0,
+   "tram": 18,
+   "shops": 34
+  },
+  "met": [
+   "supermarket",
+   "fresh",
+   "pharmacy",
+   "gp",
+   "cafe",
+   "park",
+   "gym",
+   "library",
+   "pt"
+  ],
+  "twenty": 100,
+  "transit": 45,
+  "roads": {
+   "motorway": 1777,
+   "motorway_name": "CityLink",
+   "major": 239,
+   "major_name": "High Street",
+   "rail": 95
+  },
+  "quiet": 75,
+  "noise_flags": [
+   "Railway line 95 m away",
+   "1 pub/bar within 150 m"
+  ],
+  "air": 100,
+  "air_flags": [],
+  "safety": 0,
+  "crime": {
+   "rate": 233.1,
+   "burglary": 20.2,
+   "assault": 17.0,
+   "offences": 2844,
+   "population": 12203
+  },
+  "first_seen": "2026-10-02"
+ },
+ {
   "id": 6489838,
   "url": "https://www.rent.com.au/property/102-15-clifton-st-prahran-vic-3181-6489838",
   "type": "Apartment",
@@ -79843,133 +79849,6 @@
    "population": 12203
   },
   "first_seen": "2026-12-08"
- },
- {
-  "id": 6464243,
-  "url": "https://www.rent.com.au/property/110-120a-greville-st-prahran-vic-3181-6464243",
-  "type": "Apartment",
-  "street": "110/120A Greville Street",
-  "suburb": "Prahran",
-  "postcode": "3181",
-  "rent_text": "$495 pw",
-  "rent": 495,
-  "beds": 1,
-  "baths": 1,
-  "cars": 0,
-  "pets": false,
-  "lat": -37.849349,
-  "lng": 144.990999,
-  "available": "now",
-  "listed": "2026-12-05",
-  "walk_score": 97,
-  "transit_score": 80,
-  "agency": "TWIG Real Estate",
-  "photos": [
-   "267469031/684079b397241ee71073e2ce-29HIzR89bIKVvkdf9u2IDFoRaSXDtfXBCvNkDoTNy58-1787030589-primary.jpg",
-   "267469039/b7b1b66124cc048a5558a6ba-Zz5yZ7xJo_R7xqVQ-focnh-QYxS9jzeRZobJwDCTfiM-1787030592-primary.jpg",
-   "267469033/99eefaa617cb77be2fc34af8-DSmDaZNxSmnzuyLMM6Q1mw_0Wxnj_xS8aU8-xsWRgwc-1787030592-primary.jpg",
-   "267469038/3d0378e1f82f69961f9ed2bd-pr-4aDskijDoFIYBDhZaJBoFzse7HQTNQvBCOprxlzY-1787030592-primary.jpg"
-  ],
-  "region": "Inner city",
-  "lga": "Stonnington",
-  "cbd_km": 4.0,
-  "near": {
-   "supermarket": {
-    "m": 336,
-    "name": "Woolworths"
-   },
-   "fresh": {
-    "m": 171,
-    "name": "Wild Flour"
-   },
-   "pharmacy": {
-    "m": 354,
-    "name": "Priceline Pharmacy"
-   },
-   "gp": {
-    "m": 318,
-    "name": "High Street Medical Clinic"
-   },
-   "cafe": {
-    "m": 48,
-    "name": "Chez Mademoiselle"
-   },
-   "park": {
-    "m": 136,
-    "name": ""
-   },
-   "gym": {
-    "m": 347,
-    "name": "Revl Training"
-   },
-   "library": {
-    "m": 245,
-    "name": "Prahran Library"
-   },
-   "train": {
-    "m": 3844,
-    "name": "Ripponlea"
-   },
-   "tram": {
-    "m": 318,
-    "name": "Stop 46: Chatham Street"
-   },
-   "bus": {
-    "m": 415,
-    "name": "Prahran Market/Commercial Rd"
-   },
-   "bar": {
-    "m": 136,
-    "name": "Ladro"
-   },
-   "cinema": {
-    "m": 1057,
-    "name": "Village Cinemas"
-   }
-  },
-  "counts": {
-   "cafe": 53,
-   "bar": 22,
-   "bus": 0,
-   "tram": 18,
-   "shops": 34
-  },
-  "met": [
-   "supermarket",
-   "fresh",
-   "pharmacy",
-   "gp",
-   "cafe",
-   "park",
-   "gym",
-   "library",
-   "pt"
-  ],
-  "twenty": 100,
-  "transit": 45,
-  "roads": {
-   "motorway": 1777,
-   "motorway_name": "CityLink",
-   "major": 239,
-   "major_name": "High Street",
-   "rail": 95
-  },
-  "quiet": 75,
-  "noise_flags": [
-   "Railway line 95 m away",
-   "1 pub/bar within 150 m"
-  ],
-  "air": 100,
-  "air_flags": [],
-  "safety": 0,
-  "crime": {
-   "rate": 233.1,
-   "burglary": 20.2,
-   "assault": 17.0,
-   "offences": 2844,
-   "population": 12203
-  },
-  "first_seen": "2026-10-02"
  },
  {
   "id": 6565300,
@@ -93521,129 +93400,6 @@
    "population": 16903
   },
   "first_seen": "2026-12-10"
- },
- {
-  "id": 6569169,
-  "url": "https://www.rent.com.au/property/g01-1-wilks-st-caulfield-north-vic-3161-6569169",
-  "type": "Apartment",
-  "street": "G01/1 Wilks Street",
-  "suburb": "Caulfield North",
-  "postcode": "3161",
-  "rent_text": "$900 pw",
-  "rent": 900,
-  "beds": 2,
-  "baths": 2,
-  "cars": 1,
-  "pets": false,
-  "lat": -37.862477,
-  "lng": 145.01418,
-  "available": "now",
-  "listed": "2026-12-09",
-  "walk_score": 70,
-  "transit_score": 72,
-  "agency": "For Sale By Owner",
-  "photos": [
-   "269301375/b0f3ccb7db21723de5ca46c8-be8e8483cb24e9a5a310586e9389a956-1796770365-primary.",
-   "269301412/2601fc12c1e91fbae0cee71d-b901c1c407ff372bce75ea575d893e2c-1796770518-primary.",
-   "269301413/c1626a927d6d95f9e6442566-8d156f64a2753d276e17d6f8896f7e3f-1796770520-primary.",
-   "269301414/e9bcfb29abee4a5a91b88827-c8e35ce529c72c335ffdb67368b6a69e-1796770520-primary."
-  ],
-  "region": "South-east",
-  "lga": "Glen Eira",
-  "cbd_km": 6.4,
-  "near": {
-   "supermarket": {
-    "m": 465,
-    "name": "Woolworths Metro"
-   },
-   "fresh": {
-    "m": 470,
-    "name": "Little Sister"
-   },
-   "pharmacy": {
-    "m": 476,
-    "name": "Your Pharmacy"
-   },
-   "gp": {
-    "m": 523,
-    "name": "East St Kilda Clinic"
-   },
-   "cafe": {
-    "m": 417,
-    "name": "Common Room Co"
-   },
-   "park": {
-    "m": 678,
-    "name": "Armadale Reserve"
-   },
-   "gym": {
-    "m": 404,
-    "name": ""
-   },
-   "library": {
-    "m": 1209,
-    "name": "German Club Tivoli"
-   },
-   "train": {
-    "m": 2901,
-    "name": "Ripponlea"
-   },
-   "tram": {
-    "m": 248,
-    "name": "Stop 40: Wattletree Road"
-   },
-   "bus": {
-    "m": 469,
-    "name": "Hughenden Rd/Orrong Rd"
-   },
-   "bar": {
-    "m": 1203,
-    "name": ""
-   },
-   "cinema": {
-    "m": 2630,
-    "name": "The Astor Theatre"
-   }
-  },
-  "counts": {
-   "cafe": 3,
-   "bar": 0,
-   "bus": 0,
-   "tram": 7,
-   "shops": 3
-  },
-  "met": [
-   "supermarket",
-   "fresh",
-   "pharmacy",
-   "gp",
-   "cafe",
-   "park",
-   "gym",
-   "pt"
-  ],
-  "twenty": 89,
-  "transit": 45,
-  "roads": {
-   "motorway": 2884,
-   "motorway_name": "Monash In - Toorak Ramp Of",
-   "major": 175,
-   "major_name": "Dandenong Road",
-   "rail": 762
-  },
-  "quiet": 100,
-  "noise_flags": [],
-  "air": 100,
-  "air_flags": [],
-  "safety": 93,
-  "crime": {
-   "rate": 56.4,
-   "burglary": 7.0,
-   "assault": 3.3,
-   "offences": 953,
-   "population": 16903
-  },
-  "first_seen": "2026-12-09"
  },
  {
   "id": 6467662,
@@ -111612,135 +111368,6 @@
   "first_seen": "2026-12-19"
  },
  {
-  "id": 2579652,
-  "url": "https://www.rent.com.au/property/411-45-victoria-pde-collingwood-vic-3066-2579652",
-  "type": "Studio",
-  "street": "411/45 Victoria Parade",
-  "suburb": "Collingwood",
-  "postcode": "3066",
-  "rent_text": "$375 pw",
-  "rent": 375,
-  "beds": 1,
-  "baths": 1,
-  "cars": 0,
-  "pets": false,
-  "lat": -37.8087,
-  "lng": 144.98413,
-  "available": "17th February 2027",
-  "listed": "2026-12-15",
-  "walk_score": 96,
-  "transit_score": 100,
-  "agency": "Student Housing Australia",
-  "photos": [
-   "269389151/fb649e2f8228d08b10e93b8d-00304550_img_15-1797290330-primary.jpg",
-   "269389344/cf2028996a121a2b4a804325-00304550_img_16-1797290497-primary.jpg",
-   "269389342/baff078a9114e310b1ca2498-00304550_img_17-1797290497-primary.jpg",
-   "269389346/e3b5004a684f109433811563-00304550_img_18-1797290498-primary.jpg"
-  ],
-  "region": "Inner city",
-  "lga": "Yarra",
-  "cbd_km": 1.8,
-  "near": {
-   "supermarket": {
-    "m": 227,
-    "name": "IGA"
-   },
-   "fresh": {
-    "m": 386,
-    "name": "Fatto A Mano"
-   },
-   "pharmacy": {
-    "m": 227,
-    "name": "Slade Pharmacy"
-   },
-   "gp": {
-    "m": 44,
-    "name": "Dr Alice Huang"
-   },
-   "cafe": {
-    "m": 65,
-    "name": "Pizza Hut"
-   },
-   "park": {
-    "m": 204,
-    "name": ""
-   },
-   "gym": {
-    "m": 246,
-    "name": "The Strong Zone"
-   },
-   "library": {
-    "m": 625,
-    "name": ""
-   },
-   "train": {
-    "m": 988,
-    "name": "North Richmond"
-   },
-   "tram": {
-    "m": 143,
-    "name": "Stop 15: Smith Street"
-   },
-   "bus": {
-    "m": 22,
-    "name": "Smith Street/Victoria Parade"
-   },
-   "bar": {
-    "m": 104,
-    "name": "Baden Powell Hotel"
-   },
-   "cinema": {
-    "m": 264,
-    "name": "Eclipse Cinema"
-   }
-  },
-  "counts": {
-   "cafe": 73,
-   "bar": 25,
-   "bus": 2,
-   "tram": 7,
-   "shops": 9
-  },
-  "met": [
-   "supermarket",
-   "fresh",
-   "pharmacy",
-   "gp",
-   "cafe",
-   "park",
-   "gym",
-   "library",
-   "pt"
-  ],
-  "twenty": 100,
-  "transit": 85,
-  "roads": {
-   "motorway": 1630,
-   "motorway_name": "Hoddle Street Offramp",
-   "major": 19,
-   "major_name": "Victoria Parade",
-   "rail": 754
-  },
-  "quiet": 65,
-  "noise_flags": [
-   "On or beside a main road (Victoria Parade, 19 m)",
-   "1 pub/bar within 150 m"
-  ],
-  "air": 75,
-  "air_flags": [
-   "Fronts a main road (Victoria Parade)"
-  ],
-  "safety": 0,
-  "crime": {
-   "rate": 290.6,
-   "burglary": 23.1,
-   "assault": 26.0,
-   "offences": 2667,
-   "population": 9179
-  },
-  "first_seen": "2026-12-16"
- },
- {
   "id": 6566662,
   "url": "https://www.rent.com.au/property/208-51-napoleon-st-collingwood-vic-3066-6566662",
   "type": "Apartment",
@@ -120281,7 +119908,7 @@
   "pets": false,
   "lat": -37.809513,
   "lng": 144.9509,
-  "available": "20th December 2026",
+  "available": "now",
   "listed": "2026-11-17",
   "walk_score": 95,
   "transit_score": 100,
@@ -127326,126 +126953,6 @@
    "major": 583,
    "major_name": "Princes Highway",
    "rail": 370
-  },
-  "quiet": 100,
-  "noise_flags": [],
-  "air": 100,
-  "air_flags": [],
-  "safety": 94,
-  "crime": {
-   "rate": 54.4,
-   "burglary": 5.1,
-   "assault": 4.9,
-   "offences": 974,
-   "population": 17909
-  },
-  "first_seen": "2026-11-10"
- },
- {
-  "id": 6537758,
-  "url": "https://www.rent.com.au/property/3-32-moonya-rd-carnegie-vic-3163-6537758",
-  "type": "Unit",
-  "street": "3/32 Moonya Road",
-  "suburb": "Carnegie",
-  "postcode": "3163",
-  "rent_text": "$550 pw",
-  "rent": 550,
-  "beds": 2,
-  "baths": 1,
-  "cars": 1,
-  "pets": false,
-  "lat": -37.896654,
-  "lng": 145.059471,
-  "available": "now",
-  "listed": "2026-11-09",
-  "walk_score": 58,
-  "transit_score": 60,
-  "agency": "G&H Property Group - Elsternwick",
-  "photos": [
-   "268777327/bffeaf59c13d48ff61bfcb28-175487661168956505-1794200167-primary.jpg",
-   "268777342/274375da4dd39cdd352da8ba-175487664679941736-1794200184-primary.jpg",
-   "268777343/58a8d6ea73fd64bd8e4f357a-175487664911729893-1794200182-primary.jpg",
-   "268777340/5bdea79986dee1cee09fdbbd-175487661623010530-1794200178-primary.jpg"
-  ],
-  "region": "South-east",
-  "lga": "Glen Eira",
-  "cbd_km": 11.9,
-  "near": {
-   "supermarket": {
-    "m": 901,
-    "name": "Pura Milk"
-   },
-   "fresh": {
-    "m": 1213,
-    "name": "Carnegie Poultry"
-   },
-   "pharmacy": {
-    "m": 1350,
-    "name": "Caremore Pharmacy Carnegie"
-   },
-   "gp": {
-    "m": 927,
-    "name": "Southern Dermatology"
-   },
-   "cafe": {
-    "m": 564,
-    "name": ""
-   },
-   "park": {
-    "m": 292,
-    "name": ""
-   },
-   "gym": {
-    "m": 181,
-    "name": ""
-   },
-   "library": {
-    "m": 794,
-    "name": ""
-   },
-   "train": {
-    "m": 2229,
-    "name": "Glen Huntly"
-   },
-   "tram": {
-    "m": 598,
-    "name": "Stop 68: Koornang Road"
-   },
-   "bus": {
-    "m": 163,
-    "name": "Warina Rd/Coorigil Rd"
-   },
-   "bar": {
-    "m": 1217,
-    "name": "Murrumbeena Wine Bar"
-   },
-   "cinema": {
-    "m": 3299,
-    "name": "Hoyts"
-   }
-  },
-  "counts": {
-   "cafe": 1,
-   "bar": 0,
-   "bus": 4,
-   "tram": 1,
-   "shops": 0
-  },
-  "met": [
-   "cafe",
-   "park",
-   "gym",
-   "library",
-   "pt"
-  ],
-  "twenty": 56,
-  "transit": 55,
-  "roads": {
-   "motorway": 2372,
-   "motorway_name": "Monash Freeway",
-   "major": 1057,
-   "major_name": "North Road",
-   "rail": 956
   },
   "quiet": 100,
   "noise_flags": [],
@@ -135282,7 +134789,7 @@
   "pets": false,
   "lat": -37.826016,
   "lng": 144.995492,
-  "available": "20th December 2026",
+  "available": "now",
   "listed": "2026-11-13",
   "walk_score": 98,
   "transit_score": 82,
@@ -139704,7 +139211,7 @@
   "pets": true,
   "lat": -37.764041,
   "lng": 144.948209,
-  "available": "now",
+  "available": "13th January 2027",
   "listed": "2026-12-19",
   "walk_score": 73,
   "transit_score": 63,
@@ -140080,7 +139587,7 @@
   "pets": false,
   "lat": -37.768044,
   "lng": 144.938407,
-  "available": "20th December 2026",
+  "available": "now",
   "listed": "2026-12-17",
   "walk_score": 46,
   "transit_score": 67,
@@ -146341,6 +145848,259 @@
    "population": 18145
   },
   "first_seen": "2026-10-29"
+ },
+ {
+  "id": 6578460,
+  "url": "https://www.rent.com.au/property/1505-139-bourke-st-melbourne-vic-3000-6578460",
+  "type": "Apartment",
+  "street": "1505/139 Bourke Street",
+  "suburb": "Melbourne",
+  "postcode": "3000",
+  "rent_text": "$600 pw",
+  "rent": 600,
+  "beds": 1,
+  "baths": 1,
+  "cars": 0,
+  "pets": false,
+  "lat": -37.812722,
+  "lng": 144.969135,
+  "available": "5th January 2027",
+  "listed": "2026-12-21",
+  "walk_score": 100,
+  "transit_score": 100,
+  "agency": "Dynamic Residential",
+  "photos": [
+   "269461471/abe856e6553e06d31d0a7113-38ccd9f6-fe56-4086-a41e-2125ec68267b-1797803127-primary.",
+   "269461472/24dde717c4758dcd1e70603c-dbca67bc-4f19-49bf-acb5-daa03cc0da2c-1797803134-primary.",
+   "269461474/650b7c1f413835ffcdb8a21e-aa294d6e-befc-f111-98e6-000d3a6a48df-1797803136-primary.",
+   "269461473/467be7b1d0ae07cb5c477c05-0cbeb766-d381-486a-bd2e-fd89188f6504-1797803135-primary."
+  ],
+  "region": "Inner city",
+  "lga": "Melbourne",
+  "cbd_km": 0.6,
+  "near": {
+   "supermarket": {
+    "m": 208,
+    "name": "Tang Asian Grocery"
+   },
+   "fresh": {
+    "m": 142,
+    "name": "Brioche By Philip"
+   },
+   "pharmacy": {
+    "m": 130,
+    "name": "Ramsay Pharmacy"
+   },
+   "gp": {
+    "m": 448,
+    "name": "Melbourne City Medical Centre"
+   },
+   "cafe": {
+    "m": 6,
+    "name": "Izakaya Hachibeh"
+   },
+   "park": {
+    "m": 176,
+    "name": ""
+   },
+   "gym": {
+    "m": 233,
+    "name": "Absolute MMA CBD"
+   },
+   "library": {
+    "m": 602,
+    "name": "State Library Victoria"
+   },
+   "train": {
+    "m": 873,
+    "name": "Flinders Street"
+   },
+   "tram": {
+    "m": 40,
+    "name": "Stop 7: Russell Street"
+   },
+   "bus": {
+    "m": 326,
+    "name": "Exhibition Street/Lonsdale Street"
+   },
+   "bar": {
+    "m": 76,
+    "name": "Welcome Stranger"
+   },
+   "cinema": {
+    "m": 221,
+    "name": "Chinatown Cinema"
+   }
+  },
+  "counts": {
+   "cafe": 462,
+   "bar": 96,
+   "bus": 1,
+   "tram": 21,
+   "shops": 46
+  },
+  "met": [
+   "supermarket",
+   "fresh",
+   "pharmacy",
+   "gp",
+   "cafe",
+   "park",
+   "gym",
+   "library",
+   "pt"
+  ],
+  "twenty": 100,
+  "transit": 85,
+  "roads": {
+   "motorway": 1338,
+   "motorway_name": "CityLink",
+   "major": 578,
+   "major_name": "Victoria Parade",
+   "rail": 310
+  },
+  "quiet": 85,
+  "noise_flags": [
+   "11 pub/bar within 150 m"
+  ],
+  "air": 100,
+  "air_flags": [],
+  "safety": 0,
+  "crime": {
+   "rate": 457.6,
+   "burglary": 21.3,
+   "assault": 43.8,
+   "offences": 25139,
+   "population": 54941
+  },
+  "first_seen": "2026-12-21"
+ },
+ {
+  "id": 6578454,
+  "url": "https://www.rent.com.au/property/3009-350-william-st-melbourne-vic-3000-6578454",
+  "type": "Apartment",
+  "street": "3009/350 William Street",
+  "suburb": "Melbourne",
+  "postcode": "3000",
+  "rent_text": "$850 pw",
+  "rent": 850,
+  "beds": 2,
+  "baths": 2,
+  "cars": 0,
+  "pets": false,
+  "lat": -37.811274,
+  "lng": 144.956473,
+  "available": "25th January 2027",
+  "listed": "2026-12-21",
+  "walk_score": 98,
+  "transit_score": 100,
+  "agency": "Dynamic Residential",
+  "photos": [
+   "269461406/8b4944671311f18f9ad02b2f-19c6c83c-56aa-f111-9b33-000d3ad1d4cb-1797801207-primary.",
+   "269461408/797c47e200f962d5f0dd7208-18c6c83c-56aa-f111-9b33-000d3ad1d4cb-1797801219-primary.",
+   "269461409/764d05ead11b363db558fb82-0990ae05-bafc-f111-98e6-000d3a6a48df-1797801220-primary.",
+   "269461407/fbdc1db73d3ab964b4254525-1ac6c83c-56aa-f111-9b33-000d3ad1d4cb-1797801219-primary."
+  ],
+  "region": "Inner city",
+  "lga": "Melbourne",
+  "cbd_km": 1.2,
+  "near": {
+   "supermarket": {
+    "m": 316,
+    "name": "Woolworths Metro"
+   },
+   "fresh": {
+    "m": 357,
+    "name": "Khao"
+   },
+   "pharmacy": {
+    "m": 42,
+    "name": "Chemist Warehouse"
+   },
+   "gp": {
+    "m": 695,
+    "name": "Premier Health Partners"
+   },
+   "cafe": {
+    "m": 88,
+    "name": "Cafenatics"
+   },
+   "park": {
+    "m": 260,
+    "name": "Flagstaff Gardens"
+   },
+   "gym": {
+    "m": 372,
+    "name": "City of Melbourne Bowls Club"
+   },
+   "library": {
+    "m": 469,
+    "name": "Law Library Victoria"
+   },
+   "train": {
+    "m": 1536,
+    "name": "Flinders Street"
+   },
+   "tram": {
+    "m": 61,
+    "name": "Stop 3: Flagstaff Station"
+   },
+   "bus": {
+    "m": 92,
+    "name": "Queen Victoria Market/A'Beckett Street"
+   },
+   "bar": {
+    "m": 18,
+    "name": "Beer, Wine and Calzone"
+   },
+   "cinema": {
+    "m": 811,
+    "name": "Hoyts Melbourne Central"
+   }
+  },
+  "counts": {
+   "cafe": 317,
+   "bar": 36,
+   "bus": 10,
+   "tram": 12,
+   "shops": 61
+  },
+  "met": [
+   "supermarket",
+   "fresh",
+   "pharmacy",
+   "gp",
+   "cafe",
+   "park",
+   "gym",
+   "library",
+   "pt"
+  ],
+  "twenty": 100,
+  "transit": 70,
+  "roads": {
+   "motorway": 1699,
+   "motorway_name": "West Gate In - Power Ramp Of",
+   "major": 249,
+   "major_name": "King Street",
+   "rail": 34
+  },
+  "quiet": 75,
+  "noise_flags": [
+   "Railway line 34 m away",
+   "1 pub/bar within 150 m"
+  ],
+  "air": 100,
+  "air_flags": [],
+  "safety": 0,
+  "crime": {
+   "rate": 457.6,
+   "burglary": 21.3,
+   "assault": 43.8,
+   "offences": 25139,
+   "population": 54941
+  },
+  "first_seen": "2026-12-21"
  },
  {
   "id": 5934130,
@@ -178577,7 +178337,7 @@
   "pets": false,
   "lat": -37.809758,
   "lng": 144.959703,
-  "available": "20th December 2026",
+  "available": "now",
   "listed": "2026-11-26",
   "walk_score": 100,
   "transit_score": 100,
@@ -180498,7 +180258,7 @@
   "pets": true,
   "lat": -37.806943,
   "lng": 144.961071,
-  "available": "20th December 2026",
+  "available": "now",
   "listed": "2026-11-25",
   "walk_score": 99,
   "transit_score": 100,
@@ -188568,7 +188328,7 @@
   "pets": false,
   "lat": -37.812222,
   "lng": 144.958171,
-  "available": "20th December 2026",
+  "available": "now",
   "listed": "2026-11-19",
   "walk_score": 99,
   "transit_score": 100,
@@ -204028,136 +203788,6 @@
   "first_seen": "2026-10-28"
  },
  {
-  "id": 6525543,
-  "url": "https://www.rent.com.au/property/409-270-king-st-melbourne-vic-3000-6525543",
-  "type": "Apartment",
-  "street": "409/270 King Street",
-  "suburb": "Melbourne",
-  "postcode": "3000",
-  "rent_text": "$700 pw",
-  "rent": 700,
-  "beds": 2,
-  "baths": 2,
-  "cars": 0,
-  "pets": false,
-  "lat": -37.813784,
-  "lng": 144.95481,
-  "available": "now",
-  "listed": "2026-10-27",
-  "walk_score": 99,
-  "transit_score": 100,
-  "agency": "Change Real Estate - Camberwell",
-  "photos": [
-   "269211949/56069ae2e8e7db2e4ec3bf8e-uploads_2F1796264658830-ay796msaonv-41b47547839bc74547bf028b8a914015_2FIMG_9378-1796264978-primary.JPG",
-   "268530034/f91f4ad650952c6f3a116445-uploads_2F1792972489183-v9p5ya1aj4l-b2d641664aafead00add824aed6d863c_2FIMG_3366-1793069535-primary.jpg",
-   "268530069/2d062748c62cc393f8acc75a-uploads_2F1792972489200-0esen9h3t0k-b2d641664aafead00add824aed6d863c_2FIMG_3373-1793069547-primary.jpg",
-   "268530067/c6b57884bffc5a5496ec17a7-uploads_2F1792972489181-qxcl3uo10wm-b2d641664aafead00add824aed6d863c_2FIMG_3364-1793069547-primary.jpg"
-  ],
-  "region": "Inner city",
-  "lga": "Melbourne",
-  "cbd_km": 1.2,
-  "near": {
-   "supermarket": {
-    "m": 359,
-    "name": "Crown Asian Supermarket"
-   },
-   "fresh": {
-    "m": 273,
-    "name": "Angliss Bake Shop"
-   },
-   "pharmacy": {
-    "m": 359,
-    "name": "Bourke Place Pharmacy"
-   },
-   "gp": {
-    "m": 425,
-    "name": "Era Health"
-   },
-   "cafe": {
-    "m": 42,
-    "name": "BBQ King"
-   },
-   "park": {
-    "m": 69,
-    "name": ""
-   },
-   "gym": {
-    "m": 355,
-    "name": ""
-   },
-   "library": {
-    "m": 352,
-    "name": "Legal Aid public law library"
-   },
-   "train": {
-    "m": 1490,
-    "name": "Flinders Street"
-   },
-   "tram": {
-    "m": 271,
-    "name": "Stop 1: Spencer Street/La Trobe Street"
-   },
-   "bus": {
-    "m": 80,
-    "name": "King Street/Lonsdale Street"
-   },
-   "bar": {
-    "m": 74,
-    "name": "The Golden Age"
-   },
-   "cinema": {
-    "m": 1118,
-    "name": "Hoyts Melbourne Central"
-   }
-  },
-  "counts": {
-   "cafe": 238,
-   "bar": 36,
-   "bus": 13,
-   "tram": 15,
-   "shops": 28
-  },
-  "met": [
-   "supermarket",
-   "fresh",
-   "pharmacy",
-   "gp",
-   "cafe",
-   "park",
-   "gym",
-   "library",
-   "pt"
-  ],
-  "twenty": 100,
-  "transit": 70,
-  "roads": {
-   "motorway": 1405,
-   "motorway_name": "Montague-West Gate In Ramp On",
-   "major": 18,
-   "major_name": "King Street",
-   "rail": 159
-  },
-  "quiet": 47,
-  "noise_flags": [
-   "On or beside a main road (King Street, 18 m)",
-   "Railway line 159 m away",
-   "3 pub/bar within 150 m"
-  ],
-  "air": 75,
-  "air_flags": [
-   "Fronts a main road (King Street)"
-  ],
-  "safety": 0,
-  "crime": {
-   "rate": 457.6,
-   "burglary": 21.3,
-   "assault": 43.8,
-   "offences": 25139,
-   "population": 54941
-  },
-  "first_seen": "2026-10-28"
- },
- {
   "id": 5615746,
   "url": "https://www.rent.com.au/property/2105-119-abeckett-st-melbourne-vic-3000-5615746",
   "type": "Apartment",
@@ -213118,136 +212748,6 @@
    "population": 54941
   },
   "first_seen": "2026-09-10"
- },
- {
-  "id": 6484952,
-  "url": "https://www.rent.com.au/property/4307-560-lonsdale-st-melbourne-vic-3000-6484952",
-  "type": "Apartment",
-  "street": "4307/560 Lonsdale Street",
-  "suburb": "Melbourne",
-  "postcode": "3000",
-  "rent_text": "$800 pw",
-  "rent": 800,
-  "beds": 2,
-  "baths": 2,
-  "cars": 0,
-  "pets": false,
-  "lat": -37.813969,
-  "lng": 144.955653,
-  "available": "now",
-  "listed": "2026-09-10",
-  "walk_score": 98,
-  "transit_score": 100,
-  "agency": "MICM",
-  "photos": [
-   "269073299/f3529224a3f203d6da10f0f5-01949353_img_01-1795592095-primary.jpg",
-   "269073305/0ae8b7bb5d48e35685987d48-01949353_img_02-1795592142-primary.jpg",
-   "269073304/71922a4b0992d8bdec4f2a25-01949353_img_03-1795592141-primary.jpg",
-   "269073306/78160fa5716f74dd933bec1e-01949353_img_04-1795592142-primary.jpg"
-  ],
-  "region": "Inner city",
-  "lga": "Melbourne",
-  "cbd_km": 1.1,
-  "near": {
-   "supermarket": {
-    "m": 442,
-    "name": "Crown Asian Supermarket"
-   },
-   "fresh": {
-    "m": 280,
-    "name": "Amie's"
-   },
-   "pharmacy": {
-    "m": 305,
-    "name": "Bourke Place Pharmacy"
-   },
-   "gp": {
-    "m": 353,
-    "name": "Era Health"
-   },
-   "cafe": {
-    "m": 34,
-    "name": ""
-   },
-   "park": {
-    "m": 45,
-    "name": ""
-   },
-   "gym": {
-    "m": 370,
-    "name": ""
-   },
-   "library": {
-    "m": 273,
-    "name": "Legal Aid public law library"
-   },
-   "train": {
-    "m": 1392,
-    "name": "Flinders Street"
-   },
-   "tram": {
-    "m": 247,
-    "name": "Stop 7: Flagstaff Station"
-   },
-   "bus": {
-    "m": 52,
-    "name": "King Street/Lonsdale Street"
-   },
-   "bar": {
-    "m": 50,
-    "name": ""
-   },
-   "cinema": {
-    "m": 1048,
-    "name": "Hoyts Melbourne Central"
-   }
-  },
-  "counts": {
-   "cafe": 280,
-   "bar": 45,
-   "bus": 5,
-   "tram": 18,
-   "shops": 30
-  },
-  "met": [
-   "supermarket",
-   "fresh",
-   "pharmacy",
-   "gp",
-   "cafe",
-   "park",
-   "gym",
-   "library",
-   "pt"
-  ],
-  "twenty": 100,
-  "transit": 70,
-  "roads": {
-   "motorway": 1419,
-   "motorway_name": "Montague-West Gate In Ramp On",
-   "major": 81,
-   "major_name": "King Street",
-   "rail": 203
-  },
-  "quiet": 62,
-  "noise_flags": [
-   "Main road 81 m away (King Street)",
-   "Railway line 203 m away",
-   "5 pub/bar within 150 m"
-  ],
-  "air": 88,
-  "air_flags": [
-   "Main road 81 m away (King Street)"
-  ],
-  "safety": 0,
-  "crime": {
-   "rate": 457.6,
-   "burglary": 21.3,
-   "assault": 43.8,
-   "offences": 25139,
-   "population": 54941
-  },
-  "first_seen": "2026-10-16"
  },
  {
   "id": 6484601,
@@ -223372,132 +222872,6 @@
   "first_seen": "2026-11-27"
  },
  {
-  "id": 6566807,
-  "url": "https://www.rent.com.au/property/4-24-loch-st-st-kilda-west-vic-3182-6566807",
-  "type": "Apartment",
-  "street": "4/24 Loch Street",
-  "suburb": "St Kilda West",
-  "postcode": "3182",
-  "rent_text": "$420 pw",
-  "rent": 420,
-  "beds": 1,
-  "baths": 1,
-  "cars": 1,
-  "pets": false,
-  "lat": -37.858107,
-  "lng": 144.973768,
-  "available": "now",
-  "listed": "2026-12-07",
-  "walk_score": 87,
-  "transit_score": 76,
-  "agency": "Biggin & Scott - St Kilda / Elwood",
-  "photos": [
-   "269262851/13d709830e8092ddf72b5723-dd903244-1796611048-primary.jpg",
-   "269262855/aae6077f148f099fb20d55e4-bdaafb22-1796611049-primary.jpg",
-   "269262853/3bd9bdc14d83c3b53e01e45b-10011750-1796611049-primary.jpg",
-   "269262854/136985fd10670d8f832630fe-f89432bd-1796611049-primary.jpg"
-  ],
-  "region": "Inner city",
-  "lga": "Port Phillip",
-  "cbd_km": 4.4,
-  "near": {
-   "supermarket": {
-    "m": 483,
-    "name": "Woolworths Metro"
-   },
-   "fresh": {
-    "m": 1130,
-    "name": "St Kilda Esplanade Market"
-   },
-   "pharmacy": {
-    "m": 470,
-    "name": "PharmaSave"
-   },
-   "gp": {
-    "m": 1513,
-    "name": "Health 104"
-   },
-   "cafe": {
-    "m": 333,
-    "name": "Cowderoy's Dairy"
-   },
-   "park": {
-    "m": 310,
-    "name": "Jacoby Reserve"
-   },
-   "gym": {
-    "m": 492,
-    "name": "St Kilda Sports Club"
-   },
-   "library": {
-    "m": 464,
-    "name": "Victorian Pride Centre"
-   },
-   "train": {
-    "m": 3540,
-    "name": "Ripponlea"
-   },
-   "tram": {
-    "m": 215,
-    "name": "Stop 142: Mary Street"
-   },
-   "bus": {
-    "m": 181,
-    "name": "Mary Street/Park Street"
-   },
-   "bar": {
-    "m": 381,
-    "name": "Beaconsfield Hotel"
-   },
-   "cinema": {
-    "m": 556,
-    "name": "Palace George"
-   }
-  },
-  "counts": {
-   "cafe": 28,
-   "bar": 13,
-   "bus": 3,
-   "tram": 11,
-   "shops": 3
-  },
-  "met": [
-   "supermarket",
-   "pharmacy",
-   "cafe",
-   "park",
-   "gym",
-   "library",
-   "pt"
-  ],
-  "twenty": 78,
-  "transit": 55,
-  "roads": {
-   "motorway": 3236,
-   "motorway_name": "CityLink",
-   "major": 109,
-   "major_name": "Canterbury Road",
-   "rail": 1502
-  },
-  "quiet": 85,
-  "noise_flags": [
-   "Main road 109 m away (Canterbury Road)"
-  ],
-  "air": 88,
-  "air_flags": [
-   "Main road 109 m away (Canterbury Road)"
-  ],
-  "safety": 76,
-  "crime": {
-   "rate": 84.7,
-   "burglary": 6.4,
-   "assault": 2.7,
-   "offences": 250,
-   "population": 2951
-  },
-  "first_seen": "2026-12-08"
- },
- {
   "id": 6563042,
   "url": "https://www.rent.com.au/property/313-363-beaconsfield-pde-st-kilda-west-vic-3182-6563042",
   "type": "Apartment",
@@ -230387,6 +229761,137 @@
   "first_seen": "2026-12-10"
  },
  {
+  "id": 6467878,
+  "url": "https://www.rent.com.au/property/1512-283-city-rd-southbank-vic-3006-6467878",
+  "type": "Apartment",
+  "street": "1512/283 City Road",
+  "suburb": "Southbank",
+  "postcode": "3006",
+  "rent_text": "$550 pw",
+  "rent": 550,
+  "beds": 1,
+  "baths": 1,
+  "cars": 0,
+  "pets": false,
+  "lat": -37.827144,
+  "lng": 144.959049,
+  "available": "now",
+  "listed": "2026-12-21",
+  "walk_score": 99,
+  "transit_score": 100,
+  "agency": "TWIG Real Estate",
+  "photos": [
+   "267528736/64e91a8052cff2b5a8d8e544-hwXMlyp-YoXELbtEtwlB4qp7MkNSn5igNrUmyeDpCvA-1787291749-primary.jpg",
+   "267528737/a0b5c19eef86afabd5f509b0-qOeQGo7KLIZMYFyscIkyp4JHAP4ALnwxSFz3bhSHtGE-1787291753-primary.jpg",
+   "267528738/572bec19905072e321c7e578--0FOCkmvKl1WQaR6tx84ZgWPS4KpPpcmlyosTJzNyUs-1787291753-primary.jpg",
+   "267528739/8465ded30651c5988362162b-ZJZOeSQ36HctUOq-VlL-2eZyLydTNBBRZGPVRYw6_2k-1787291753-primary.jpg"
+  ],
+  "region": "Inner city",
+  "lga": "Melbourne",
+  "cbd_km": 1.2,
+  "near": {
+   "supermarket": {
+    "m": 52,
+    "name": "Woolworths Metro"
+   },
+   "fresh": {
+    "m": 795,
+    "name": "South Melbourne Market"
+   },
+   "pharmacy": {
+    "m": 554,
+    "name": "Amcal"
+   },
+   "gp": {
+    "m": 396,
+    "name": "Capstone Medical Centre Southbank"
+   },
+   "cafe": {
+    "m": 6,
+    "name": "A Treat Of France"
+   },
+   "park": {
+    "m": 321,
+    "name": "Boyd Community Park"
+   },
+   "gym": {
+    "m": 316,
+    "name": "Melbourne Altitude Training"
+   },
+   "library": {
+    "m": 320,
+    "name": "Boyd Community Hub"
+   },
+   "train": {
+    "m": 1514,
+    "name": "Flinders Street"
+   },
+   "tram": {
+    "m": 132,
+    "name": "Stop 126: City Road"
+   },
+   "bus": {
+    "m": 146,
+    "name": "City Road/Queens Bridge Street"
+   },
+   "bar": {
+    "m": 60,
+    "name": "Industry Bar Southbank"
+   },
+   "cinema": {
+    "m": 439,
+    "name": "Village Cinemas Crown"
+   }
+  },
+  "counts": {
+   "cafe": 64,
+   "bar": 12,
+   "bus": 4,
+   "tram": 10,
+   "shops": 10
+  },
+  "met": [
+   "supermarket",
+   "fresh",
+   "pharmacy",
+   "gp",
+   "cafe",
+   "park",
+   "gym",
+   "library",
+   "pt"
+  ],
+  "twenty": 100,
+  "transit": 70,
+  "roads": {
+   "motorway": 105,
+   "motorway_name": "West Gate In-Kings Ramp Of",
+   "major": 23,
+   "major_name": "City Road",
+   "rail": 666
+  },
+  "quiet": 35,
+  "noise_flags": [
+   "Freeway 105 m away (West Gate In-Kings Ramp Of)",
+   "On or beside a main road (City Road, 23 m)",
+   "2 pub/bar within 150 m"
+  ],
+  "air": 35,
+  "air_flags": [
+   "Within 150 m of a freeway (West Gate In-Kings Ramp Of)",
+   "Fronts a main road (City Road)"
+  ],
+  "safety": 8,
+  "crime": {
+   "rate": 203.8,
+   "burglary": 9.9,
+   "assault": 15.9,
+   "offences": 4612,
+   "population": 22631
+  },
+  "first_seen": "2026-10-02"
+ },
+ {
   "id": 6578286,
   "url": "https://www.rent.com.au/property/6610-70-southbank-bvd-southbank-vic-3006-6578286",
   "type": "Apartment",
@@ -232219,7 +231724,7 @@
   "pets": false,
   "lat": -37.827805,
   "lng": 144.958457,
-  "available": "20th December 2026",
+  "available": "now",
   "listed": "2026-12-17",
   "walk_score": 95,
   "transit_score": 100,
@@ -240755,137 +240260,6 @@
    "population": 22631
   },
   "first_seen": "2026-12-08"
- },
- {
-  "id": 6467878,
-  "url": "https://www.rent.com.au/property/1512-283-city-rd-southbank-vic-3006-6467878",
-  "type": "Apartment",
-  "street": "1512/283 City Road",
-  "suburb": "Southbank",
-  "postcode": "3006",
-  "rent_text": "$550 pw",
-  "rent": 550,
-  "beds": 1,
-  "baths": 1,
-  "cars": 0,
-  "pets": false,
-  "lat": -37.827144,
-  "lng": 144.959049,
-  "available": "now",
-  "listed": "2026-12-05",
-  "walk_score": 99,
-  "transit_score": 100,
-  "agency": "TWIG Real Estate",
-  "photos": [
-   "267528736/64e91a8052cff2b5a8d8e544-hwXMlyp-YoXELbtEtwlB4qp7MkNSn5igNrUmyeDpCvA-1787291749-primary.jpg",
-   "267528737/a0b5c19eef86afabd5f509b0-qOeQGo7KLIZMYFyscIkyp4JHAP4ALnwxSFz3bhSHtGE-1787291753-primary.jpg",
-   "267528738/572bec19905072e321c7e578--0FOCkmvKl1WQaR6tx84ZgWPS4KpPpcmlyosTJzNyUs-1787291753-primary.jpg",
-   "267528739/8465ded30651c5988362162b-ZJZOeSQ36HctUOq-VlL-2eZyLydTNBBRZGPVRYw6_2k-1787291753-primary.jpg"
-  ],
-  "region": "Inner city",
-  "lga": "Melbourne",
-  "cbd_km": 1.2,
-  "near": {
-   "supermarket": {
-    "m": 52,
-    "name": "Woolworths Metro"
-   },
-   "fresh": {
-    "m": 795,
-    "name": "South Melbourne Market"
-   },
-   "pharmacy": {
-    "m": 554,
-    "name": "Amcal"
-   },
-   "gp": {
-    "m": 396,
-    "name": "Capstone Medical Centre Southbank"
-   },
-   "cafe": {
-    "m": 6,
-    "name": "A Treat Of France"
-   },
-   "park": {
-    "m": 321,
-    "name": "Boyd Community Park"
-   },
-   "gym": {
-    "m": 316,
-    "name": "Melbourne Altitude Training"
-   },
-   "library": {
-    "m": 320,
-    "name": "Boyd Community Hub"
-   },
-   "train": {
-    "m": 1514,
-    "name": "Flinders Street"
-   },
-   "tram": {
-    "m": 132,
-    "name": "Stop 126: City Road"
-   },
-   "bus": {
-    "m": 146,
-    "name": "City Road/Queens Bridge Street"
-   },
-   "bar": {
-    "m": 60,
-    "name": "Industry Bar Southbank"
-   },
-   "cinema": {
-    "m": 439,
-    "name": "Village Cinemas Crown"
-   }
-  },
-  "counts": {
-   "cafe": 64,
-   "bar": 12,
-   "bus": 4,
-   "tram": 10,
-   "shops": 10
-  },
-  "met": [
-   "supermarket",
-   "fresh",
-   "pharmacy",
-   "gp",
-   "cafe",
-   "park",
-   "gym",
-   "library",
-   "pt"
-  ],
-  "twenty": 100,
-  "transit": 70,
-  "roads": {
-   "motorway": 105,
-   "motorway_name": "West Gate In-Kings Ramp Of",
-   "major": 23,
-   "major_name": "City Road",
-   "rail": 666
-  },
-  "quiet": 35,
-  "noise_flags": [
-   "Freeway 105 m away (West Gate In-Kings Ramp Of)",
-   "On or beside a main road (City Road, 23 m)",
-   "2 pub/bar within 150 m"
-  ],
-  "air": 35,
-  "air_flags": [
-   "Within 150 m of a freeway (West Gate In-Kings Ramp Of)",
-   "Fronts a main road (City Road)"
-  ],
-  "safety": 8,
-  "crime": {
-   "rate": 203.8,
-   "burglary": 9.9,
-   "assault": 15.9,
-   "offences": 4612,
-   "population": 22631
-  },
-  "first_seen": "2026-10-02"
  },
  {
   "id": 6565819,
@@ -274730,7 +274104,7 @@
   "pets": false,
   "lat": -37.743623,
   "lng": 144.907453,
-  "available": "20th December 2026",
+  "available": "now",
   "listed": "2026-12-07",
   "walk_score": 85,
   "transit_score": 56,
@@ -283890,7 +283264,7 @@
   "pets": false,
   "lat": -37.990333,
   "lng": 145.203165,
-  "available": "20th December 2026",
+  "available": "now",
   "listed": "2026-12-14",
   "walk_score": 74,
   "transit_score": 63,
@@ -291418,10 +290792,10 @@
   "transit_score": 35,
   "agency": "Care Property Management",
   "photos": [
-   "269277950/e2722f00dbf76a191723b8c3-uploads_2F1543198754756-83njj14ytf4-b0e2ff3ffa98a83ed530022b3a83999b_2F2-73_Somerville___2-1796682898-primary.jpg",
-   "269277960/2428dca57624b28930983b1b-uploads_2F1543198754793-g94r7os5yiu-b0e2ff3ffa98a83ed530022b3a83999b_2F2-73_Somerville___9-1796682941-primary.jpg",
-   "269277961/85811ba8c72d86b0bbe096ea-uploads_2F1543198754772-kkg4j84fbq-b0e2ff3ffa98a83ed530022b3a83999b_2F2-73_Somerville___5-1796682941-primary.jpg",
-   "269277959/3e65c3c8aadef4c87c02beb8-uploads_2F1543198754787-6zl2s8ybjb6-b0e2ff3ffa98a83ed530022b3a83999b_2F2-73_Somerville___8-1796682940-primary.jpg"
+   "269461348/7b9502ad9677fedd30a87ddc-uploads_2F1797797621145-no4n5gc9jj-5169fbe0fe88456f9c63f209597ccce9_2F14_unit_2_73_somerville_road_hampton_park_vic_3976-1797797988-primary.jpg",
+   "269461349/b68270c2efae7e81992f8982-uploads_2F1797797621127-so0f3qoxca-5169fbe0fe88456f9c63f209597ccce9_2F04_unit_2_73_somerville_road_hampton_park_vic_3976-1797798004-primary.jpg",
+   "269461350/8f41d7f14ff87423fd1ed224-uploads_2F1797797621125-c23ui2yv0k8-5169fbe0fe88456f9c63f209597ccce9_2F03_unit_2_73_somerville_road_hampton_park_vic_3976-1797798006-primary.jpg",
+   "269461351/4d3950889862fc55f2b14ba2-uploads_2F1797797621129-zohqox0ke9g-5169fbe0fe88456f9c63f209597ccce9_2F05_unit_2_73_somerville_road_hampton_park_vic_3976-1797798008-primary.jpg"
   ],
   "region": "South-east",
   "lga": "Casey",
@@ -292744,10 +292118,10 @@
   "transit_score": 27,
   "agency": "Ray White Preston",
   "photos": [
-   "269333724/5e68c46cd633666a0bd039c4-233196261__1796869334-72209-1-1796874316-primary.jpg",
-   "269333753/2bca3c7fa6ddb22a758ed08e-233196264__1796869336-59911-2-1796874366-primary.jpg",
-   "269333754/02b2b54b758598b36afd211e-233196299__1796869338-59901-3-1796874366-primary.jpg",
-   "269333755/f97a7bca49bac7edab8c46cb-233196301__1796869341-241869-4-1796874366-primary.jpg"
+   "269460505/40d028cbce00fd9633f3df4e-234767796__1797742852-41447--1797742994-primary.png",
+   "269460508/f73bd7890f361df8ef11c80b-234767797__1797742854-41433--1797743013-primary.png",
+   "269460510/1f3ea8f2b50cb6367f4800b5-234767798__1797742856-41424--1797743017-primary.png",
+   "269460509/cc826e9a1e2071eebffc1fc1-234767799__1797742859-41487-Pristinekitchenwithpantrypartition-1797743016-primary.png"
   ],
   "region": "North",
   "lga": "Whittlesea",
@@ -294504,129 +293878,6 @@
    "population": 5748
   },
   "first_seen": "2026-11-21"
- },
- {
-  "id": 6548573,
-  "url": "https://www.rent.com.au/property/7-15-masters-st-caulfield-vic-3162-6548573",
-  "type": "Apartment",
-  "street": "7/15 Masters Street",
-  "suburb": "Caulfield",
-  "postcode": "3162",
-  "rent_text": "$590 pw",
-  "rent": 590,
-  "beds": 2,
-  "baths": 1,
-  "cars": 1,
-  "pets": false,
-  "lat": -37.886268,
-  "lng": 145.025179,
-  "available": "now",
-  "listed": "2026-11-19",
-  "walk_score": 79,
-  "transit_score": 62,
-  "agency": "Shape Property",
-  "photos": [
-   "268959287/9117c5bf3c2f9290d6af48e0-d7587c95-1795048561-primary.jpg",
-   "268959098/6c257e0c3962ae301512fd28-0fa0634e-1795048118-primary.jpg",
-   "268959286/91db3f1d24a1c4edd414d286-4a099424-1795048561-primary.jpg",
-   "268959289/4917da5169f20dcc5e61a4f4-a39ea208-1795048562-primary.jpg"
-  ],
-  "region": "South-east",
-  "lga": "Glen Eira",
-  "cbd_km": 9.1,
-  "near": {
-   "supermarket": {
-    "m": 339,
-    "name": "Foodworks"
-   },
-   "fresh": {
-    "m": 229,
-    "name": "Yumorganics"
-   },
-   "pharmacy": {
-    "m": 222,
-    "name": "Dartnells Compounding Pharmacy"
-   },
-   "gp": {
-    "m": 469,
-    "name": "Caulfield Natural Health Clinic"
-   },
-   "cafe": {
-    "m": 250,
-    "name": "Pot Luck"
-   },
-   "park": {
-    "m": 1024,
-    "name": ""
-   },
-   "gym": {
-    "m": 429,
-    "name": "Vision Personal Training"
-   },
-   "library": {
-    "m": 425,
-    "name": "Lamm Jewish Library of Australia"
-   },
-   "train": {
-    "m": 2003,
-    "name": "Glen Huntly"
-   },
-   "tram": {
-    "m": 177,
-    "name": "Stop 52: Jasmine Street"
-   },
-   "bus": {
-    "m": 907,
-    "name": "Hawthorn Road"
-   },
-   "bar": {
-    "m": 2090,
-    "name": "Via Campanella Cucina & Bar"
-   },
-   "cinema": {
-    "m": 2824,
-    "name": "Classic Cinema Elsternwick"
-   }
-  },
-  "counts": {
-   "cafe": 27,
-   "bar": 0,
-   "bus": 0,
-   "tram": 13,
-   "shops": 7
-  },
-  "met": [
-   "supermarket",
-   "fresh",
-   "pharmacy",
-   "gp",
-   "cafe",
-   "gym",
-   "library",
-   "pt"
-  ],
-  "twenty": 89,
-  "transit": 35,
-  "roads": {
-   "motorway": 3840,
-   "motorway_name": "Monash Freeway",
-   "major": 1719,
-   "major_name": "North Road",
-   "rail": 1521
-  },
-  "quiet": 100,
-  "noise_flags": [],
-  "air": 100,
-  "air_flags": [],
-  "safety": 84,
-  "crime": {
-   "rate": 70.8,
-   "burglary": 4.9,
-   "assault": 5.6,
-   "offences": 407,
-   "population": 5748
-  },
-  "first_seen": "2026-11-19"
  },
  {
   "id": 6547299,
@@ -299691,7 +298942,7 @@
   "pets": false,
   "lat": -37.802295,
   "lng": 145.229608,
-  "available": "20th December 2026",
+  "available": "now",
   "listed": "2026-12-17",
   "walk_score": 45,
   "transit_score": 45,
@@ -305109,7 +304360,7 @@
   "pets": false,
   "lat": -37.823276,
   "lng": 144.996953,
-  "available": "20th December 2026",
+  "available": "now",
   "listed": "2026-12-11",
   "walk_score": 97,
   "transit_score": 84,
@@ -318396,7 +317647,7 @@
   "pets": false,
   "lat": -37.876296,
   "lng": 145.093598,
-  "available": "20th December 2026",
+  "available": "now",
   "listed": "2026-11-30",
   "walk_score": 82,
   "transit_score": 53,
@@ -343144,7 +342395,7 @@
   "pets": false,
   "lat": -37.806161,
   "lng": 144.965462,
-  "available": "20th December 2026",
+  "available": "now",
   "listed": "2026-11-17",
   "walk_score": 99,
   "transit_score": 100,
@@ -344675,7 +343926,7 @@
   "pets": false,
   "lat": -37.802701,
   "lng": 144.963853,
-  "available": "20th December 2026",
+  "available": "now",
   "listed": "2026-11-14",
   "walk_score": 97,
   "transit_score": 100,
@@ -356198,7 +355449,7 @@
   "pets": false,
   "lat": -37.80288,
   "lng": 144.960277,
-  "available": "20th December 2026",
+  "available": "now",
   "listed": "2026-06-12",
   "walk_score": 97,
   "transit_score": 100,
@@ -368842,7 +368093,7 @@
   "pets": false,
   "lat": -37.762603,
   "lng": 144.989912,
-  "available": "20th December 2026",
+  "available": "now",
   "listed": "2026-12-04",
   "walk_score": 61,
   "transit_score": 70,
@@ -376477,10 +375728,10 @@
   "transit_score": 17,
   "agency": "Ray White Preston",
   "photos": [
-   "268956329/e3173b88e72045988723623c-229621650__1795041944-215360-1-1795044019-primary.jpg",
-   "268956585/0f3fae88e0b423b70391d081-229621673__1795041945-39289-2-1795044289-primary.jpg",
-   "268956584/83d1debbc13c5b061e4a6574-229621710__1795041947-39237-3-1795044288-primary.jpg",
-   "268956583/b288a91b75c28501565eb099-229621780__1795041950-26793-4-1795044288-primary.jpg"
+   "269460546/f9b11810ae0d9feb2a404b59-234767825__1797743045-41753--1797743182-primary.png",
+   "269460551/7f1e923816a6216f494b2b83-234767824__1797743043-41762--1797743199-primary.png",
+   "269460550/db552f181aa0424e322da272-234767822__1797743041-41830--1797743198-primary.png",
+   "269460552/0b3beaa96d3b97f2bb5768f8-234767817__1797743031-41738--1797743199-primary.png"
   ],
   "region": "North",
   "lga": "Hume",
@@ -392047,10 +391298,10 @@
   "transit_score": 56,
   "agency": "Barry Plant Reservoir",
   "photos": [
-   "269137258/c487e7f47f945b4514493fdc-179600787629833309-1796008389-primary.jpg",
-   "268977652/03a9eaa4ac0f9788e9afea45-166570154565249899-1795126625-primary.jpg",
-   "268977658/12a24fe4713f0e53a7851d16-166570154488241281-1795126637-primary.jpg",
-   "268977660/22be4dfb3a158a69ce183c9d-166570154461271454-1795126639-primary.jpg"
+   "268977652/70be8780f5fadb544b64693f-166570154565249899-1797803634-primary.jpg",
+   "268977658/4098a8641e678202e2e42809-166570154488241281-1797803637-primary.jpg",
+   "268977660/fc78f295c8e25a0bc6553479-166570154461271454-1797803640-primary.jpg",
+   "268977659/50d67ba5e29080964ce95d1b-166570154468074692-1797803642-primary.jpg"
   ],
   "region": "North",
   "lga": "Darebin",
@@ -392406,7 +391657,7 @@
   "pets": false,
   "lat": -37.728583,
   "lng": 145.026652,
-  "available": "20th December 2026",
+  "available": "now",
   "listed": "2026-11-19",
   "walk_score": 64,
   "transit_score": 57,
@@ -396690,8 +395941,8 @@
   "street": "204/10 Bruce Street",
   "suburb": "Box Hill",
   "postcode": "3128",
-  "rent_text": "$600 pw",
-  "rent": 600,
+  "rent_text": "$580 pw",
+  "rent": 580,
   "beds": 2,
   "baths": 1,
   "cars": 1,
@@ -396704,10 +395955,10 @@
   "transit_score": 69,
   "agency": "@realty - Australia",
   "photos": [
-   "269387679/a9b416381d5fc879201e2192-386fb038e46a637186c568cbdd8a9ab1c1a11da8-1797285542-primary.",
-   "269387680/90ab2a1f8734bc1b2e25842a-08985532cc7e120824621ed0d16c3457a07cf72d-1797285547-primary.",
-   "269387682/c52902cb57e7db3d0aac7767-4ceb85ef491d6f12963d5c523dc6d0a834d3cc5a-1797285547-primary.",
-   "269387683/579f876c532574931d3b436f-a23d96ab73d7a7472d2cf736aa7b6674ef15c7d8-1797285547-primary."
+   "269460271/19228f80738617523d042041-1d21c83bb69c74e3d205f8de76446924c2144a20-1797728949-primary.",
+   "269460272/71d561393f753700df542b26-6a59ea19d7052c56c28ee23b6153dcf2d62a92cb-1797728954-primary.",
+   "269460273/b665a0ba6cdad43ddfd1eb15-9acbc580180057c7e4672102408d1ad9b4c0b8ac-1797728955-primary.",
+   "269460274/995e24eafe8b8351cbb120a9-1234e35d2ab7da295a73dfbef56e9cd9b96141ed-1797728956-primary."
   ],
   "region": "East",
   "lga": "Whitehorse",
@@ -400745,135 +399996,6 @@
    "population": 14353
   },
   "first_seen": "2026-11-19"
- },
- {
-  "id": 6546895,
-  "url": "https://www.rent.com.au/property/406-1-watts-st-box-hill-vic-3128-6546895",
-  "type": "Apartment",
-  "street": "406/1 Watts Street",
-  "suburb": "Box Hill",
-  "postcode": "3128",
-  "rent_text": "$520 pw",
-  "rent": 520,
-  "beds": 1,
-  "baths": 1,
-  "cars": 1,
-  "pets": null,
-  "lat": -37.817563,
-  "lng": 145.125175,
-  "available": "now",
-  "listed": "2026-11-18",
-  "walk_score": 96,
-  "transit_score": 69,
-  "agency": "Eighth Quarter Box Hill",
-  "photos": [
-   "268931023/45d98d293f6ba6e814b9e871-agent534_rental_extra_5338303-1794955648-primary.png",
-   "268931340/17ceed0772717521c27155d3-agent534_rental_extra_5338304-1794955929-primary.png",
-   "268931339/41bc7387a26f7934b093ee85-agent534_rental_extra_5338306-1794955929-primary.png",
-   "268931341/48dcb981acd8a4ece7485c7a-agent534_rental_extra_5338307-1794955929-primary.png"
-  ],
-  "region": "East",
-  "lga": "Whitehorse",
-  "cbd_km": 13.9,
-  "near": {
-   "supermarket": {
-    "m": 262,
-    "name": "Seoul Grocery"
-   },
-   "fresh": {
-    "m": 268,
-    "name": "Victorian Quality Butcher"
-   },
-   "pharmacy": {
-    "m": 86,
-    "name": "Chemist Warehouse"
-   },
-   "gp": {
-    "m": 91,
-    "name": "SIA Medical"
-   },
-   "cafe": {
-    "m": 142,
-    "name": "Chit Chat Cafe"
-   },
-   "park": {
-    "m": 112,
-    "name": ""
-   },
-   "gym": {
-    "m": 312,
-    "name": "Jetts Fitness"
-   },
-   "library": {
-    "m": 555,
-    "name": "Box Hill Library"
-   },
-   "train": {
-    "m": 1849,
-    "name": "Laburnum"
-   },
-   "tram": {
-    "m": 356,
-    "name": "Stop 58: Box Hill Central"
-   },
-   "bus": {
-    "m": 97,
-    "name": "Watts St/Whitehorse Rd"
-   },
-   "bar": {
-    "m": 3075,
-    "name": "Blackburn Hotel"
-   },
-   "cinema": {
-    "m": 4541,
-    "name": "Village Cinemas"
-   }
-  },
-  "counts": {
-   "cafe": 67,
-   "bar": 0,
-   "bus": 8,
-   "tram": 2,
-   "shops": 28
-  },
-  "met": [
-   "supermarket",
-   "fresh",
-   "pharmacy",
-   "gp",
-   "cafe",
-   "park",
-   "gym",
-   "library",
-   "pt"
-  ],
-  "twenty": 100,
-  "transit": 70,
-  "roads": {
-   "motorway": 2182,
-   "motorway_name": "Tram Road Offramp",
-   "major": 58,
-   "major_name": "Whitehorse Road",
-   "rail": 233
-  },
-  "quiet": 77,
-  "noise_flags": [
-   "Main road 58 m away (Whitehorse Road)",
-   "Railway line 233 m away"
-  ],
-  "air": 88,
-  "air_flags": [
-   "Main road 58 m away (Whitehorse Road)"
-  ],
-  "safety": 23,
-  "crime": {
-   "rate": 176.3,
-   "burglary": 10.5,
-   "assault": 13.3,
-   "offences": 2530,
-   "population": 14353
-  },
-  "first_seen": "2026-11-18"
  },
  {
   "id": 6203040,
@@ -406665,6 +405787,134 @@
   "first_seen": "2026-10-15"
  },
  {
+  "id": 6475462,
+  "url": "https://www.rent.com.au/property/2112-18-mt-alexander-rd-travancore-vic-3032-6475462",
+  "type": "Apartment",
+  "street": "2112/18 Mt Alexander Road",
+  "suburb": "Travancore",
+  "postcode": "3032",
+  "rent_text": "$515 pw",
+  "rent": 515,
+  "beds": 2,
+  "baths": 1,
+  "cars": 1,
+  "pets": false,
+  "lat": -37.78466,
+  "lng": 144.938297,
+  "available": "now",
+  "listed": "2026-12-21",
+  "walk_score": 76,
+  "transit_score": 71,
+  "agency": "TWIG Real Estate",
+  "photos": [
+   "267656798/5d421d95d9856813ad8ba397-RVK0zrwpWMAEZOlkKGgJJbHubVgqwQlZ1su3TC0oM_8-1788158749-primary.jpg",
+   "267656824/ccf56a6d76f9b6b184ed1aee-vmf_Joyr32reBoa0McwlDpYPHSpfOZoHWPGRbFUKz94-1788158762-primary.jpg",
+   "267656825/927af81fd4d99599362563fb-0XU2-TlMYn7XVT46J628Hw_Po1rBn24KU7mcHTvEh_o-1788158762-primary.jpg",
+   "267656821/ed519696cae110f0645a626a-0mYx3Numj7PSDH4G_JMwJSzKHqJgj9h1XrmjBWj8KvA-1788158762-primary.jpg"
+  ],
+  "region": "North",
+  "lga": "Moonee Valley",
+  "cbd_km": 4.5,
+  "near": {
+   "supermarket": {
+    "m": 52,
+    "name": "IGA"
+   },
+   "fresh": {
+    "m": 825,
+    "name": "Pace Biscuits"
+   },
+   "pharmacy": {
+    "m": 1038,
+    "name": "Health Save Archer Pharmacy"
+   },
+   "gp": {
+    "m": 779,
+    "name": ""
+   },
+   "cafe": {
+    "m": 261,
+    "name": "Pizza Hut"
+   },
+   "park": {
+    "m": 290,
+    "name": "Debneys Park"
+   },
+   "gym": {
+    "m": 78,
+    "name": "Anytime Fitness"
+   },
+   "library": {
+    "m": 641,
+    "name": "St Brendan's Church Hall"
+   },
+   "train": {
+    "m": 1130,
+    "name": "Newmarket"
+   },
+   "tram": {
+    "m": 141,
+    "name": "Stop 24: Mooltan Street"
+   },
+   "bus": {
+    "m": 143,
+    "name": "Stop 24: Mooltan Street"
+   },
+   "bar": {
+    "m": 868,
+    "name": "The Fox & Daisy Wine Room"
+   },
+   "cinema": {
+    "m": 2983,
+    "name": "Palace Cinemas Penny Lane"
+   }
+  },
+  "counts": {
+   "cafe": 3,
+   "bar": 0,
+   "bus": 2,
+   "tram": 6,
+   "shops": 2
+  },
+  "met": [
+   "supermarket",
+   "gp",
+   "cafe",
+   "park",
+   "gym",
+   "library",
+   "pt"
+  ],
+  "twenty": 78,
+  "transit": 85,
+  "roads": {
+   "motorway": 99,
+   "motorway_name": "Mount Alexander-CityLink Out Ramp On",
+   "major": 16,
+   "major_name": "Mount Alexander Road",
+   "rail": 371
+  },
+  "quiet": 25,
+  "noise_flags": [
+   "Freeway 99 m away (Mount Alexander-CityLink Out Ramp On)",
+   "On or beside a main road (Mount Alexander Road, 16 m)"
+  ],
+  "air": 35,
+  "air_flags": [
+   "Within 150 m of a freeway (Mount Alexander-CityLink Out Ramp On)",
+   "Fronts a main road (Mount Alexander Road)"
+  ],
+  "safety": 81,
+  "crime": {
+   "rate": 76.6,
+   "burglary": 7.6,
+   "assault": 2.8,
+   "offences": 162,
+   "population": 2116
+  },
+  "first_seen": "2026-10-02"
+ },
+ {
   "id": 6059471,
   "url": "https://www.rent.com.au/property/2203-18-mount-alexander-rd-travancore-vic-3032-6059471",
   "type": "Apartment",
@@ -406919,134 +406169,6 @@
    "population": 2116
   },
   "first_seen": "2026-12-08"
- },
- {
-  "id": 6475462,
-  "url": "https://www.rent.com.au/property/2112-18-mt-alexander-rd-travancore-vic-3032-6475462",
-  "type": "Apartment",
-  "street": "2112/18 Mt Alexander Road",
-  "suburb": "Travancore",
-  "postcode": "3032",
-  "rent_text": "$515 pw",
-  "rent": 515,
-  "beds": 2,
-  "baths": 1,
-  "cars": 1,
-  "pets": false,
-  "lat": -37.78466,
-  "lng": 144.938297,
-  "available": "now",
-  "listed": "2026-12-05",
-  "walk_score": 76,
-  "transit_score": 71,
-  "agency": "TWIG Real Estate",
-  "photos": [
-   "267656798/5d421d95d9856813ad8ba397-RVK0zrwpWMAEZOlkKGgJJbHubVgqwQlZ1su3TC0oM_8-1788158749-primary.jpg",
-   "267656824/ccf56a6d76f9b6b184ed1aee-vmf_Joyr32reBoa0McwlDpYPHSpfOZoHWPGRbFUKz94-1788158762-primary.jpg",
-   "267656825/927af81fd4d99599362563fb-0XU2-TlMYn7XVT46J628Hw_Po1rBn24KU7mcHTvEh_o-1788158762-primary.jpg",
-   "267656821/ed519696cae110f0645a626a-0mYx3Numj7PSDH4G_JMwJSzKHqJgj9h1XrmjBWj8KvA-1788158762-primary.jpg"
-  ],
-  "region": "North",
-  "lga": "Moonee Valley",
-  "cbd_km": 4.5,
-  "near": {
-   "supermarket": {
-    "m": 52,
-    "name": "IGA"
-   },
-   "fresh": {
-    "m": 825,
-    "name": "Pace Biscuits"
-   },
-   "pharmacy": {
-    "m": 1038,
-    "name": "Health Save Archer Pharmacy"
-   },
-   "gp": {
-    "m": 779,
-    "name": ""
-   },
-   "cafe": {
-    "m": 261,
-    "name": "Pizza Hut"
-   },
-   "park": {
-    "m": 290,
-    "name": "Debneys Park"
-   },
-   "gym": {
-    "m": 78,
-    "name": "Anytime Fitness"
-   },
-   "library": {
-    "m": 641,
-    "name": "St Brendan's Church Hall"
-   },
-   "train": {
-    "m": 1130,
-    "name": "Newmarket"
-   },
-   "tram": {
-    "m": 141,
-    "name": "Stop 24: Mooltan Street"
-   },
-   "bus": {
-    "m": 143,
-    "name": "Stop 24: Mooltan Street"
-   },
-   "bar": {
-    "m": 868,
-    "name": "The Fox & Daisy Wine Room"
-   },
-   "cinema": {
-    "m": 2983,
-    "name": "Palace Cinemas Penny Lane"
-   }
-  },
-  "counts": {
-   "cafe": 3,
-   "bar": 0,
-   "bus": 2,
-   "tram": 6,
-   "shops": 2
-  },
-  "met": [
-   "supermarket",
-   "gp",
-   "cafe",
-   "park",
-   "gym",
-   "library",
-   "pt"
-  ],
-  "twenty": 78,
-  "transit": 85,
-  "roads": {
-   "motorway": 99,
-   "motorway_name": "Mount Alexander-CityLink Out Ramp On",
-   "major": 16,
-   "major_name": "Mount Alexander Road",
-   "rail": 371
-  },
-  "quiet": 25,
-  "noise_flags": [
-   "Freeway 99 m away (Mount Alexander-CityLink Out Ramp On)",
-   "On or beside a main road (Mount Alexander Road, 16 m)"
-  ],
-  "air": 35,
-  "air_flags": [
-   "Within 150 m of a freeway (Mount Alexander-CityLink Out Ramp On)",
-   "Fronts a main road (Mount Alexander Road)"
-  ],
-  "safety": 81,
-  "crime": {
-   "rate": 76.6,
-   "burglary": 7.6,
-   "assault": 2.8,
-   "offences": 162,
-   "population": 2116
-  },
-  "first_seen": "2026-10-02"
  },
  {
   "id": 6563313,
@@ -430993,6 +430115,263 @@
    "population": 50027
   },
   "first_seen": "2026-07-07"
+ },
+ {
+  "id": 6578448,
+  "url": "https://www.rent.com.au/property/1008s-883-collins-st-docklands-vic-3008-6578448",
+  "type": "Apartment",
+  "street": "1008S/883 Collins Street",
+  "suburb": "Docklands",
+  "postcode": "3008",
+  "rent_text": "$620 pw",
+  "rent": 620,
+  "beds": 1,
+  "baths": 1,
+  "cars": 0,
+  "pets": false,
+  "lat": -37.821707,
+  "lng": 144.943142,
+  "available": "21st December 2026",
+  "listed": "2026-12-20",
+  "walk_score": 99,
+  "transit_score": 100,
+  "agency": "Levic Group - DOCKLANDS",
+  "photos": [
+   "269461298/10ff957e201a153bab9e0cb6-06abfcbb-1797778392-primary.jpg",
+   "269461299/bb0e49e7f5e820098880738c-1d4df48f-1797778396-primary.jpg",
+   "269461300/6ee294941f4923f0e526e06d-dfe36a4d-1797778398-primary.jpg",
+   "269461301/c7acf5f442f239eee99b091f-e3ca4c32-1797778399-primary.jpg"
+  ],
+  "region": "Inner city",
+  "lga": "Melbourne",
+  "cbd_km": 2.1,
+  "near": {
+   "supermarket": {
+    "m": 173,
+    "name": "Woolworths"
+   },
+   "fresh": {
+    "m": 260,
+    "name": "TangMama"
+   },
+   "pharmacy": {
+    "m": 232,
+    "name": "Victoria Harbour Pharmacy + News"
+   },
+   "gp": {
+    "m": 195,
+    "name": "Victoria Harbour Medical Centre"
+   },
+   "cafe": {
+    "m": 67,
+    "name": "Groovy Mamas"
+   },
+   "park": {
+    "m": 279,
+    "name": "Victoria Green"
+   },
+   "gym": {
+    "m": 382,
+    "name": "F45 Training"
+   },
+   "library": {
+    "m": 383,
+    "name": "Library at the Dock"
+   },
+   "train": {
+    "m": 2028,
+    "name": "North Melbourne"
+   },
+   "tram": {
+    "m": 175,
+    "name": "Stop D18: Victoria Harbour Docklands"
+   },
+   "bus": {
+    "m": 375,
+    "name": "Point Park Crescent/Lorimer Street"
+   },
+   "bar": {
+    "m": 245,
+    "name": "Tap 831"
+   },
+   "cinema": {
+    "m": 1624,
+    "name": "Hoyts"
+   }
+  },
+  "counts": {
+   "cafe": 60,
+   "bar": 3,
+   "bus": 1,
+   "tram": 8,
+   "shops": 8
+  },
+  "met": [
+   "supermarket",
+   "fresh",
+   "pharmacy",
+   "gp",
+   "cafe",
+   "park",
+   "gym",
+   "library",
+   "pt"
+  ],
+  "twenty": 100,
+  "transit": 55,
+  "roads": {
+   "motorway": 414,
+   "motorway_name": "Citylink In-Kings Ramp Of",
+   "major": 457,
+   "major_name": "Wurundjeri Way",
+   "rail": 785
+  },
+  "quiet": 90,
+  "noise_flags": [
+   "Freeway within 500 m (Citylink In-Kings Ramp Of)"
+  ],
+  "air": 92,
+  "air_flags": [
+   "Freeway 414 m away"
+  ],
+  "safety": 0,
+  "crime": {
+   "rate": 258.9,
+   "burglary": 13.2,
+   "assault": 27.4,
+   "offences": 4011,
+   "population": 15495
+  },
+  "first_seen": "2026-12-21"
+ },
+ {
+  "id": 6578447,
+  "url": "https://www.rent.com.au/property/2215-628-flinders-st-docklands-vic-3008-6578447",
+  "type": "Apartment",
+  "street": "2215/628 Flinders Street",
+  "suburb": "Docklands",
+  "postcode": "3008",
+  "rent_text": "$825 pw",
+  "rent": 825,
+  "beds": 2,
+  "baths": 1,
+  "cars": 0,
+  "pets": false,
+  "lat": -37.821285,
+  "lng": 144.953511,
+  "available": "18th January 2027",
+  "listed": "2026-12-20",
+  "walk_score": 98,
+  "transit_score": 100,
+  "agency": "Levic Group - DOCKLANDS",
+  "photos": [
+   "269461286/5e1f6068b13a87abb0dcc916-478d0a13-1797776271-primary.jpg",
+   "269461287/4a0b1714c8bfdcb967c52f10-8f7306d8-1797776282-primary.jpg",
+   "269461288/138475d1e7bd7bd2afc0d584-5cd232fe-1797776283-primary.jpg",
+   "269461289/f3bb50ba4c7d4849c2526390-b0c2d078-1797776283-primary.jpg"
+  ],
+  "region": "Inner city",
+  "lga": "Melbourne",
+  "cbd_km": 1.2,
+  "near": {
+   "supermarket": {
+    "m": 326,
+    "name": "Woolworths Metro"
+   },
+   "fresh": {
+    "m": 449,
+    "name": "Breadtop"
+   },
+   "pharmacy": {
+    "m": 456,
+    "name": "Capsule Pharmacy"
+   },
+   "gp": {
+    "m": 542,
+    "name": "Bupa"
+   },
+   "cafe": {
+    "m": 150,
+    "name": "Degani"
+   },
+   "park": {
+    "m": 53,
+    "name": "TiTree Park"
+   },
+   "gym": {
+    "m": 466,
+    "name": "Anytime Fitness"
+   },
+   "library": {
+    "m": 756,
+    "name": "The Hub @ Docklands"
+   },
+   "train": {
+    "m": 1538,
+    "name": "Flinders Street"
+   },
+   "tram": {
+    "m": 33,
+    "name": "Stop D6: Flinders Street West"
+   },
+   "bus": {
+    "m": 252,
+    "name": "Southern Cross Station/Spencer Street"
+   },
+   "bar": {
+    "m": 253,
+    "name": "The Wharf Hotel"
+   },
+   "cinema": {
+    "m": 647,
+    "name": "Village Cinemas Crown"
+   }
+  },
+  "counts": {
+   "cafe": 142,
+   "bar": 36,
+   "bus": 3,
+   "tram": 20,
+   "shops": 9
+  },
+  "met": [
+   "supermarket",
+   "fresh",
+   "pharmacy",
+   "gp",
+   "cafe",
+   "park",
+   "gym",
+   "library",
+   "pt"
+  ],
+  "twenty": 100,
+  "transit": 70,
+  "roads": {
+   "motorway": 644,
+   "motorway_name": "West Gate In-Kings Ramp Of",
+   "major": 16,
+   "major_name": "Flinders Street",
+   "rail": 58
+  },
+  "quiet": 50,
+  "noise_flags": [
+   "On or beside a main road (Flinders Street, 16 m)",
+   "Railway line 58 m away"
+  ],
+  "air": 75,
+  "air_flags": [
+   "Fronts a main road (Flinders Street)"
+  ],
+  "safety": 0,
+  "crime": {
+   "rate": 258.9,
+   "burglary": 13.2,
+   "assault": 27.4,
+   "offences": 4011,
+   "population": 15495
+  },
+  "first_seen": "2026-12-21"
  },
  {
   "id": 4992487,
@@ -477927,129 +477306,6 @@
   "first_seen": "2026-11-17"
  },
  {
-  "id": 5487185,
-  "url": "https://www.rent.com.au/property/806-6-joseph-rd-footscray-vic-3011-5487185",
-  "type": "Apartment",
-  "street": "806/6 Joseph Road",
-  "suburb": "Footscray",
-  "postcode": "3011",
-  "rent_text": "$700 pw",
-  "rent": 700,
-  "beds": 2,
-  "baths": 2,
-  "cars": 1,
-  "pets": true,
-  "lat": -37.799423,
-  "lng": 144.909645,
-  "available": "now",
-  "listed": "2026-11-12",
-  "walk_score": 85,
-  "transit_score": 74,
-  "agency": "Motion Property",
-  "photos": [
-   "268851784/89d804112e4f9d1c169b016e-881124d4_2D2fa4_2Dc570_2D14f0_2D32ea35920e5b-1794461717-primary.jpg",
-   "246471932/8b77b26c17a7dbd3002dd642-040de87d_2D41b3_2D472d_2D13d1_2D3867ab77c47e-1700198215-primary.jpg",
-   "268851844/0917d979d46ad584102cec8f-c8a73ebd_2D3a67_2D042c_2Dc86c_2D36f70fe251d3-1794461928-primary.jpg",
-   "246471931/70a1882f998696afbd171608-115e9a00_2D1618_2D5d9e_2Df4ff_2D77f83d3a483d-1700198214-primary.jpg"
-  ],
-  "region": "West",
-  "lga": "Maribyrnong",
-  "cbd_km": 5.5,
-  "near": {
-   "supermarket": {
-    "m": 830,
-    "name": "Th\u00e0nh Ph\u00e1t"
-   },
-   "fresh": {
-    "m": 22,
-    "name": "Backyard"
-   },
-   "pharmacy": {
-    "m": 1006,
-    "name": "Thao Nguyen"
-   },
-   "gp": {
-    "m": 528,
-    "name": "Mandalay"
-   },
-   "cafe": {
-    "m": 71,
-    "name": "Little Bean Shop"
-   },
-   "park": {
-    "m": 198,
-    "name": ""
-   },
-   "gym": {
-    "m": 219,
-    "name": ""
-   },
-   "library": {
-    "m": 434,
-    "name": "Angliss Neighbourhood House"
-   },
-   "train": {
-    "m": 1737,
-    "name": "Flemington Racecourse"
-   },
-   "tram": {
-    "m": 977,
-    "name": "Stop 63: Footscray Market"
-   },
-   "bus": {
-    "m": 310,
-    "name": "Moreland Street/Hopkins Street"
-   },
-   "bar": {
-    "m": 483,
-    "name": "Back Alley Sally's"
-   },
-   "cinema": {
-    "m": 3221,
-    "name": "Sun Theatre"
-   }
-  },
-  "counts": {
-   "cafe": 8,
-   "bar": 4,
-   "bus": 2,
-   "tram": 0,
-   "shops": 2
-  },
-  "met": [
-   "fresh",
-   "gp",
-   "cafe",
-   "park",
-   "gym",
-   "library"
-  ],
-  "twenty": 67,
-  "transit": 53,
-  "roads": {
-   "motorway": 818,
-   "motorway_name": "West Gate Tunnel",
-   "major": 159,
-   "major_name": "Hopkins Street",
-   "rail": 95
-  },
-  "quiet": 80,
-  "noise_flags": [
-   "Railway line 95 m away"
-  ],
-  "air": 100,
-  "air_flags": [],
-  "safety": 0,
-  "crime": {
-   "rate": 256.7,
-   "burglary": 16.9,
-   "assault": 20.5,
-   "offences": 4397,
-   "population": 17131
-  },
-  "first_seen": "2026-11-13"
- },
- {
   "id": 6174568,
   "url": "https://www.rent.com.au/property/1210-8-hallenstein-st-footscray-vic-3011-6174568",
   "type": "Apartment",
@@ -488550,127 +487806,6 @@
    "population": 12262
   },
   "first_seen": "2026-10-08"
- },
- {
-  "id": 6567557,
-  "url": "https://www.rent.com.au/property/19-goodenia-loop-cranbourne-west-vic-3977-6567557",
-  "type": "Unit",
-  "street": "19 Goodenia Loop",
-  "suburb": "Cranbourne West",
-  "postcode": "3977",
-  "rent_text": "$460 pw",
-  "rent": 460,
-  "beds": 2,
-  "baths": 1,
-  "cars": 1,
-  "pets": false,
-  "lat": -38.114241,
-  "lng": 145.243627,
-  "available": "7th January 2027",
-  "listed": "2026-12-07",
-  "walk_score": 45,
-  "transit_score": 26,
-  "agency": "First National Real Estate Hogan Riverso",
-  "photos": [
-   "269274966/ee240d90c669f53b179d65da-tfh14we57w7biqog5tghsh82zy6xpmj7-1796629267-primary.png",
-   "269274971/4b1c6d52015ed7d2a2a41bcc-lappb7agwnt25p0ghca3cf4rhobpybm4-1796629269-primary.jpg",
-   "269274970/cd0e2805dad470a0ef8702cb-ailgpiiinz0vzj70ds7v8s6m63vu8560-1796629269-primary.jpg",
-   "269274969/dde6f137c455056bc020ca5c-z3s7t485n5wdaomm7zgm0j8jidqbv1ev-1796629269-primary.jpg"
-  ],
-  "region": "South-east",
-  "lga": "Casey",
-  "cbd_km": 40.8,
-  "near": {
-   "supermarket": {
-    "m": 391,
-    "name": "IGA"
-   },
-   "fresh": {
-    "m": 2390,
-    "name": "Balay's Specials Bakery"
-   },
-   "pharmacy": {
-    "m": 362,
-    "name": "Pharmacy 4 Less"
-   },
-   "gp": {
-    "m": 384,
-    "name": "Doctors of Cranbourne Bulk Billing Clinic"
-   },
-   "cafe": {
-    "m": 392,
-    "name": "Kami"
-   },
-   "park": {
-    "m": 187,
-    "name": ""
-   },
-   "gym": {
-    "m": 364,
-    "name": "Snap Fitness"
-   },
-   "library": {
-    "m": 9999,
-    "name": ""
-   },
-   "train": {
-    "m": 4724,
-    "name": "Cranbourne"
-   },
-   "tram": {
-    "m": 9999,
-    "name": ""
-   },
-   "bus": {
-    "m": 368,
-    "name": "Cranbourne South West PS"
-   },
-   "bar": {
-    "m": 4127,
-    "name": "Trios"
-   },
-   "cinema": {
-    "m": 9999,
-    "name": ""
-   }
-  },
-  "counts": {
-   "cafe": 2,
-   "bar": 0,
-   "bus": 2,
-   "tram": 0,
-   "shops": 2
-  },
-  "met": [
-   "supermarket",
-   "pharmacy",
-   "gp",
-   "cafe",
-   "park",
-   "gym"
-  ],
-  "twenty": 67,
-  "transit": 20,
-  "roads": {
-   "motorway": 6879,
-   "motorway_name": "EastLink",
-   "major": 679,
-   "major_name": "Cranbourne-Frankston Road",
-   "rail": 3504
-  },
-  "quiet": 100,
-  "noise_flags": [],
-  "air": 100,
-  "air_flags": [],
-  "safety": 81,
-  "crime": {
-   "rate": 75.5,
-   "burglary": 5.4,
-   "assault": 8.8,
-   "offences": 1508,
-   "population": 19969
-  },
-  "first_seen": "2026-12-08"
  },
  {
   "id": 6572344,
@@ -502424,8 +501559,8 @@
   "street": "113/75 Darling Road",
   "suburb": "Malvern East",
   "postcode": "3145",
-  "rent_text": "$375 pw",
-  "rent": 375,
+  "rent_text": "$368 pw",
+  "rent": 368,
   "beds": 1,
   "baths": 1,
   "cars": 1,
@@ -509980,9 +509115,9 @@
   "transit_score": 60,
   "agency": "Change Real Estate - Camberwell",
   "photos": [
+   "269455489/731a3402a04b82a54cc435f6-uploads_2F1797575538971-azvhqcyslgn-e6ccc9d3f9f8dfafdb84bedbc2a88249_2FIMG_0284-1797576251-primary.jpg",
    "269455486/b133cc114d8ecbc72b9f9a37-uploads_2F1797575538974-dnm37q9131-e6ccc9d3f9f8dfafdb84bedbc2a88249_2FIMG_0287-1797576241-primary.jpg",
    "269455487/bf51c025a105c0cb5148b4a0-uploads_2F1797575538976-u06es1gnnbq-e6ccc9d3f9f8dfafdb84bedbc2a88249_2FIMG_0290-1797576250-primary.jpg",
-   "269455489/731a3402a04b82a54cc435f6-uploads_2F1797575538971-azvhqcyslgn-e6ccc9d3f9f8dfafdb84bedbc2a88249_2FIMG_0284-1797576251-primary.jpg",
    "269455488/b27ceaf8fe991851a4bea4f9-uploads_2F1797575538973-bmknsto4ibt-e6ccc9d3f9f8dfafdb84bedbc2a88249_2FIMG_0285-1797576250-primary.jpg"
   ],
   "region": "East",
@@ -529367,6 +528502,1392 @@
    "population": 12675
   },
   "first_seen": "2026-08-05"
+ },
+ {
+  "id": 6517703,
+  "url": "https://www.rent.com.au/property/20-47-49-robinson-rd-hawthorn-vic-3122-6517703",
+  "type": "Apartment",
+  "street": "20/47-49 Robinson Road",
+  "suburb": "Hawthorn",
+  "postcode": "3122",
+  "rent_text": "$580 Per Week Partly Furnished",
+  "rent": 580,
+  "beds": 2,
+  "baths": 1,
+  "cars": 2,
+  "pets": false,
+  "lat": -37.833072,
+  "lng": 145.041322,
+  "available": "now",
+  "listed": "2026-10-19",
+  "walk_score": 59,
+  "transit_score": 68,
+  "agency": "JWC Property Group",
+  "photos": [
+   "268357413/63be52f80a1b584619073a9e-d38b2e27-1792367369-primary.jpg",
+   "268357729/f4fb9465311556c4bec9c87e-5b2b8021-1792367561-primary.jpg",
+   "268357727/1831e0cc499b36a685d285c1-6482c428-1792367561-primary.jpg",
+   "268357734/ae38e18fb3ac8d40cade7f6f-a7f50150-1792367564-primary.jpg"
+  ],
+  "region": "East",
+  "lga": "Boroondara",
+  "cbd_km": 6.7,
+  "near": {
+   "supermarket": {
+    "m": 1032,
+    "name": "Ritchies IGA"
+   },
+   "fresh": {
+    "m": 611,
+    "name": "Il Migliore"
+   },
+   "pharmacy": {
+    "m": 556,
+    "name": "David Ford Pharmacy"
+   },
+   "gp": {
+    "m": 1398,
+    "name": ""
+   },
+   "cafe": {
+    "m": 481,
+    "name": "Choi's"
+   },
+   "park": {
+    "m": 308,
+    "name": ""
+   },
+   "gym": {
+    "m": 264,
+    "name": ""
+   },
+   "library": {
+    "m": 1274,
+    "name": "Hawthorn Community Precinct"
+   },
+   "train": {
+    "m": 1346,
+    "name": "Kooyong"
+   },
+   "tram": {
+    "m": 498,
+    "name": "Stop 35: Robinson Road"
+   },
+   "bus": {
+    "m": 410,
+    "name": "Scotch Circuit/Auburn Road"
+   },
+   "bar": {
+    "m": 523,
+    "name": "Riversdale Hotel"
+   },
+   "cinema": {
+    "m": 1652,
+    "name": "Village Rivoli"
+   }
+  },
+  "counts": {
+   "cafe": 9,
+   "bar": 1,
+   "bus": 0,
+   "tram": 4,
+   "shops": 3
+  },
+  "met": [
+   "fresh",
+   "pharmacy",
+   "cafe",
+   "park",
+   "gym",
+   "pt"
+  ],
+  "twenty": 67,
+  "transit": 60,
+  "roads": {
+   "motorway": 656,
+   "motorway_name": "CityLink",
+   "major": 383,
+   "major_name": "Riversdale Road",
+   "rail": 985
+  },
+  "quiet": 100,
+  "noise_flags": [],
+  "air": 100,
+  "air_flags": [],
+  "safety": 75,
+  "crime": {
+   "rate": 87.5,
+   "burglary": 8.8,
+   "assault": 5.9,
+   "offences": 1954,
+   "population": 22322
+  },
+  "first_seen": "2026-10-20",
+  "gone": "2026-12-21"
+ },
+ {
+  "id": 6569169,
+  "url": "https://www.rent.com.au/property/g01-1-wilks-st-caulfield-north-vic-3161-6569169",
+  "type": "Apartment",
+  "street": "G01/1 Wilks Street",
+  "suburb": "Caulfield North",
+  "postcode": "3161",
+  "rent_text": "$900 pw",
+  "rent": 900,
+  "beds": 2,
+  "baths": 2,
+  "cars": 1,
+  "pets": false,
+  "lat": -37.862477,
+  "lng": 145.01418,
+  "available": "now",
+  "listed": "2026-12-09",
+  "walk_score": 70,
+  "transit_score": 72,
+  "agency": "For Sale By Owner",
+  "photos": [
+   "269301375/b0f3ccb7db21723de5ca46c8-be8e8483cb24e9a5a310586e9389a956-1796770365-primary.",
+   "269301412/2601fc12c1e91fbae0cee71d-b901c1c407ff372bce75ea575d893e2c-1796770518-primary.",
+   "269301413/c1626a927d6d95f9e6442566-8d156f64a2753d276e17d6f8896f7e3f-1796770520-primary.",
+   "269301414/e9bcfb29abee4a5a91b88827-c8e35ce529c72c335ffdb67368b6a69e-1796770520-primary."
+  ],
+  "region": "South-east",
+  "lga": "Glen Eira",
+  "cbd_km": 6.4,
+  "near": {
+   "supermarket": {
+    "m": 465,
+    "name": "Woolworths Metro"
+   },
+   "fresh": {
+    "m": 470,
+    "name": "Little Sister"
+   },
+   "pharmacy": {
+    "m": 476,
+    "name": "Your Pharmacy"
+   },
+   "gp": {
+    "m": 523,
+    "name": "East St Kilda Clinic"
+   },
+   "cafe": {
+    "m": 417,
+    "name": "Common Room Co"
+   },
+   "park": {
+    "m": 678,
+    "name": "Armadale Reserve"
+   },
+   "gym": {
+    "m": 404,
+    "name": ""
+   },
+   "library": {
+    "m": 1209,
+    "name": "German Club Tivoli"
+   },
+   "train": {
+    "m": 2901,
+    "name": "Ripponlea"
+   },
+   "tram": {
+    "m": 248,
+    "name": "Stop 40: Wattletree Road"
+   },
+   "bus": {
+    "m": 469,
+    "name": "Hughenden Rd/Orrong Rd"
+   },
+   "bar": {
+    "m": 1203,
+    "name": ""
+   },
+   "cinema": {
+    "m": 2630,
+    "name": "The Astor Theatre"
+   }
+  },
+  "counts": {
+   "cafe": 3,
+   "bar": 0,
+   "bus": 0,
+   "tram": 7,
+   "shops": 3
+  },
+  "met": [
+   "supermarket",
+   "fresh",
+   "pharmacy",
+   "gp",
+   "cafe",
+   "park",
+   "gym",
+   "pt"
+  ],
+  "twenty": 89,
+  "transit": 45,
+  "roads": {
+   "motorway": 2884,
+   "motorway_name": "Monash In - Toorak Ramp Of",
+   "major": 175,
+   "major_name": "Dandenong Road",
+   "rail": 762
+  },
+  "quiet": 100,
+  "noise_flags": [],
+  "air": 100,
+  "air_flags": [],
+  "safety": 93,
+  "crime": {
+   "rate": 56.4,
+   "burglary": 7.0,
+   "assault": 3.3,
+   "offences": 953,
+   "population": 16903
+  },
+  "first_seen": "2026-12-09",
+  "gone": "2026-12-21"
+ },
+ {
+  "id": 2579652,
+  "url": "https://www.rent.com.au/property/411-45-victoria-pde-collingwood-vic-3066-2579652",
+  "type": "Studio",
+  "street": "411/45 Victoria Parade",
+  "suburb": "Collingwood",
+  "postcode": "3066",
+  "rent_text": "$375 pw",
+  "rent": 375,
+  "beds": 1,
+  "baths": 1,
+  "cars": 0,
+  "pets": false,
+  "lat": -37.8087,
+  "lng": 144.98413,
+  "available": "17th February 2027",
+  "listed": "2026-12-15",
+  "walk_score": 96,
+  "transit_score": 100,
+  "agency": "Student Housing Australia",
+  "photos": [
+   "269389151/fb649e2f8228d08b10e93b8d-00304550_img_15-1797290330-primary.jpg",
+   "269389344/cf2028996a121a2b4a804325-00304550_img_16-1797290497-primary.jpg",
+   "269389342/baff078a9114e310b1ca2498-00304550_img_17-1797290497-primary.jpg",
+   "269389346/e3b5004a684f109433811563-00304550_img_18-1797290498-primary.jpg"
+  ],
+  "region": "Inner city",
+  "lga": "Yarra",
+  "cbd_km": 1.8,
+  "near": {
+   "supermarket": {
+    "m": 227,
+    "name": "IGA"
+   },
+   "fresh": {
+    "m": 386,
+    "name": "Fatto A Mano"
+   },
+   "pharmacy": {
+    "m": 227,
+    "name": "Slade Pharmacy"
+   },
+   "gp": {
+    "m": 44,
+    "name": "Dr Alice Huang"
+   },
+   "cafe": {
+    "m": 65,
+    "name": "Pizza Hut"
+   },
+   "park": {
+    "m": 204,
+    "name": ""
+   },
+   "gym": {
+    "m": 246,
+    "name": "The Strong Zone"
+   },
+   "library": {
+    "m": 625,
+    "name": ""
+   },
+   "train": {
+    "m": 988,
+    "name": "North Richmond"
+   },
+   "tram": {
+    "m": 143,
+    "name": "Stop 15: Smith Street"
+   },
+   "bus": {
+    "m": 22,
+    "name": "Smith Street/Victoria Parade"
+   },
+   "bar": {
+    "m": 104,
+    "name": "Baden Powell Hotel"
+   },
+   "cinema": {
+    "m": 264,
+    "name": "Eclipse Cinema"
+   }
+  },
+  "counts": {
+   "cafe": 73,
+   "bar": 25,
+   "bus": 2,
+   "tram": 7,
+   "shops": 9
+  },
+  "met": [
+   "supermarket",
+   "fresh",
+   "pharmacy",
+   "gp",
+   "cafe",
+   "park",
+   "gym",
+   "library",
+   "pt"
+  ],
+  "twenty": 100,
+  "transit": 85,
+  "roads": {
+   "motorway": 1630,
+   "motorway_name": "Hoddle Street Offramp",
+   "major": 19,
+   "major_name": "Victoria Parade",
+   "rail": 754
+  },
+  "quiet": 65,
+  "noise_flags": [
+   "On or beside a main road (Victoria Parade, 19 m)",
+   "1 pub/bar within 150 m"
+  ],
+  "air": 75,
+  "air_flags": [
+   "Fronts a main road (Victoria Parade)"
+  ],
+  "safety": 0,
+  "crime": {
+   "rate": 290.6,
+   "burglary": 23.1,
+   "assault": 26.0,
+   "offences": 2667,
+   "population": 9179
+  },
+  "first_seen": "2026-12-16",
+  "gone": "2026-12-21"
+ },
+ {
+  "id": 6537758,
+  "url": "https://www.rent.com.au/property/3-32-moonya-rd-carnegie-vic-3163-6537758",
+  "type": "Unit",
+  "street": "3/32 Moonya Road",
+  "suburb": "Carnegie",
+  "postcode": "3163",
+  "rent_text": "$550 pw",
+  "rent": 550,
+  "beds": 2,
+  "baths": 1,
+  "cars": 1,
+  "pets": false,
+  "lat": -37.896654,
+  "lng": 145.059471,
+  "available": "now",
+  "listed": "2026-11-09",
+  "walk_score": 58,
+  "transit_score": 60,
+  "agency": "G&H Property Group - Elsternwick",
+  "photos": [
+   "268777327/bffeaf59c13d48ff61bfcb28-175487661168956505-1794200167-primary.jpg",
+   "268777342/274375da4dd39cdd352da8ba-175487664679941736-1794200184-primary.jpg",
+   "268777343/58a8d6ea73fd64bd8e4f357a-175487664911729893-1794200182-primary.jpg",
+   "268777340/5bdea79986dee1cee09fdbbd-175487661623010530-1794200178-primary.jpg"
+  ],
+  "region": "South-east",
+  "lga": "Glen Eira",
+  "cbd_km": 11.9,
+  "near": {
+   "supermarket": {
+    "m": 901,
+    "name": "Pura Milk"
+   },
+   "fresh": {
+    "m": 1213,
+    "name": "Carnegie Poultry"
+   },
+   "pharmacy": {
+    "m": 1350,
+    "name": "Caremore Pharmacy Carnegie"
+   },
+   "gp": {
+    "m": 927,
+    "name": "Southern Dermatology"
+   },
+   "cafe": {
+    "m": 564,
+    "name": ""
+   },
+   "park": {
+    "m": 292,
+    "name": ""
+   },
+   "gym": {
+    "m": 181,
+    "name": ""
+   },
+   "library": {
+    "m": 794,
+    "name": ""
+   },
+   "train": {
+    "m": 2229,
+    "name": "Glen Huntly"
+   },
+   "tram": {
+    "m": 598,
+    "name": "Stop 68: Koornang Road"
+   },
+   "bus": {
+    "m": 163,
+    "name": "Warina Rd/Coorigil Rd"
+   },
+   "bar": {
+    "m": 1217,
+    "name": "Murrumbeena Wine Bar"
+   },
+   "cinema": {
+    "m": 3299,
+    "name": "Hoyts"
+   }
+  },
+  "counts": {
+   "cafe": 1,
+   "bar": 0,
+   "bus": 4,
+   "tram": 1,
+   "shops": 0
+  },
+  "met": [
+   "cafe",
+   "park",
+   "gym",
+   "library",
+   "pt"
+  ],
+  "twenty": 56,
+  "transit": 55,
+  "roads": {
+   "motorway": 2372,
+   "motorway_name": "Monash Freeway",
+   "major": 1057,
+   "major_name": "North Road",
+   "rail": 956
+  },
+  "quiet": 100,
+  "noise_flags": [],
+  "air": 100,
+  "air_flags": [],
+  "safety": 94,
+  "crime": {
+   "rate": 54.4,
+   "burglary": 5.1,
+   "assault": 4.9,
+   "offences": 974,
+   "population": 17909
+  },
+  "first_seen": "2026-11-10",
+  "gone": "2026-12-21"
+ },
+ {
+  "id": 6525543,
+  "url": "https://www.rent.com.au/property/409-270-king-st-melbourne-vic-3000-6525543",
+  "type": "Apartment",
+  "street": "409/270 King Street",
+  "suburb": "Melbourne",
+  "postcode": "3000",
+  "rent_text": "$700 pw",
+  "rent": 700,
+  "beds": 2,
+  "baths": 2,
+  "cars": 0,
+  "pets": false,
+  "lat": -37.813784,
+  "lng": 144.95481,
+  "available": "now",
+  "listed": "2026-10-27",
+  "walk_score": 99,
+  "transit_score": 100,
+  "agency": "Change Real Estate - Camberwell",
+  "photos": [
+   "269211949/56069ae2e8e7db2e4ec3bf8e-uploads_2F1796264658830-ay796msaonv-41b47547839bc74547bf028b8a914015_2FIMG_9378-1796264978-primary.JPG",
+   "268530034/f91f4ad650952c6f3a116445-uploads_2F1792972489183-v9p5ya1aj4l-b2d641664aafead00add824aed6d863c_2FIMG_3366-1793069535-primary.jpg",
+   "268530069/2d062748c62cc393f8acc75a-uploads_2F1792972489200-0esen9h3t0k-b2d641664aafead00add824aed6d863c_2FIMG_3373-1793069547-primary.jpg",
+   "268530067/c6b57884bffc5a5496ec17a7-uploads_2F1792972489181-qxcl3uo10wm-b2d641664aafead00add824aed6d863c_2FIMG_3364-1793069547-primary.jpg"
+  ],
+  "region": "Inner city",
+  "lga": "Melbourne",
+  "cbd_km": 1.2,
+  "near": {
+   "supermarket": {
+    "m": 359,
+    "name": "Crown Asian Supermarket"
+   },
+   "fresh": {
+    "m": 273,
+    "name": "Angliss Bake Shop"
+   },
+   "pharmacy": {
+    "m": 359,
+    "name": "Bourke Place Pharmacy"
+   },
+   "gp": {
+    "m": 425,
+    "name": "Era Health"
+   },
+   "cafe": {
+    "m": 42,
+    "name": "BBQ King"
+   },
+   "park": {
+    "m": 69,
+    "name": ""
+   },
+   "gym": {
+    "m": 355,
+    "name": ""
+   },
+   "library": {
+    "m": 352,
+    "name": "Legal Aid public law library"
+   },
+   "train": {
+    "m": 1490,
+    "name": "Flinders Street"
+   },
+   "tram": {
+    "m": 271,
+    "name": "Stop 1: Spencer Street/La Trobe Street"
+   },
+   "bus": {
+    "m": 80,
+    "name": "King Street/Lonsdale Street"
+   },
+   "bar": {
+    "m": 74,
+    "name": "The Golden Age"
+   },
+   "cinema": {
+    "m": 1118,
+    "name": "Hoyts Melbourne Central"
+   }
+  },
+  "counts": {
+   "cafe": 238,
+   "bar": 36,
+   "bus": 13,
+   "tram": 15,
+   "shops": 28
+  },
+  "met": [
+   "supermarket",
+   "fresh",
+   "pharmacy",
+   "gp",
+   "cafe",
+   "park",
+   "gym",
+   "library",
+   "pt"
+  ],
+  "twenty": 100,
+  "transit": 70,
+  "roads": {
+   "motorway": 1405,
+   "motorway_name": "Montague-West Gate In Ramp On",
+   "major": 18,
+   "major_name": "King Street",
+   "rail": 159
+  },
+  "quiet": 47,
+  "noise_flags": [
+   "On or beside a main road (King Street, 18 m)",
+   "Railway line 159 m away",
+   "3 pub/bar within 150 m"
+  ],
+  "air": 75,
+  "air_flags": [
+   "Fronts a main road (King Street)"
+  ],
+  "safety": 0,
+  "crime": {
+   "rate": 457.6,
+   "burglary": 21.3,
+   "assault": 43.8,
+   "offences": 25139,
+   "population": 54941
+  },
+  "first_seen": "2026-10-28",
+  "gone": "2026-12-21"
+ },
+ {
+  "id": 6484952,
+  "url": "https://www.rent.com.au/property/4307-560-lonsdale-st-melbourne-vic-3000-6484952",
+  "type": "Apartment",
+  "street": "4307/560 Lonsdale Street",
+  "suburb": "Melbourne",
+  "postcode": "3000",
+  "rent_text": "$800 pw",
+  "rent": 800,
+  "beds": 2,
+  "baths": 2,
+  "cars": 0,
+  "pets": false,
+  "lat": -37.813969,
+  "lng": 144.955653,
+  "available": "now",
+  "listed": "2026-09-10",
+  "walk_score": 98,
+  "transit_score": 100,
+  "agency": "MICM",
+  "photos": [
+   "269073299/f3529224a3f203d6da10f0f5-01949353_img_01-1795592095-primary.jpg",
+   "269073305/0ae8b7bb5d48e35685987d48-01949353_img_02-1795592142-primary.jpg",
+   "269073304/71922a4b0992d8bdec4f2a25-01949353_img_03-1795592141-primary.jpg",
+   "269073306/78160fa5716f74dd933bec1e-01949353_img_04-1795592142-primary.jpg"
+  ],
+  "region": "Inner city",
+  "lga": "Melbourne",
+  "cbd_km": 1.1,
+  "near": {
+   "supermarket": {
+    "m": 442,
+    "name": "Crown Asian Supermarket"
+   },
+   "fresh": {
+    "m": 280,
+    "name": "Amie's"
+   },
+   "pharmacy": {
+    "m": 305,
+    "name": "Bourke Place Pharmacy"
+   },
+   "gp": {
+    "m": 353,
+    "name": "Era Health"
+   },
+   "cafe": {
+    "m": 34,
+    "name": ""
+   },
+   "park": {
+    "m": 45,
+    "name": ""
+   },
+   "gym": {
+    "m": 370,
+    "name": ""
+   },
+   "library": {
+    "m": 273,
+    "name": "Legal Aid public law library"
+   },
+   "train": {
+    "m": 1392,
+    "name": "Flinders Street"
+   },
+   "tram": {
+    "m": 247,
+    "name": "Stop 7: Flagstaff Station"
+   },
+   "bus": {
+    "m": 52,
+    "name": "King Street/Lonsdale Street"
+   },
+   "bar": {
+    "m": 50,
+    "name": ""
+   },
+   "cinema": {
+    "m": 1048,
+    "name": "Hoyts Melbourne Central"
+   }
+  },
+  "counts": {
+   "cafe": 280,
+   "bar": 45,
+   "bus": 5,
+   "tram": 18,
+   "shops": 30
+  },
+  "met": [
+   "supermarket",
+   "fresh",
+   "pharmacy",
+   "gp",
+   "cafe",
+   "park",
+   "gym",
+   "library",
+   "pt"
+  ],
+  "twenty": 100,
+  "transit": 70,
+  "roads": {
+   "motorway": 1419,
+   "motorway_name": "Montague-West Gate In Ramp On",
+   "major": 81,
+   "major_name": "King Street",
+   "rail": 203
+  },
+  "quiet": 62,
+  "noise_flags": [
+   "Main road 81 m away (King Street)",
+   "Railway line 203 m away",
+   "5 pub/bar within 150 m"
+  ],
+  "air": 88,
+  "air_flags": [
+   "Main road 81 m away (King Street)"
+  ],
+  "safety": 0,
+  "crime": {
+   "rate": 457.6,
+   "burglary": 21.3,
+   "assault": 43.8,
+   "offences": 25139,
+   "population": 54941
+  },
+  "first_seen": "2026-10-16",
+  "gone": "2026-12-21"
+ },
+ {
+  "id": 6566807,
+  "url": "https://www.rent.com.au/property/4-24-loch-st-st-kilda-west-vic-3182-6566807",
+  "type": "Apartment",
+  "street": "4/24 Loch Street",
+  "suburb": "St Kilda West",
+  "postcode": "3182",
+  "rent_text": "$420 pw",
+  "rent": 420,
+  "beds": 1,
+  "baths": 1,
+  "cars": 1,
+  "pets": false,
+  "lat": -37.858107,
+  "lng": 144.973768,
+  "available": "now",
+  "listed": "2026-12-07",
+  "walk_score": 87,
+  "transit_score": 76,
+  "agency": "Biggin & Scott - St Kilda / Elwood",
+  "photos": [
+   "269262851/13d709830e8092ddf72b5723-dd903244-1796611048-primary.jpg",
+   "269262855/aae6077f148f099fb20d55e4-bdaafb22-1796611049-primary.jpg",
+   "269262853/3bd9bdc14d83c3b53e01e45b-10011750-1796611049-primary.jpg",
+   "269262854/136985fd10670d8f832630fe-f89432bd-1796611049-primary.jpg"
+  ],
+  "region": "Inner city",
+  "lga": "Port Phillip",
+  "cbd_km": 4.4,
+  "near": {
+   "supermarket": {
+    "m": 483,
+    "name": "Woolworths Metro"
+   },
+   "fresh": {
+    "m": 1130,
+    "name": "St Kilda Esplanade Market"
+   },
+   "pharmacy": {
+    "m": 470,
+    "name": "PharmaSave"
+   },
+   "gp": {
+    "m": 1513,
+    "name": "Health 104"
+   },
+   "cafe": {
+    "m": 333,
+    "name": "Cowderoy's Dairy"
+   },
+   "park": {
+    "m": 310,
+    "name": "Jacoby Reserve"
+   },
+   "gym": {
+    "m": 492,
+    "name": "St Kilda Sports Club"
+   },
+   "library": {
+    "m": 464,
+    "name": "Victorian Pride Centre"
+   },
+   "train": {
+    "m": 3540,
+    "name": "Ripponlea"
+   },
+   "tram": {
+    "m": 215,
+    "name": "Stop 142: Mary Street"
+   },
+   "bus": {
+    "m": 181,
+    "name": "Mary Street/Park Street"
+   },
+   "bar": {
+    "m": 381,
+    "name": "Beaconsfield Hotel"
+   },
+   "cinema": {
+    "m": 556,
+    "name": "Palace George"
+   }
+  },
+  "counts": {
+   "cafe": 28,
+   "bar": 13,
+   "bus": 3,
+   "tram": 11,
+   "shops": 3
+  },
+  "met": [
+   "supermarket",
+   "pharmacy",
+   "cafe",
+   "park",
+   "gym",
+   "library",
+   "pt"
+  ],
+  "twenty": 78,
+  "transit": 55,
+  "roads": {
+   "motorway": 3236,
+   "motorway_name": "CityLink",
+   "major": 109,
+   "major_name": "Canterbury Road",
+   "rail": 1502
+  },
+  "quiet": 85,
+  "noise_flags": [
+   "Main road 109 m away (Canterbury Road)"
+  ],
+  "air": 88,
+  "air_flags": [
+   "Main road 109 m away (Canterbury Road)"
+  ],
+  "safety": 76,
+  "crime": {
+   "rate": 84.7,
+   "burglary": 6.4,
+   "assault": 2.7,
+   "offences": 250,
+   "population": 2951
+  },
+  "first_seen": "2026-12-08",
+  "gone": "2026-12-21"
+ },
+ {
+  "id": 6548573,
+  "url": "https://www.rent.com.au/property/7-15-masters-st-caulfield-vic-3162-6548573",
+  "type": "Apartment",
+  "street": "7/15 Masters Street",
+  "suburb": "Caulfield",
+  "postcode": "3162",
+  "rent_text": "$590 pw",
+  "rent": 590,
+  "beds": 2,
+  "baths": 1,
+  "cars": 1,
+  "pets": false,
+  "lat": -37.886268,
+  "lng": 145.025179,
+  "available": "now",
+  "listed": "2026-11-19",
+  "walk_score": 79,
+  "transit_score": 62,
+  "agency": "Shape Property",
+  "photos": [
+   "268959287/9117c5bf3c2f9290d6af48e0-d7587c95-1795048561-primary.jpg",
+   "268959098/6c257e0c3962ae301512fd28-0fa0634e-1795048118-primary.jpg",
+   "268959286/91db3f1d24a1c4edd414d286-4a099424-1795048561-primary.jpg",
+   "268959289/4917da5169f20dcc5e61a4f4-a39ea208-1795048562-primary.jpg"
+  ],
+  "region": "South-east",
+  "lga": "Glen Eira",
+  "cbd_km": 9.1,
+  "near": {
+   "supermarket": {
+    "m": 339,
+    "name": "Foodworks"
+   },
+   "fresh": {
+    "m": 229,
+    "name": "Yumorganics"
+   },
+   "pharmacy": {
+    "m": 222,
+    "name": "Dartnells Compounding Pharmacy"
+   },
+   "gp": {
+    "m": 469,
+    "name": "Caulfield Natural Health Clinic"
+   },
+   "cafe": {
+    "m": 250,
+    "name": "Pot Luck"
+   },
+   "park": {
+    "m": 1024,
+    "name": ""
+   },
+   "gym": {
+    "m": 429,
+    "name": "Vision Personal Training"
+   },
+   "library": {
+    "m": 425,
+    "name": "Lamm Jewish Library of Australia"
+   },
+   "train": {
+    "m": 2003,
+    "name": "Glen Huntly"
+   },
+   "tram": {
+    "m": 177,
+    "name": "Stop 52: Jasmine Street"
+   },
+   "bus": {
+    "m": 907,
+    "name": "Hawthorn Road"
+   },
+   "bar": {
+    "m": 2090,
+    "name": "Via Campanella Cucina & Bar"
+   },
+   "cinema": {
+    "m": 2824,
+    "name": "Classic Cinema Elsternwick"
+   }
+  },
+  "counts": {
+   "cafe": 27,
+   "bar": 0,
+   "bus": 0,
+   "tram": 13,
+   "shops": 7
+  },
+  "met": [
+   "supermarket",
+   "fresh",
+   "pharmacy",
+   "gp",
+   "cafe",
+   "gym",
+   "library",
+   "pt"
+  ],
+  "twenty": 89,
+  "transit": 35,
+  "roads": {
+   "motorway": 3840,
+   "motorway_name": "Monash Freeway",
+   "major": 1719,
+   "major_name": "North Road",
+   "rail": 1521
+  },
+  "quiet": 100,
+  "noise_flags": [],
+  "air": 100,
+  "air_flags": [],
+  "safety": 84,
+  "crime": {
+   "rate": 70.8,
+   "burglary": 4.9,
+   "assault": 5.6,
+   "offences": 407,
+   "population": 5748
+  },
+  "first_seen": "2026-11-19",
+  "gone": "2026-12-21"
+ },
+ {
+  "id": 6546895,
+  "url": "https://www.rent.com.au/property/406-1-watts-st-box-hill-vic-3128-6546895",
+  "type": "Apartment",
+  "street": "406/1 Watts Street",
+  "suburb": "Box Hill",
+  "postcode": "3128",
+  "rent_text": "$520 pw",
+  "rent": 520,
+  "beds": 1,
+  "baths": 1,
+  "cars": 1,
+  "pets": null,
+  "lat": -37.817563,
+  "lng": 145.125175,
+  "available": "now",
+  "listed": "2026-11-18",
+  "walk_score": 96,
+  "transit_score": 69,
+  "agency": "Eighth Quarter Box Hill",
+  "photos": [
+   "268931023/45d98d293f6ba6e814b9e871-agent534_rental_extra_5338303-1794955648-primary.png",
+   "268931340/17ceed0772717521c27155d3-agent534_rental_extra_5338304-1794955929-primary.png",
+   "268931339/41bc7387a26f7934b093ee85-agent534_rental_extra_5338306-1794955929-primary.png",
+   "268931341/48dcb981acd8a4ece7485c7a-agent534_rental_extra_5338307-1794955929-primary.png"
+  ],
+  "region": "East",
+  "lga": "Whitehorse",
+  "cbd_km": 13.9,
+  "near": {
+   "supermarket": {
+    "m": 262,
+    "name": "Seoul Grocery"
+   },
+   "fresh": {
+    "m": 268,
+    "name": "Victorian Quality Butcher"
+   },
+   "pharmacy": {
+    "m": 86,
+    "name": "Chemist Warehouse"
+   },
+   "gp": {
+    "m": 91,
+    "name": "SIA Medical"
+   },
+   "cafe": {
+    "m": 142,
+    "name": "Chit Chat Cafe"
+   },
+   "park": {
+    "m": 112,
+    "name": ""
+   },
+   "gym": {
+    "m": 312,
+    "name": "Jetts Fitness"
+   },
+   "library": {
+    "m": 555,
+    "name": "Box Hill Library"
+   },
+   "train": {
+    "m": 1849,
+    "name": "Laburnum"
+   },
+   "tram": {
+    "m": 356,
+    "name": "Stop 58: Box Hill Central"
+   },
+   "bus": {
+    "m": 97,
+    "name": "Watts St/Whitehorse Rd"
+   },
+   "bar": {
+    "m": 3075,
+    "name": "Blackburn Hotel"
+   },
+   "cinema": {
+    "m": 4541,
+    "name": "Village Cinemas"
+   }
+  },
+  "counts": {
+   "cafe": 67,
+   "bar": 0,
+   "bus": 8,
+   "tram": 2,
+   "shops": 28
+  },
+  "met": [
+   "supermarket",
+   "fresh",
+   "pharmacy",
+   "gp",
+   "cafe",
+   "park",
+   "gym",
+   "library",
+   "pt"
+  ],
+  "twenty": 100,
+  "transit": 70,
+  "roads": {
+   "motorway": 2182,
+   "motorway_name": "Tram Road Offramp",
+   "major": 58,
+   "major_name": "Whitehorse Road",
+   "rail": 233
+  },
+  "quiet": 77,
+  "noise_flags": [
+   "Main road 58 m away (Whitehorse Road)",
+   "Railway line 233 m away"
+  ],
+  "air": 88,
+  "air_flags": [
+   "Main road 58 m away (Whitehorse Road)"
+  ],
+  "safety": 23,
+  "crime": {
+   "rate": 176.3,
+   "burglary": 10.5,
+   "assault": 13.3,
+   "offences": 2530,
+   "population": 14353
+  },
+  "first_seen": "2026-11-18",
+  "gone": "2026-12-21"
+ },
+ {
+  "id": 5487185,
+  "url": "https://www.rent.com.au/property/806-6-joseph-rd-footscray-vic-3011-5487185",
+  "type": "Apartment",
+  "street": "806/6 Joseph Road",
+  "suburb": "Footscray",
+  "postcode": "3011",
+  "rent_text": "$700 pw",
+  "rent": 700,
+  "beds": 2,
+  "baths": 2,
+  "cars": 1,
+  "pets": true,
+  "lat": -37.799423,
+  "lng": 144.909645,
+  "available": "now",
+  "listed": "2026-11-12",
+  "walk_score": 85,
+  "transit_score": 74,
+  "agency": "Motion Property",
+  "photos": [
+   "268851784/89d804112e4f9d1c169b016e-881124d4_2D2fa4_2Dc570_2D14f0_2D32ea35920e5b-1794461717-primary.jpg",
+   "246471932/8b77b26c17a7dbd3002dd642-040de87d_2D41b3_2D472d_2D13d1_2D3867ab77c47e-1700198215-primary.jpg",
+   "268851844/0917d979d46ad584102cec8f-c8a73ebd_2D3a67_2D042c_2Dc86c_2D36f70fe251d3-1794461928-primary.jpg",
+   "246471931/70a1882f998696afbd171608-115e9a00_2D1618_2D5d9e_2Df4ff_2D77f83d3a483d-1700198214-primary.jpg"
+  ],
+  "region": "West",
+  "lga": "Maribyrnong",
+  "cbd_km": 5.5,
+  "near": {
+   "supermarket": {
+    "m": 830,
+    "name": "Th\u00e0nh Ph\u00e1t"
+   },
+   "fresh": {
+    "m": 22,
+    "name": "Backyard"
+   },
+   "pharmacy": {
+    "m": 1006,
+    "name": "Thao Nguyen"
+   },
+   "gp": {
+    "m": 528,
+    "name": "Mandalay"
+   },
+   "cafe": {
+    "m": 71,
+    "name": "Little Bean Shop"
+   },
+   "park": {
+    "m": 198,
+    "name": ""
+   },
+   "gym": {
+    "m": 219,
+    "name": ""
+   },
+   "library": {
+    "m": 434,
+    "name": "Angliss Neighbourhood House"
+   },
+   "train": {
+    "m": 1737,
+    "name": "Flemington Racecourse"
+   },
+   "tram": {
+    "m": 977,
+    "name": "Stop 63: Footscray Market"
+   },
+   "bus": {
+    "m": 310,
+    "name": "Moreland Street/Hopkins Street"
+   },
+   "bar": {
+    "m": 483,
+    "name": "Back Alley Sally's"
+   },
+   "cinema": {
+    "m": 3221,
+    "name": "Sun Theatre"
+   }
+  },
+  "counts": {
+   "cafe": 8,
+   "bar": 4,
+   "bus": 2,
+   "tram": 0,
+   "shops": 2
+  },
+  "met": [
+   "fresh",
+   "gp",
+   "cafe",
+   "park",
+   "gym",
+   "library"
+  ],
+  "twenty": 67,
+  "transit": 53,
+  "roads": {
+   "motorway": 818,
+   "motorway_name": "West Gate Tunnel",
+   "major": 159,
+   "major_name": "Hopkins Street",
+   "rail": 95
+  },
+  "quiet": 80,
+  "noise_flags": [
+   "Railway line 95 m away"
+  ],
+  "air": 100,
+  "air_flags": [],
+  "safety": 0,
+  "crime": {
+   "rate": 256.7,
+   "burglary": 16.9,
+   "assault": 20.5,
+   "offences": 4397,
+   "population": 17131
+  },
+  "first_seen": "2026-11-13",
+  "gone": "2026-12-21"
+ },
+ {
+  "id": 6567557,
+  "url": "https://www.rent.com.au/property/19-goodenia-loop-cranbourne-west-vic-3977-6567557",
+  "type": "Unit",
+  "street": "19 Goodenia Loop",
+  "suburb": "Cranbourne West",
+  "postcode": "3977",
+  "rent_text": "$460 pw",
+  "rent": 460,
+  "beds": 2,
+  "baths": 1,
+  "cars": 1,
+  "pets": false,
+  "lat": -38.114241,
+  "lng": 145.243627,
+  "available": "7th January 2027",
+  "listed": "2026-12-07",
+  "walk_score": 45,
+  "transit_score": 26,
+  "agency": "First National Real Estate Hogan Riverso",
+  "photos": [
+   "269274966/ee240d90c669f53b179d65da-tfh14we57w7biqog5tghsh82zy6xpmj7-1796629267-primary.png",
+   "269274971/4b1c6d52015ed7d2a2a41bcc-lappb7agwnt25p0ghca3cf4rhobpybm4-1796629269-primary.jpg",
+   "269274970/cd0e2805dad470a0ef8702cb-ailgpiiinz0vzj70ds7v8s6m63vu8560-1796629269-primary.jpg",
+   "269274969/dde6f137c455056bc020ca5c-z3s7t485n5wdaomm7zgm0j8jidqbv1ev-1796629269-primary.jpg"
+  ],
+  "region": "South-east",
+  "lga": "Casey",
+  "cbd_km": 40.8,
+  "near": {
+   "supermarket": {
+    "m": 391,
+    "name": "IGA"
+   },
+   "fresh": {
+    "m": 2390,
+    "name": "Balay's Specials Bakery"
+   },
+   "pharmacy": {
+    "m": 362,
+    "name": "Pharmacy 4 Less"
+   },
+   "gp": {
+    "m": 384,
+    "name": "Doctors of Cranbourne Bulk Billing Clinic"
+   },
+   "cafe": {
+    "m": 392,
+    "name": "Kami"
+   },
+   "park": {
+    "m": 187,
+    "name": ""
+   },
+   "gym": {
+    "m": 364,
+    "name": "Snap Fitness"
+   },
+   "library": {
+    "m": 9999,
+    "name": ""
+   },
+   "train": {
+    "m": 4724,
+    "name": "Cranbourne"
+   },
+   "tram": {
+    "m": 9999,
+    "name": ""
+   },
+   "bus": {
+    "m": 368,
+    "name": "Cranbourne South West PS"
+   },
+   "bar": {
+    "m": 4127,
+    "name": "Trios"
+   },
+   "cinema": {
+    "m": 9999,
+    "name": ""
+   }
+  },
+  "counts": {
+   "cafe": 2,
+   "bar": 0,
+   "bus": 2,
+   "tram": 0,
+   "shops": 2
+  },
+  "met": [
+   "supermarket",
+   "pharmacy",
+   "gp",
+   "cafe",
+   "park",
+   "gym"
+  ],
+  "twenty": 67,
+  "transit": 20,
+  "roads": {
+   "motorway": 6879,
+   "motorway_name": "EastLink",
+   "major": 679,
+   "major_name": "Cranbourne-Frankston Road",
+   "rail": 3504
+  },
+  "quiet": 100,
+  "noise_flags": [],
+  "air": 100,
+  "air_flags": [],
+  "safety": 81,
+  "crime": {
+   "rate": 75.5,
+   "burglary": 5.4,
+   "assault": 8.8,
+   "offences": 1508,
+   "population": 19969
+  },
+  "first_seen": "2026-12-08",
+  "gone": "2026-12-21"
  },
  {
   "id": 6560550,
@@ -733343,903 +733864,5 @@
   },
   "first_seen": "2026-11-14",
   "gone": "2026-12-08"
- },
- {
-  "id": 6480276,
-  "url": "https://www.rent.com.au/property/3205-228-la-trobe-st-melbourne-vic-3000-6480276",
-  "type": "Apartment",
-  "street": "3205/228 La Trobe Street",
-  "suburb": "Melbourne",
-  "postcode": "3000",
-  "rent_text": "$780 pw",
-  "rent": 780,
-  "beds": 2,
-  "baths": 1,
-  "cars": 0,
-  "pets": false,
-  "lat": -37.809773,
-  "lng": 144.962469,
-  "available": "now",
-  "listed": "2026-09-04",
-  "walk_score": 99,
-  "transit_score": 100,
-  "agency": "No Agent Property",
-  "photos": [
-   "268322877/0b9da45d3435ae7c22c26b16-baaa9cda3f153c2c68f2629c5e1c83b60357471c-1794360750-primary.",
-   "268322883/4d2feec3656f5f18432599c8-a4c5c1dcb78127dfc7c99609465470648307317b-1794360754-primary.",
-   "268322885/1d6f678616253d36dcd88bc5-916b5dcff5b0085b214cf72e99e56794cc994eff-1794360757-primary.",
-   "268322884/b51a05b078daa20ab8f067ff-cdd4593a335b6c9cdcd06d796dcaa5d479e4d51a-1794360761-primary."
-  ],
-  "region": "Inner city",
-  "lga": "Melbourne",
-  "cbd_km": 1.0,
-  "near": {
-   "supermarket": {
-    "m": 27,
-    "name": "Hanaromart"
-   },
-   "fresh": {
-    "m": 69,
-    "name": "Coppepan Japanese Bakery"
-   },
-   "pharmacy": {
-    "m": 243,
-    "name": "Priceline Pharmacy"
-   },
-   "gp": {
-    "m": 205,
-    "name": "Medical Hub @ RMIT"
-   },
-   "cafe": {
-    "m": 30,
-    "name": "Karomi Cafe"
-   },
-   "park": {
-    "m": 208,
-    "name": ""
-   },
-   "gym": {
-    "m": 180,
-    "name": "RMIT A'Beckett Urban Square"
-   },
-   "library": {
-    "m": 287,
-    "name": "RMIT Swanston Library"
-   },
-   "train": {
-    "m": 1324,
-    "name": "Flinders Street"
-   },
-   "tram": {
-    "m": 165,
-    "name": "Stop 5: Melbourne Central Station"
-   },
-   "bus": {
-    "m": 120,
-    "name": "Melbourne Central rail replacement stop"
-   },
-   "bar": {
-    "m": 84,
-    "name": "Bar Kaeru"
-   },
-   "cinema": {
-    "m": 115,
-    "name": "Hoyts Melbourne Central"
-   }
-  },
-  "counts": {
-   "cafe": 455,
-   "bar": 67,
-   "bus": 4,
-   "tram": 16,
-   "shops": 71
-  },
-  "met": [
-   "supermarket",
-   "fresh",
-   "pharmacy",
-   "gp",
-   "cafe",
-   "park",
-   "gym",
-   "library",
-   "pt"
-  ],
-  "twenty": 100,
-  "transit": 70,
-  "roads": {
-   "motorway": 1721,
-   "motorway_name": "West Gate In - Power Ramp Of",
-   "major": 341,
-   "major_name": "Victoria Street",
-   "rail": 13
-  },
-  "quiet": 65,
-  "noise_flags": [
-   "Railway line 13 m away",
-   "6 pub/bar within 150 m"
-  ],
-  "air": 100,
-  "air_flags": [],
-  "safety": 0,
-  "crime": {
-   "rate": 457.6,
-   "burglary": 21.3,
-   "assault": 43.8,
-   "offences": 25139,
-   "population": 54941
-  },
-  "first_seen": "2026-10-16",
-  "gone": "2026-12-06"
- },
- {
-  "id": 6311661,
-  "url": "https://www.rent.com.au/property/1008-455-elizabeth-st-melbourne-vic-3000-6311661",
-  "type": "Apartment",
-  "street": "1008/455 Elizabeth Street",
-  "suburb": "Melbourne",
-  "postcode": "3000",
-  "rent_text": "$580 pw",
-  "rent": 580,
-  "beds": 2,
-  "baths": 1,
-  "cars": 0,
-  "pets": null,
-  "lat": -37.808429,
-  "lng": 144.960206,
-  "available": "now",
-  "listed": "2026-03-03",
-  "walk_score": 99,
-  "transit_score": 100,
-  "agency": "Elite Real Estate",
-  "photos": [
-   "263839839/d44cb5719137d37166641af8-04d225e5-1772512908-primary.jpg",
-   "263840304/7da92a47570621952c3f1b88-d5fe319c-1772513121-primary.jpg",
-   "263840300/7c8c255cd2fec85ac16d9f13-e9c6ea3b-1772513120-primary.jpg",
-   "263840298/6cd89266158ff8dcd6ba5f7f-67d63a60-1772513120-primary.jpg"
-  ],
-  "region": "Inner city",
-  "lga": "Melbourne",
-  "cbd_km": 1.2,
-  "near": {
-   "supermarket": {
-    "m": 64,
-    "name": "Hometown Asian Supermarket"
-   },
-   "fresh": {
-    "m": 148,
-    "name": "Publique"
-   },
-   "pharmacy": {
-    "m": 274,
-    "name": "Victoria Market Pharmacy"
-   },
-   "gp": {
-    "m": 251,
-    "name": "Central City Community Health Service"
-   },
-   "cafe": {
-    "m": 18,
-    "name": "Malaysian Laksa House"
-   },
-   "park": {
-    "m": 186,
-    "name": ""
-   },
-   "gym": {
-    "m": 210,
-    "name": "RMIT A'Beckett Urban Square"
-   },
-   "library": {
-    "m": 228,
-    "name": "narrm ngarrgu Library and Family Services"
-   },
-   "train": {
-    "m": 1604,
-    "name": "Flinders Street"
-   },
-   "tram": {
-    "m": 230,
-    "name": "Stop 7: Queen Victoria Market"
-   },
-   "bus": {
-    "m": 328,
-    "name": "A'Beckett Street/Queen Street"
-   },
-   "bar": {
-    "m": 55,
-    "name": "Kicks"
-   },
-   "cinema": {
-    "m": 435,
-    "name": "Hoyts Melbourne Central"
-   }
-  },
-  "counts": {
-   "cafe": 325,
-   "bar": 48,
-   "bus": 2,
-   "tram": 19,
-   "shops": 60
-  },
-  "met": [
-   "supermarket",
-   "fresh",
-   "pharmacy",
-   "gp",
-   "cafe",
-   "park",
-   "gym",
-   "library",
-   "pt"
-  ],
-  "twenty": 100,
-  "transit": 70,
-  "roads": {
-   "motorway": 1898,
-   "motorway_name": "West Gate In - Power Ramp Of",
-   "major": 221,
-   "major_name": "Victoria Street",
-   "rail": 220
-  },
-  "quiet": 87,
-  "noise_flags": [
-   "Railway line 220 m away",
-   "1 pub/bar within 150 m"
-  ],
-  "air": 100,
-  "air_flags": [],
-  "safety": 0,
-  "crime": {
-   "rate": 457.6,
-   "burglary": 21.3,
-   "assault": 43.8,
-   "offences": 25139,
-   "population": 54941
-  },
-  "first_seen": "2026-03-03",
-  "gone": "2026-12-06"
- },
- {
-  "id": 6311186,
-  "url": "https://www.rent.com.au/property/106-139-bourke-st-melbourne-vic-3000-6311186",
-  "type": "Apartment",
-  "street": "106/139 Bourke Street",
-  "suburb": "Melbourne",
-  "postcode": "3000",
-  "rent_text": "$525 pw",
-  "rent": 525,
-  "beds": 1,
-  "baths": 1,
-  "cars": 0,
-  "pets": false,
-  "lat": -37.812722,
-  "lng": 144.969135,
-  "available": "now",
-  "listed": "2026-03-03",
-  "walk_score": 100,
-  "transit_score": 100,
-  "agency": "Dynamic Residential",
-  "photos": [
-   "263833012/f63d3c91d743f72b26f54fb1-ad58006e-4e0e-7cd9-aa15-45713f646929-1775609284-primary.jpg",
-   "263833013/a88d510a07a6e4e3a88d4d87-ad58006e-4e0e-7d53-990a-15cccf84fe42-1775609284-primary.jpg",
-   "263833019/e7afe661d1aae9ce876f86a3-b4020048-a5dd-4971-b03f-1af5877b226a-1775609285-primary.jpg",
-   "263833016/094c1c745d73caf3fe7e7872-b402004f-9b92-4701-925d-029bb62854d4-1775609286-primary.jpg"
-  ],
-  "region": "Inner city",
-  "lga": "Melbourne",
-  "cbd_km": 0.6,
-  "near": {
-   "supermarket": {
-    "m": 208,
-    "name": "Tang Asian Grocery"
-   },
-   "fresh": {
-    "m": 142,
-    "name": "Brioche By Philip"
-   },
-   "pharmacy": {
-    "m": 130,
-    "name": "Ramsay Pharmacy"
-   },
-   "gp": {
-    "m": 448,
-    "name": "Melbourne City Medical Centre"
-   },
-   "cafe": {
-    "m": 6,
-    "name": "Izakaya Hachibeh"
-   },
-   "park": {
-    "m": 176,
-    "name": ""
-   },
-   "gym": {
-    "m": 233,
-    "name": "Absolute MMA CBD"
-   },
-   "library": {
-    "m": 602,
-    "name": "State Library Victoria"
-   },
-   "train": {
-    "m": 873,
-    "name": "Flinders Street"
-   },
-   "tram": {
-    "m": 40,
-    "name": "Stop 7: Russell Street"
-   },
-   "bus": {
-    "m": 326,
-    "name": "Exhibition Street/Lonsdale Street"
-   },
-   "bar": {
-    "m": 76,
-    "name": "Welcome Stranger"
-   },
-   "cinema": {
-    "m": 221,
-    "name": "Chinatown Cinema"
-   }
-  },
-  "counts": {
-   "cafe": 462,
-   "bar": 96,
-   "bus": 1,
-   "tram": 21,
-   "shops": 46
-  },
-  "met": [
-   "supermarket",
-   "fresh",
-   "pharmacy",
-   "gp",
-   "cafe",
-   "park",
-   "gym",
-   "library",
-   "pt"
-  ],
-  "twenty": 100,
-  "transit": 85,
-  "roads": {
-   "motorway": 1338,
-   "motorway_name": "CityLink",
-   "major": 578,
-   "major_name": "Victoria Parade",
-   "rail": 310
-  },
-  "quiet": 85,
-  "noise_flags": [
-   "11 pub/bar within 150 m"
-  ],
-  "air": 100,
-  "air_flags": [],
-  "safety": 0,
-  "crime": {
-   "rate": 457.6,
-   "burglary": 21.3,
-   "assault": 43.8,
-   "offences": 25139,
-   "population": 54941
-  },
-  "first_seen": "2026-03-03",
-  "gone": "2026-12-06"
- },
- {
-  "id": 6560354,
-  "url": "https://www.rent.com.au/property/b515-348-macaulay-rd-kensington-vic-3031-6560354",
-  "type": "Apartment",
-  "street": "B515/348 Macaulay Road",
-  "suburb": "Kensington",
-  "postcode": "3031",
-  "rent_text": "$820 p/w + 6 Weeks Rent Free*",
-  "rent": 820,
-  "beds": 1,
-  "baths": 1,
-  "cars": 0,
-  "pets": true,
-  "lat": -37.794629,
-  "lng": 144.934247,
-  "available": "11th December 2026",
-  "listed": "2026-12-01",
-  "walk_score": 90,
-  "transit_score": 75,
-  "agency": "LOCAL: Residential",
-  "photos": [
-   "269155196/e13bac480bb92c90986ccb95-02009536_img_40-1796084623-primary.jpg",
-   "269155199/e42212403866e63e3cf1c804-02009536_img_41-1796084630-primary.jpg",
-   "269155198/2bbf7f2d6da4b2dcb1b6af1c-02009536_img_24-1796084630-primary.jpg",
-   "269155197/e959b1f1148101733fe8043c-02009536_img_06-1796084630-primary.jpg"
-  ],
-  "region": "Inner city",
-  "lga": "Melbourne",
-  "cbd_km": 3.9,
-  "near": {
-   "supermarket": {
-    "m": 503,
-    "name": "Foodworks"
-   },
-   "fresh": {
-    "m": 529,
-    "name": "Mamma's Grocers"
-   },
-   "pharmacy": {
-    "m": 452,
-    "name": "Nearby Discount Pharmacy"
-   },
-   "gp": {
-    "m": 443,
-    "name": "Kensington Healthcare"
-   },
-   "cafe": {
-    "m": 20,
-    "name": "Rumble Coffee Espresso Bar"
-   },
-   "park": {
-    "m": 294,
-    "name": ""
-   },
-   "gym": {
-    "m": 295,
-    "name": "Do Pilates Kensington"
-   },
-   "library": {
-    "m": 694,
-    "name": "AMSSA Youth Connect"
-   },
-   "train": {
-    "m": 213,
-    "name": "Macaulay"
-   },
-   "tram": {
-    "m": 862,
-    "name": "Stop 23: Stubbs Street"
-   },
-   "bus": {
-    "m": 50,
-    "name": "Albermarle Street/Macaulay Road"
-   },
-   "bar": {
-    "m": 272,
-    "name": ""
-   },
-   "cinema": {
-    "m": 2452,
-    "name": "Hoyts"
-   }
-  },
-  "counts": {
-   "cafe": 23,
-   "bar": 5,
-   "bus": 6,
-   "tram": 0,
-   "shops": 7
-  },
-  "met": [
-   "supermarket",
-   "fresh",
-   "pharmacy",
-   "gp",
-   "cafe",
-   "park",
-   "gym",
-   "library",
-   "pt"
-  ],
-  "twenty": 100,
-  "transit": 83,
-  "roads": {
-   "motorway": 152,
-   "motorway_name": "CityLink",
-   "major": 656,
-   "major_name": "Racecourse Road",
-   "rail": 160
-  },
-  "quiet": 67,
-  "noise_flags": [
-   "Freeway 152 m away (CityLink)",
-   "Railway line 160 m away"
-  ],
-  "air": 80,
-  "air_flags": [
-   "Freeway 152 m away (CityLink)"
-  ],
-  "safety": 51,
-  "crime": {
-   "rate": 128.1,
-   "burglary": 9.5,
-   "assault": 7.4,
-   "offences": 1376,
-   "population": 10745
-  },
-  "first_seen": "2026-12-01",
-  "gone": "2026-12-06"
- },
- {
-  "id": 6252770,
-  "url": "https://www.rent.com.au/property/115-eastwood-st-kensington-vic-3031-6252770",
-  "type": "House",
-  "street": "115 Eastwood Street",
-  "suburb": "Kensington",
-  "postcode": "3031",
-  "rent_text": "$900 pw",
-  "rent": 900,
-  "beds": 2,
-  "baths": 1,
-  "cars": 2,
-  "pets": true,
-  "lat": -37.792628,
-  "lng": 144.930748,
-  "available": "now",
-  "listed": "2026-10-05",
-  "walk_score": 91,
-  "transit_score": 75,
-  "agency": "RentBetter",
-  "photos": [
-   "268181881/c3ef76683db816a6de70c69f-09bd53218d420f437f48c072344281f09d65cac0a1277b49d2c001fd1a324313-1791327636-primary.jpg",
-   "268182047/3927967a8ed4f72afac52c94-3a4c13380716652fce8220812d3332c8b4d12759286b752d02883f183827453b-1791328085-primary.jpg",
-   "261799041/5900bbbd28f0d61d3f099af9-9ddd8d9f45164686ffc7bd8854fc78a77ae9a996a44e29525bd97b4dd30fb53a-1767430936-primary.jpg",
-   "261799042/b045a10135186bd0e50ca816-9518ef68619030848eca77c36dba53596255d9140e2f46b409463fb82e94268c-1767430946-primary.jpg"
-  ],
-  "region": "Inner city",
-  "lga": "Melbourne",
-  "cbd_km": 4.3,
-  "near": {
-   "supermarket": {
-    "m": 263,
-    "name": "Foodworks"
-   },
-   "fresh": {
-    "m": 270,
-    "name": "Mamma's Grocers"
-   },
-   "pharmacy": {
-    "m": 293,
-    "name": "Nearby Discount Pharmacy"
-   },
-   "gp": {
-    "m": 291,
-    "name": "Kensington Healthcare"
-   },
-   "cafe": {
-    "m": 150,
-    "name": "Pimm"
-   },
-   "park": {
-    "m": 172,
-    "name": ""
-   },
-   "gym": {
-    "m": 465,
-    "name": "Do Pilates Kensington"
-   },
-   "library": {
-    "m": 338,
-    "name": "Kensington Neighbourhood House"
-   },
-   "train": {
-    "m": 189,
-    "name": "Kensington"
-   },
-   "tram": {
-    "m": 621,
-    "name": "Stop 25: Wellington Street"
-   },
-   "bus": {
-    "m": 214,
-    "name": "Kensington Station rail replacement stop"
-   },
-   "bar": {
-    "m": 166,
-    "name": "White Rabbit Record Bar"
-   },
-   "cinema": {
-    "m": 2810,
-    "name": "Hoyts"
-   }
-  },
-  "counts": {
-   "cafe": 39,
-   "bar": 9,
-   "bus": 3,
-   "tram": 0,
-   "shops": 13
-  },
-  "met": [
-   "supermarket",
-   "fresh",
-   "pharmacy",
-   "gp",
-   "cafe",
-   "park",
-   "gym",
-   "library",
-   "pt"
-  ],
-  "twenty": 100,
-  "transit": 83,
-  "roads": {
-   "motorway": 481,
-   "motorway_name": "Racecourse Road Offramp",
-   "major": 475,
-   "major_name": "Racecourse Road",
-   "rail": 41
-  },
-  "quiet": 65,
-  "noise_flags": [
-   "Freeway within 500 m (Racecourse Road Offramp)",
-   "Railway line 41 m away",
-   "1 pub/bar within 150 m"
-  ],
-  "air": 92,
-  "air_flags": [
-   "Freeway 481 m away"
-  ],
-  "safety": 51,
-  "crime": {
-   "rate": 128.1,
-   "burglary": 9.5,
-   "assault": 7.4,
-   "offences": 1376,
-   "population": 10745
-  },
-  "first_seen": "2026-10-15",
-  "gone": "2026-12-06"
- },
- {
-  "id": 3033495,
-  "url": "https://www.rent.com.au/property/2003-160-victoria-st-carlton-vic-3053-3033495",
-  "type": "Apartment",
-  "street": "2003/160 Victoria Street",
-  "suburb": "Carlton",
-  "postcode": "3053",
-  "rent_text": "$750 pw",
-  "rent": 750,
-  "beds": 1,
-  "baths": 1,
-  "cars": 0,
-  "pets": false,
-  "lat": -37.806335,
-  "lng": 144.961908,
-  "available": "now",
-  "listed": "2026-03-02",
-  "walk_score": 99,
-  "transit_score": 100,
-  "agency": "Cubbi",
-  "photos": [
-   "266097373/032c9d4da344ac0adde8eb4d-agent1151_extra_rental_5077626-1779930196-primary.jpg",
-   "266097641/8dacbe293f4aafd9cd92e3dc-agent1151_extra_rental_5077627-1779930553-primary.jpg",
-   "266097642/3a13e6a2b2e1594f79012a26-agent1151_extra_rental_5077628-1779930553-primary.jpg",
-   "266097645/580c68293a568192b4258ad4-agent1151_extra_rental_5077629-1779930554-primary.jpg"
-  ],
-  "region": "Inner city",
-  "lga": "Melbourne",
-  "cbd_km": 1.4,
-  "near": {
-   "supermarket": {
-    "m": 19,
-    "name": "Mr. Dad Super Market"
-   },
-   "fresh": {
-    "m": 88,
-    "name": "Mill\u00e9 & B Patisserie"
-   },
-   "pharmacy": {
-    "m": 296,
-    "name": "Victoria Market Pharmacy"
-   },
-   "gp": {
-    "m": 151,
-    "name": "Central City Community Health Service"
-   },
-   "cafe": {
-    "m": 115,
-    "name": "Nisa's Thai Street Food"
-   },
-   "park": {
-    "m": 434,
-    "name": "Eight Hour Reserve"
-   },
-   "gym": {
-    "m": 163,
-    "name": "Hardrock"
-   },
-   "library": {
-    "m": 166,
-    "name": "Drill Hall (for Praying Jum'ah)"
-   },
-   "train": {
-    "m": 1813,
-    "name": "Flinders Street"
-   },
-   "tram": {
-    "m": 162,
-    "name": "Stop 4: Queensberry Street"
-   },
-   "bus": {
-    "m": 457,
-    "name": "Old Melbourne Gaol/Russell Street"
-   },
-   "bar": {
-    "m": 104,
-    "name": "Bar And Bistro"
-   },
-   "cinema": {
-    "m": 563,
-    "name": "Hoyts Melbourne Central"
-   }
-  },
-  "counts": {
-   "cafe": 274,
-   "bar": 33,
-   "bus": 0,
-   "tram": 13,
-   "shops": 59
-  },
-  "met": [
-   "supermarket",
-   "fresh",
-   "pharmacy",
-   "gp",
-   "cafe",
-   "park",
-   "gym",
-   "library",
-   "pt"
-  ],
-  "twenty": 100,
-  "transit": 60,
-  "roads": {
-   "motorway": 2105,
-   "motorway_name": "West Gate In - Power Ramp Of",
-   "major": 15,
-   "major_name": "Victoria Street",
-   "rail": 44
-  },
-  "quiet": 45,
-  "noise_flags": [
-   "On or beside a main road (Victoria Street, 15 m)",
-   "Railway line 44 m away",
-   "1 pub/bar within 150 m"
-  ],
-  "air": 75,
-  "air_flags": [
-   "Fronts a main road (Victoria Street)"
-  ],
-  "safety": 11,
-  "crime": {
-   "rate": 197.7,
-   "burglary": 16.7,
-   "assault": 12.2,
-   "offences": 3174,
-   "population": 16055
-  },
-  "first_seen": "2026-10-15",
-  "gone": "2026-12-06"
- },
- {
-  "id": 5670624,
-  "url": "https://www.rent.com.au/property/14-29-albert-ave-springvale-vic-3171-5670624",
-  "type": "Apartment",
-  "street": "14/29 Albert Avenue",
-  "suburb": "Springvale",
-  "postcode": "3171",
-  "rent_text": "$485 pw",
-  "rent": 485,
-  "beds": 2,
-  "baths": 1,
-  "cars": 1,
-  "pets": false,
-  "lat": -37.950465,
-  "lng": 145.146385,
-  "available": "now",
-  "listed": "2026-03-05",
-  "walk_score": 79,
-  "transit_score": 52,
-  "agency": "Century 21 Theresa Huynh",
-  "photos": [
-   "249981679/839c498cf2d4a3782a303585-394655_3207416original.0x0-1715835247-primary.jpg",
-   "249982174/24dae57c3aa3607136b50aec-394655_5835895original.0x0-1715835942-primary.jpg",
-   "249982875/529e3055571bf1bec53dc168-394655_5835948original.0x0-1715837108-primary.jpg",
-   "249982173/25ee0a67f43cc4265244bb5c-394655_5835897original.0x0-1715835942-primary.jpg"
-  ],
-  "region": "South-east",
-  "lga": "Greater Dandenong",
-  "cbd_km": 21.5,
-  "near": {
-   "supermarket": {
-    "m": 468,
-    "name": "KFL Supermarkets"
-   },
-   "fresh": {
-    "m": 469,
-    "name": "Ben Thanh Hot Bread & Cakes"
-   },
-   "pharmacy": {
-    "m": 525,
-    "name": "Lee Pharmacy"
-   },
-   "gp": {
-    "m": 354,
-    "name": "Gastro Medicine & Endoscopy"
-   },
-   "cafe": {
-    "m": 455,
-    "name": "Dao Vien 2"
-   },
-   "park": {
-    "m": 369,
-    "name": ""
-   },
-   "gym": {
-    "m": 849,
-    "name": "Anytime Fitness"
-   },
-   "library": {
-    "m": 588,
-    "name": "The Little Library"
-   },
-   "train": {
-    "m": 9999,
-    "name": ""
-   },
-   "tram": {
-    "m": 9999,
-    "name": ""
-   },
-   "bus": {
-    "m": 250,
-    "name": ""
-   },
-   "bar": {
-    "m": 630,
-    "name": ""
-   },
-   "cinema": {
-    "m": 4224,
-    "name": "Village Cinemas"
-   }
-  },
-  "counts": {
-   "cafe": 81,
-   "bar": 1,
-   "bus": 1,
-   "tram": 0,
-   "shops": 51
-  },
-  "met": [
-   "supermarket",
-   "fresh",
-   "pharmacy",
-   "gp",
-   "cafe",
-   "park",
-   "library"
-  ],
-  "twenty": 78,
-  "transit": 20,
-  "roads": {
-   "motorway": 2567,
-   "motorway_name": "",
-   "major": 537,
-   "major_name": "Springvale Road",
-   "rail": 508
-  },
-  "quiet": 100,
-  "noise_flags": [],
-  "air": 100,
-  "air_flags": [],
-  "safety": 44,
-  "crime": {
-   "rate": 140.8,
-   "burglary": 8.1,
-   "assault": 9.9,
-   "offences": 3122,
-   "population": 22174
-  },
-  "first_seen": "2026-03-05",
-  "gone": "2026-12-06"
  }
 ]

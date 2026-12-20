@@ -27,7 +27,7 @@
  "ABI Real Estate": {
   "reviews": null,
   "cav": [],
-  "listings": 4
+  "listings": 3
  },
  "AMI Real Estate": {
   "reviews": null,
@@ -87,7 +87,7 @@
  "Area Specialist - Keysborough": {
   "reviews": null,
   "cav": [],
-  "listings": 66
+  "listings": 65
  },
  "Area Specialist Casey": {
   "reviews": null,
@@ -1151,7 +1151,7 @@
  "Cedar Elm Property": {
   "reviews": null,
   "cav": [],
-  "listings": 30
+  "listings": 29
  },
  "Century 21 Hulstaert Estate Agents": {
   "reviews": {
@@ -1223,7 +1223,7 @@
    "level": "brand"
   },
   "cav": [],
-  "listings": 26
+  "listings": 25
  },
  "Cercle Property": {
   "reviews": null,
@@ -1324,7 +1324,7 @@
    "level": "office"
   },
   "cav": [],
-  "listings": 27
+  "listings": 26
  },
  "D'Aprano Real Estate Solutions": {
   "reviews": null,
@@ -1417,7 +1417,7 @@
  "Elite Real Estate": {
   "reviews": null,
   "cav": [],
-  "listings": 34
+  "listings": 33
  },
  "Est8 Agent": {
   "reviews": null,
@@ -1753,7 +1753,7 @@
    "level": "office"
   },
   "cav": [],
-  "listings": 39
+  "listings": 38
  },
  "Forge Group Australia": {
   "reviews": null,
@@ -2154,7 +2154,7 @@
  "Hodges - Brighton": {
   "reviews": null,
   "cav": [],
-  "listings": 9
+  "listings": 7
  },
  "Hodges Bentleigh": {
   "reviews": null,
@@ -2194,7 +2194,7 @@
  "Hudson Bond": {
   "reviews": null,
   "cav": [],
-  "listings": 41
+  "listings": 42
  },
  "Hunter French Real Estate": {
   "reviews": null,
@@ -2541,7 +2541,7 @@
    "level": "brand"
   },
   "cav": [],
-  "listings": 13
+  "listings": 12
  },
  "LJ Hooker Point Cook": {
   "reviews": {
@@ -2559,7 +2559,7 @@
    "level": "brand"
   },
   "cav": [],
-  "listings": 64
+  "listings": 63
  },
  "LJ Hooker Rowville": {
   "reviews": {
@@ -2623,7 +2623,7 @@
  "LOCAL: Residential": {
   "reviews": null,
   "cav": [],
-  "listings": 24
+  "listings": 23
  },
  "La Vera Estate Agency - MOONEE PONDS": {
   "reviews": null,
@@ -2678,7 +2678,7 @@
  "Levic Group - DOCKLANDS": {
   "reviews": null,
   "cav": [],
-  "listings": 2
+  "listings": 4
  },
  "Leyton Real Estate": {
   "reviews": null,
@@ -2766,7 +2766,7 @@
  "Lynda White Real Estate": {
   "reviews": null,
   "cav": [],
-  "listings": 3
+  "listings": 4
  },
  "MATCH PROPERTY GROUP": {
   "reviews": null,
@@ -3024,11 +3024,6 @@
   "reviews": null,
   "cav": [],
   "listings": 6
- },
- "Megadu Real Estate - BOX HILL SOUTH": {
-  "reviews": null,
-  "cav": [],
-  "listings": 1
  },
  "Melbourne City Real Estate": {
   "reviews": null,
@@ -3330,7 +3325,7 @@
  "O'Brien Real Estate Frankston": {
   "reviews": null,
   "cav": [],
-  "listings": 26
+  "listings": 25
  },
  "O'Brien Real Estate Preston Reservoir": {
   "reviews": null,
@@ -3735,7 +3730,7 @@
  "PropertyNow": {
   "reviews": null,
   "cav": [],
-  "listings": 40
+  "listings": 41
  },
  "QNA Equity Links": {
   "reviews": null,
@@ -4396,24 +4391,6 @@
   "cav": [],
   "listings": 118
  },
- "Ray White Dandenong": {
-  "reviews": {
-   "slug": "ray-white",
-   "name": "Ray White",
-   "reviews": 1797,
-   "rating": 2.7,
-   "dist": [
-    830,
-    53,
-    8,
-    88,
-    818
-   ],
-   "level": "brand"
-  },
-  "cav": [],
-  "listings": 2
- },
  "Ray White Ferntree Gully": {
   "reviews": {
    "slug": "ray-white",
@@ -4718,7 +4695,7 @@
    "level": "brand"
   },
   "cav": [],
-  "listings": 49
+  "listings": 46
  },
  "Ray White Taylors Lakes": {
   "reviews": {
@@ -4902,12 +4879,12 @@
    "level": "brand"
   },
   "cav": [],
-  "listings": 148
+  "listings": 147
  },
  "Richardson Property Group": {
   "reviews": null,
   "cav": [],
-  "listings": 18
+  "listings": 17
  },
  "Rickdale Real Estate": {
   "reviews": null,
@@ -5153,7 +5130,7 @@
  "Super Key Real Estate": {
   "reviews": null,
   "cav": [],
-  "listings": 6
+  "listings": 5
  },
  "Surreal Property Group - Bayswater": {
   "reviews": null,
@@ -5343,7 +5320,7 @@
  "Walker Real Estate International": {
   "reviews": null,
   "cav": [],
-  "listings": 14
+  "listings": 13
  },
  "Walshe & Whitelock": {
   "reviews": null,
@@ -5570,7 +5547,7 @@
    "level": "brand"
   },
   "cav": [],
-  "listings": 25
+  "listings": 24
  },
  "Woodards Northcote": {
   "reviews": {
@@ -5847,7 +5824,7 @@
  "Your Local Real Estate Agency": {
   "reviews": null,
   "cav": [],
-  "listings": 4
+  "listings": 3
  },
  "Your Realtors Werribee": {
   "reviews": null,
