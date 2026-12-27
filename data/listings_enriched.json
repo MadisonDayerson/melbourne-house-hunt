@@ -44180,6 +44180,130 @@
   "first_seen": "2026-10-13"
  },
  {
+  "id": 6581672,
+  "url": "https://www.rent.com.au/property/176a-parer-rd-airport-west-vic-3042-6581672",
+  "type": "Townhouse",
+  "street": "176A Parer Road",
+  "suburb": "Airport West",
+  "postcode": "3042",
+  "rent_text": "$900 pw",
+  "rent": 900,
+  "beds": 4,
+  "baths": 2,
+  "cars": 2,
+  "pets": false,
+  "lat": -37.718631,
+  "lng": 144.876306,
+  "available": "8th January 2027",
+  "listed": "2026-12-27",
+  "walk_score": 51,
+  "transit_score": 44,
+  "agency": "McDonald Upton Real Estate",
+  "photos": [
+   "269513063/3de5d4973d80771b276839e1-b5050125-b2dc-40f3-b0c4-352a3261c898-1798323704-primary.jpg",
+   "269513064/c3f858df5793cb0146a5fa5e-b5050125-b865-4d57-b44d-6e2a2d3a7377-1798323719-primary.jpg",
+   "269513066/831ae3ba31e24744f9ea5560-b5050125-ac6e-44a3-a6b7-7fd755117e8e-1798323720-primary.jpg",
+   "269513065/cbe5e7a946858875e6a56f98-b5050125-b402-49b9-bedd-6942e2143d2d-1798323720-primary.jpg"
+  ],
+  "region": "North",
+  "lga": "Moonee Valley",
+  "cbd_km": 13.6,
+  "near": {
+   "supermarket": {
+    "m": 1040,
+    "name": "Aldi"
+   },
+   "fresh": {
+    "m": 1019,
+    "name": "Airport West Bakery"
+   },
+   "pharmacy": {
+    "m": 996,
+    "name": "Priceline Pharmacy"
+   },
+   "gp": {
+    "m": 2561,
+    "name": "Essendon Fields Medical Centre"
+   },
+   "cafe": {
+    "m": 982,
+    "name": "Grinders Cafe"
+   },
+   "park": {
+    "m": 420,
+    "name": ""
+   },
+   "gym": {
+    "m": 321,
+    "name": ""
+   },
+   "library": {
+    "m": 2067,
+    "name": "Keilor Park Community Centre"
+   },
+   "train": {
+    "m": 5638,
+    "name": "Jacana"
+   },
+   "tram": {
+    "m": 1777,
+    "name": "Stop 59: Matthews Avenue"
+   },
+   "bus": {
+    "m": 36,
+    "name": "Thomas St/Parer Rd"
+   },
+   "bar": {
+    "m": 4518,
+    "name": "Gladstone Park Hotel"
+   },
+   "cinema": {
+    "m": 1497,
+    "name": "Village Cinemas"
+   }
+  },
+  "counts": {
+   "cafe": 0,
+   "bar": 0,
+   "bus": 6,
+   "tram": 0,
+   "shops": 0
+  },
+  "met": [
+   "park",
+   "gym"
+  ],
+  "twenty": 22,
+  "transit": 20,
+  "roads": {
+   "motorway": 180,
+   "motorway_name": "Western Ring Road Onramp",
+   "major": 216,
+   "major_name": "",
+   "rail": 81
+  },
+  "quiet": 30,
+  "noise_flags": [
+   "Freeway 180 m away (Western Ring Road Onramp)",
+   "Railway line 81 m away",
+   "Essendon Fields airport 2.5 km away",
+   "Melbourne Airport 6.3 km away (flight paths)"
+  ],
+  "air": 80,
+  "air_flags": [
+   "Freeway 180 m away (Western Ring Road Onramp)"
+  ],
+  "safety": 48,
+  "crime": {
+   "rate": 133.4,
+   "burglary": 4.5,
+   "assault": 7.7,
+   "offences": 1090,
+   "population": 8173
+  },
+  "first_seen": "2026-12-28"
+ },
+ {
   "id": 6579919,
   "url": "https://www.rent.com.au/property/64-berembong-dr-keilor-east-vic-3033-6579919",
   "type": "Townhouse",
@@ -50154,6 +50278,124 @@
   "first_seen": "2026-06-05"
  },
  {
+  "id": 5601114,
+  "url": "https://www.rent.com.au/property/9-glenwood-ave-wollert-vic-3750-5601114",
+  "type": "House",
+  "street": "9 Glenwood Avenue",
+  "suburb": "Wollert",
+  "postcode": "3750",
+  "rent_text": "$620 pw",
+  "rent": 620,
+  "beds": 4,
+  "baths": 2,
+  "cars": 2,
+  "pets": false,
+  "lat": -37.598756,
+  "lng": 144.988736,
+  "available": "1st January 2027",
+  "listed": "2026-12-28",
+  "walk_score": 11,
+  "transit_score": 0,
+  "agency": "For Sale By Owner",
+  "photos": [
+   "248656909/5812f74e0dd0b6784cfb3fe2-3470f8dd68be3132dfeaa664fd6338cc-1709985855-primary.",
+   "248656910/6364cf5b964f0ddc2dd39f85-0b0afe9e1a5c89b807fa6e2cbe649864-1709985859-primary.",
+   "248656911/158b250a6dec1d4ede899ae5-d892a658c9069c857546742a25033c9b-1709985860-primary.",
+   "248656912/7943a038e0e408b788c5486a-c54c2f726678bf25993b9f9f318fba3b-1709985860-primary."
+  ],
+  "region": "North",
+  "lga": "Whittlesea",
+  "cbd_km": 24.3,
+  "near": {
+   "supermarket": {
+    "m": 3822,
+    "name": "Coles"
+   },
+   "fresh": {
+    "m": 5479,
+    "name": ""
+   },
+   "pharmacy": {
+    "m": 5546,
+    "name": "Craigieburn Pharmacy"
+   },
+   "gp": {
+    "m": 5442,
+    "name": "Craigieburn Clinic"
+   },
+   "cafe": {
+    "m": 2492,
+    "name": "Rustic Corner Cafe"
+   },
+   "park": {
+    "m": 189,
+    "name": ""
+   },
+   "gym": {
+    "m": 111,
+    "name": ""
+   },
+   "library": {
+    "m": 645,
+    "name": "Club Rathdowne"
+   },
+   "train": {
+    "m": 5240,
+    "name": "Craigieburn"
+   },
+   "tram": {
+    "m": 9999,
+    "name": ""
+   },
+   "bus": {
+    "m": 794,
+    "name": "Jardin Road/Craigieburn Road"
+   },
+   "bar": {
+    "m": 9999,
+    "name": ""
+   },
+   "cinema": {
+    "m": 9999,
+    "name": ""
+   }
+  },
+  "counts": {
+   "cafe": 0,
+   "bar": 0,
+   "bus": 0,
+   "tram": 0,
+   "shops": 0
+  },
+  "met": [
+   "park",
+   "gym",
+   "library"
+  ],
+  "twenty": 33,
+  "transit": 10,
+  "roads": {
+   "motorway": 1131,
+   "motorway_name": "Hume Freeway",
+   "major": 3828,
+   "major_name": "Hume Highway",
+   "rail": 3651
+  },
+  "quiet": 100,
+  "noise_flags": [],
+  "air": 100,
+  "air_flags": [],
+  "safety": 91,
+  "crime": {
+   "rate": 58.5,
+   "burglary": 4.5,
+   "assault": 5.9,
+   "offences": 1429,
+   "population": 24407
+  },
+  "first_seen": "2026-12-12"
+ },
+ {
   "id": 6174906,
   "url": "https://www.rent.com.au/property/8-dorper-cl-wollert-vic-3750-6174906",
   "type": "House",
@@ -54123,124 +54365,6 @@
    "population": 2100
   },
   "first_seen": "2026-12-16"
- },
- {
-  "id": 5601114,
-  "url": "https://www.rent.com.au/property/9-glenwood-ave-wollert-vic-3750-5601114",
-  "type": "House",
-  "street": "9 Glenwood Avenue",
-  "suburb": "Wollert",
-  "postcode": "3750",
-  "rent_text": "$620 pw",
-  "rent": 620,
-  "beds": 4,
-  "baths": 2,
-  "cars": 2,
-  "pets": false,
-  "lat": -37.598756,
-  "lng": 144.988736,
-  "available": "1st January 2027",
-  "listed": "2026-12-12",
-  "walk_score": 11,
-  "transit_score": 0,
-  "agency": "For Sale By Owner",
-  "photos": [
-   "248656909/5812f74e0dd0b6784cfb3fe2-3470f8dd68be3132dfeaa664fd6338cc-1709985855-primary.",
-   "248656910/6364cf5b964f0ddc2dd39f85-0b0afe9e1a5c89b807fa6e2cbe649864-1709985859-primary.",
-   "248656911/158b250a6dec1d4ede899ae5-d892a658c9069c857546742a25033c9b-1709985860-primary.",
-   "248656912/7943a038e0e408b788c5486a-c54c2f726678bf25993b9f9f318fba3b-1709985860-primary."
-  ],
-  "region": "North",
-  "lga": "Whittlesea",
-  "cbd_km": 24.3,
-  "near": {
-   "supermarket": {
-    "m": 3822,
-    "name": "Coles"
-   },
-   "fresh": {
-    "m": 5479,
-    "name": ""
-   },
-   "pharmacy": {
-    "m": 5546,
-    "name": "Craigieburn Pharmacy"
-   },
-   "gp": {
-    "m": 5442,
-    "name": "Craigieburn Clinic"
-   },
-   "cafe": {
-    "m": 2492,
-    "name": "Rustic Corner Cafe"
-   },
-   "park": {
-    "m": 189,
-    "name": ""
-   },
-   "gym": {
-    "m": 111,
-    "name": ""
-   },
-   "library": {
-    "m": 645,
-    "name": "Club Rathdowne"
-   },
-   "train": {
-    "m": 5240,
-    "name": "Craigieburn"
-   },
-   "tram": {
-    "m": 9999,
-    "name": ""
-   },
-   "bus": {
-    "m": 794,
-    "name": "Jardin Road/Craigieburn Road"
-   },
-   "bar": {
-    "m": 9999,
-    "name": ""
-   },
-   "cinema": {
-    "m": 9999,
-    "name": ""
-   }
-  },
-  "counts": {
-   "cafe": 0,
-   "bar": 0,
-   "bus": 0,
-   "tram": 0,
-   "shops": 0
-  },
-  "met": [
-   "park",
-   "gym",
-   "library"
-  ],
-  "twenty": 33,
-  "transit": 10,
-  "roads": {
-   "motorway": 1131,
-   "motorway_name": "Hume Freeway",
-   "major": 3828,
-   "major_name": "Hume Highway",
-   "rail": 3651
-  },
-  "quiet": 100,
-  "noise_flags": [],
-  "air": 100,
-  "air_flags": [],
-  "safety": 91,
-  "crime": {
-   "rate": 58.5,
-   "burglary": 4.5,
-   "assault": 5.9,
-   "offences": 1429,
-   "population": 24407
-  },
-  "first_seen": "2026-12-12"
  },
  {
   "id": 6572418,
@@ -71501,7 +71625,7 @@
   "pets": false,
   "lat": -37.815317,
   "lng": 145.061342,
-  "available": "27th December 2026",
+  "available": "now",
   "listed": "2026-12-08",
   "walk_score": 53,
   "transit_score": 64,
@@ -78519,6 +78643,130 @@
   "first_seen": "2026-11-24"
  },
  {
+  "id": 6581729,
+  "url": "https://www.rent.com.au/property/4a-4-gillard-st-burwood-vic-3125-6581729",
+  "type": "Townhouse",
+  "street": "4A/4 Gillard Street",
+  "suburb": "Burwood",
+  "postcode": "3125",
+  "rent_text": "$1,400 pw Furnished",
+  "rent": 1400,
+  "beds": 4,
+  "baths": 4,
+  "cars": 2,
+  "pets": false,
+  "lat": -37.850704,
+  "lng": 145.114458,
+  "available": "18th January 2027",
+  "listed": "2026-12-28",
+  "walk_score": 62,
+  "transit_score": 57,
+  "agency": "RentBetter",
+  "photos": [
+   "269514548/9c6eebf095931b3a9a4b1962-e2fd28c509ef77f766b91bd5ab45bb853ee7c967fa58dcb748ad469468ac8ddf-1798402581-primary.jpg",
+   "269514549/b3c61c2ad367599213b1392c-bc008ded5925ec8e0e395cdd8b459d5e788cdf736e07592cd924a658fd7a2af4-1798402590-primary.jpg",
+   "269514552/524846861229fa90e8da9a8a-295a7152988a3fe9934dc173ad5e846b192068f0f09941516bd01c1bad226dcb-1798402593-primary.jpg",
+   "269514551/0ff022953e46020d1ecfa9fe-828aa028f852012b2244a076ff7041c5aff6588817f8f2333424fcf78d30734f-1798402592-primary.jpg"
+  ],
+  "region": "East",
+  "lga": "Whitehorse",
+  "cbd_km": 13.4,
+  "near": {
+   "supermarket": {
+    "m": 1412,
+    "name": "Andrew Street Grocer"
+   },
+   "fresh": {
+    "m": 1945,
+    "name": ""
+   },
+   "pharmacy": {
+    "m": 1938,
+    "name": "Amcal"
+   },
+   "gp": {
+    "m": 2118,
+    "name": "Dr Susan Schlicht"
+   },
+   "cafe": {
+    "m": 428,
+    "name": "Bento Coming"
+   },
+   "park": {
+    "m": 398,
+    "name": ""
+   },
+   "gym": {
+    "m": 613,
+    "name": "HB"
+   },
+   "library": {
+    "m": 533,
+    "name": "Deakin University Library"
+   },
+   "train": {
+    "m": 3309,
+    "name": "Jordanville"
+   },
+   "tram": {
+    "m": 135,
+    "name": "Stop 63: Deakin University"
+   },
+   "bus": {
+    "m": 113,
+    "name": "Deakin University"
+   },
+   "bar": {
+    "m": 4407,
+    "name": "Two Doors Brewing"
+   },
+   "cinema": {
+    "m": 2231,
+    "name": "Reading Cinemas"
+   }
+  },
+  "counts": {
+   "cafe": 7,
+   "bar": 0,
+   "bus": 2,
+   "tram": 3,
+   "shops": 0
+  },
+  "met": [
+   "cafe",
+   "park",
+   "gym",
+   "library",
+   "pt"
+  ],
+  "twenty": 56,
+  "transit": 55,
+  "roads": {
+   "motorway": 3892,
+   "motorway_name": "Monash Freeway On Ramp",
+   "major": 74,
+   "major_name": "Burwood Highway",
+   "rail": 2502
+  },
+  "quiet": 85,
+  "noise_flags": [
+   "Main road 74 m away (Burwood Highway)"
+  ],
+  "air": 88,
+  "air_flags": [
+   "Main road 74 m away (Burwood Highway)"
+  ],
+  "safety": 88,
+  "crime": {
+   "rate": 63.9,
+   "burglary": 6.1,
+   "assault": 4.2,
+   "offences": 968,
+   "population": 15147
+  },
+  "first_seen": "2026-12-28"
+ },
+ {
   "id": 6580313,
   "url": "https://www.rent.com.au/property/34-goold-st-burwood-vic-3125-6580313",
   "type": "Other",
@@ -79005,132 +79253,6 @@
   "air": 88,
   "air_flags": [
    "Main road 74 m away (Riversdale Road)"
-  ],
-  "safety": 85,
-  "crime": {
-   "rate": 69.3,
-   "burglary": 7.9,
-   "assault": 4.6,
-   "offences": 1522,
-   "population": 21965
-  },
-  "first_seen": "2026-12-19"
- },
- {
-  "id": 6392770,
-  "url": "https://www.rent.com.au/property/7-wandin-rd-camberwell-vic-3124-6392770",
-  "type": "House",
-  "street": "7 Wandin Road",
-  "suburb": "Camberwell",
-  "postcode": "3124",
-  "rent_text": "$1,225 pw",
-  "rent": 1225,
-  "beds": 4,
-  "baths": 3,
-  "cars": 2,
-  "pets": true,
-  "lat": -37.831975,
-  "lng": 145.068929,
-  "available": "now",
-  "listed": "2026-12-17",
-  "walk_score": 60,
-  "transit_score": 65,
-  "agency": "SeaScape RE",
-  "photos": [
-   "267933762/0333f97f626f89139f9da332-PIC-007_Large-1789694409-primary.jpg",
-   "267933767/b9135ea70ec4b4113583ef95-16CHOCHRANEAVE_4-1789694441-primary.jpg",
-   "267933763/496bb836be92ff2fef9194c5-16CHOCHRANEAVE_2-1789694426-primary.jpg",
-   "267933768/12d7c32a266f7cc303d87829-PIC-005_Large-1789694441-primary.jpg"
-  ],
-  "region": "East",
-  "lga": "Boroondara",
-  "cbd_km": 9.1,
-  "near": {
-   "supermarket": {
-    "m": 983,
-    "name": "Coles"
-   },
-   "fresh": {
-    "m": 979,
-    "name": "Penny For Pound"
-   },
-   "pharmacy": {
-    "m": 908,
-    "name": "Shulman & Stephens Pharmacy"
-   },
-   "gp": {
-    "m": 616,
-    "name": "Riversdale Dermatology"
-   },
-   "cafe": {
-    "m": 86,
-    "name": ""
-   },
-   "park": {
-    "m": 324,
-    "name": ""
-   },
-   "gym": {
-    "m": 45,
-    "name": ""
-   },
-   "library": {
-    "m": 360,
-    "name": "Vision Church of Christ Camberwell Hall"
-   },
-   "train": {
-    "m": 510,
-    "name": "Willison"
-   },
-   "tram": {
-    "m": 120,
-    "name": "Stop 46: Riversdale Station"
-   },
-   "bus": {
-    "m": 108,
-    "name": "Rail Replacement Bus Stop"
-   },
-   "bar": {
-    "m": 1542,
-    "name": "Palace Hotel"
-   },
-   "cinema": {
-    "m": 1553,
-    "name": "Village Rivoli"
-   }
-  },
-  "counts": {
-   "cafe": 1,
-   "bar": 0,
-   "bus": 2,
-   "tram": 7,
-   "shops": 0
-  },
-  "met": [
-   "gp",
-   "cafe",
-   "park",
-   "gym",
-   "library",
-   "pt"
-  ],
-  "twenty": 67,
-  "transit": 100,
-  "roads": {
-   "motorway": 2586,
-   "motorway_name": "Monash Freeway On Ramp",
-   "major": 84,
-   "major_name": "Riversdale Road",
-   "rail": 53
-  },
-  "quiet": 65,
-  "noise_flags": [
-   "Main road 84 m away (Riversdale Road)",
-   "Railway line 53 m away"
-  ],
-  "air": 88,
-  "air_flags": [
-   "Main road 84 m away (Riversdale Road)"
   ],
   "safety": 85,
   "crime": {
@@ -88303,6 +88425,122 @@
   "first_seen": "2026-10-06"
  },
  {
+  "id": 6581679,
+  "url": "https://www.rent.com.au/property/7-peregrine-way-melton-south-vic-3338-6581679",
+  "type": "House",
+  "street": "7 Peregrine Way",
+  "suburb": "Melton South",
+  "postcode": "3338",
+  "rent_text": "$460 pw",
+  "rent": 460,
+  "beds": 4,
+  "baths": 3,
+  "cars": 1,
+  "pets": false,
+  "lat": -37.717509,
+  "lng": 144.580138,
+  "available": "28th December 2026",
+  "listed": "2026-12-27",
+  "walk_score": 32,
+  "transit_score": 27,
+  "agency": "Ascension Real Estate",
+  "photos": [
+   "269513176/2e90f4eaa3af16e30fe8408b-b52c0268-f70c-4be5-b828-29476359085f-1798328537-primary.png",
+   "269513177/f1059fb15faf4b090f57b682-b52c0269-0c4b-40a5-9ccf-af6ad55227c2-1798328553-primary.png",
+   "269513178/79ff49b76cb0ecc0fa22a5d6-b52c0269-2479-41b5-8bae-3c123fc3ad10-1798328553-primary.png",
+   "269513179/a38d520bf2be18334c668551-b52c0269-4064-4df2-a589-e23b43234cf4-1798328553-primary.png"
+  ],
+  "region": "West",
+  "lga": "Melton",
+  "cbd_km": 35.8,
+  "near": {
+   "supermarket": {
+    "m": 1258,
+    "name": "Woolworths"
+   },
+   "fresh": {
+    "m": 1168,
+    "name": "The Cheesecake Shop"
+   },
+   "pharmacy": {
+    "m": 1213,
+    "name": "Chemist Warehouse"
+   },
+   "gp": {
+    "m": 1264,
+    "name": "Melton South Medical Clinic"
+   },
+   "cafe": {
+    "m": 1149,
+    "name": "Kami"
+   },
+   "park": {
+    "m": 446,
+    "name": ""
+   },
+   "gym": {
+    "m": 1133,
+    "name": "Anytime Fitness"
+   },
+   "library": {
+    "m": 984,
+    "name": "Bridge Road Childrens and Community Centre"
+   },
+   "train": {
+    "m": 2286,
+    "name": "Melton"
+   },
+   "tram": {
+    "m": 9999,
+    "name": ""
+   },
+   "bus": {
+    "m": 420,
+    "name": "Blamey Drive/Bridge Road"
+   },
+   "bar": {
+    "m": 4948,
+    "name": "Golden Fleece"
+   },
+   "cinema": {
+    "m": 4872,
+    "name": "Reading Cinemas"
+   }
+  },
+  "counts": {
+   "cafe": 0,
+   "bar": 0,
+   "bus": 0,
+   "tram": 0,
+   "shops": 0
+  },
+  "met": [
+   "park"
+  ],
+  "twenty": 11,
+  "transit": 10,
+  "roads": {
+   "motorway": 2589,
+   "motorway_name": "Western Freeway",
+   "major": 3027,
+   "major_name": "Melton Highway",
+   "rail": 1302
+  },
+  "quiet": 100,
+  "noise_flags": [],
+  "air": 100,
+  "air_flags": [],
+  "safety": 49,
+  "crime": {
+   "rate": 132.1,
+   "burglary": 9.2,
+   "assault": 17.7,
+   "offences": 1501,
+   "population": 11362
+  },
+  "first_seen": "2026-12-28"
+ },
+ {
   "id": 6580936,
   "url": "https://www.rent.com.au/property/36-gilderton-esp-aintree-vic-3336-6580936",
   "type": "House",
@@ -92818,122 +93056,6 @@
   "first_seen": "2026-12-05"
  },
  {
-  "id": 6217010,
-  "url": "https://www.rent.com.au/property/16-equestrian-st-fraser-rise-vic-3336-6217010",
-  "type": "House",
-  "street": "16 Equestrian Street",
-  "suburb": "Fraser Rise",
-  "postcode": "3336",
-  "rent_text": "$500 pw",
-  "rent": 500,
-  "beds": 4,
-  "baths": 2,
-  "cars": 2,
-  "pets": true,
-  "lat": -37.705881,
-  "lng": 144.714125,
-  "available": "now",
-  "listed": "2026-12-04",
-  "walk_score": 7,
-  "transit_score": 0,
-  "agency": "OpenCorp Property Management VIC ",
-  "photos": [
-   "261262193/e3bc4f91e0280b78561cde28-d90c67bd_2Dac62_2Ddc43_2D3fe8_2D3e77793254ca-1765263303-primary.jpg",
-   "261262325/275d65db4f27686aa129a55e-2e0c33d7_2Df47e_2D7c19_2Dd968_2Db89cbb6d0599-1765263445-primary.jpg",
-   "261262327/e6746d8dedcc7741c2491add-999a2e73_2D0cae_2Db6f7_2D9939_2Df5001fcaad58-1765263446-primary.jpg",
-   "261262324/290ede5354c201a48c0123e6-db16f5e4_2D1bd0_2D47d8_2Def32_2Dbed3c0802e3c-1765263445-primary.jpg"
-  ],
-  "region": "West",
-  "lga": "Melton",
-  "cbd_km": 25.5,
-  "near": {
-   "supermarket": {
-    "m": 1665,
-    "name": "IGA"
-   },
-   "fresh": {
-    "m": 4394,
-    "name": "Banchory Bakery"
-   },
-   "pharmacy": {
-    "m": 3205,
-    "name": ""
-   },
-   "gp": {
-    "m": 3308,
-    "name": "United Medical Centres"
-   },
-   "cafe": {
-    "m": 1647,
-    "name": "Bella Vista Caf\u00e9"
-   },
-   "park": {
-    "m": 181,
-    "name": ""
-   },
-   "gym": {
-    "m": 1497,
-    "name": ""
-   },
-   "library": {
-    "m": 2104,
-    "name": "Fraser Rise Children's & Community Centre"
-   },
-   "train": {
-    "m": 9999,
-    "name": ""
-   },
-   "tram": {
-    "m": 9999,
-    "name": ""
-   },
-   "bus": {
-    "m": 1397,
-    "name": "Mawson Gardens/Aspire Bvd"
-   },
-   "bar": {
-    "m": 3883,
-    "name": "The Sugar Gum Hotel"
-   },
-   "cinema": {
-    "m": 9999,
-    "name": ""
-   }
-  },
-  "counts": {
-   "cafe": 0,
-   "bar": 0,
-   "bus": 0,
-   "tram": 0,
-   "shops": 0
-  },
-  "met": [
-   "park"
-  ],
-  "twenty": 11,
-  "transit": 0,
-  "roads": {
-   "motorway": 4201,
-   "motorway_name": "Hopkins Road Offramp",
-   "major": 1828,
-   "major_name": "Melton Highway",
-   "rail": 4754
-  },
-  "quiet": 100,
-  "noise_flags": [],
-  "air": 100,
-  "air_flags": [],
-  "safety": 81,
-  "crime": {
-   "rate": 76.4,
-   "burglary": 5.7,
-   "assault": 6.4,
-   "offences": 695,
-   "population": 9097
-  },
-  "first_seen": "2026-12-05"
- },
- {
   "id": 6577096,
   "url": "https://www.rent.com.au/property/676-swanston-st-carlton-vic-3053-6577096",
   "type": "House",
@@ -96458,6 +96580,127 @@
    "population": 15636
   },
   "first_seen": "2026-10-10"
+ },
+ {
+  "id": 6581732,
+  "url": "https://www.rent.com.au/property/49-joseph-st-blackburn-north-vic-3130-6581732",
+  "type": "House",
+  "street": "49 Joseph Street",
+  "suburb": "Blackburn North",
+  "postcode": "3130",
+  "rent_text": "$808 pw",
+  "rent": 808,
+  "beds": 5,
+  "baths": 4,
+  "cars": 2,
+  "pets": null,
+  "lat": -37.800931,
+  "lng": 145.14856,
+  "available": "29th December 2026",
+  "listed": "2026-12-28",
+  "walk_score": 29,
+  "transit_score": 46,
+  "agency": "PropertyNow",
+  "photos": [
+   "269514570/3ac2eb0a7737aa1f779e455d-1673563802484_Front-1798405158-primary.jpg",
+   "269514572/f0eb1efeb5ed7acddb62583d-1673233172841_kitchen-1798405181-primary.jpg",
+   "269514574/045613629e9629156e2fa98b-1673563446784_WeChat_20Image_20230113094127-1798405183-primary.jpg",
+   "269514575/641147250f0a7bdcbaa56345-1673563446790_WeChat_20Image_20230113094142-1798405183-primary.jpg"
+  ],
+  "region": "East",
+  "lga": "Whitehorse",
+  "cbd_km": 16.1,
+  "near": {
+   "supermarket": {
+    "m": 1541,
+    "name": "Aldi"
+   },
+   "fresh": {
+    "m": 1442,
+    "name": "Nick's Fruit Shop"
+   },
+   "pharmacy": {
+    "m": 1748,
+    "name": "Jackson Court Pharmacy"
+   },
+   "gp": {
+    "m": 1322,
+    "name": "NewHope Medical Centre"
+   },
+   "cafe": {
+    "m": 421,
+    "name": "Little Woodpecker"
+   },
+   "park": {
+    "m": 144,
+    "name": "Joseph St Reserve"
+   },
+   "gym": {
+    "m": 1377,
+    "name": ""
+   },
+   "library": {
+    "m": 1306,
+    "name": "Blackburn North Neighbourhood House"
+   },
+   "train": {
+    "m": 2970,
+    "name": "Laburnum"
+   },
+   "tram": {
+    "m": 3880,
+    "name": "Stop 58: Box Hill Central"
+   },
+   "bus": {
+    "m": 449,
+    "name": "Morrie Cres/Katrina St"
+   },
+   "bar": {
+    "m": 2152,
+    "name": "Doncaster Hotel"
+   },
+   "cinema": {
+    "m": 3445,
+    "name": "Village Cinemas"
+   }
+  },
+  "counts": {
+   "cafe": 1,
+   "bar": 0,
+   "bus": 0,
+   "tram": 0,
+   "shops": 0
+  },
+  "met": [
+   "cafe",
+   "park"
+  ],
+  "twenty": 22,
+  "transit": 10,
+  "roads": {
+   "motorway": 109,
+   "motorway_name": "Eastern Freeway",
+   "major": 568,
+   "major_name": "Middleborough Road",
+   "rail": 2109
+  },
+  "quiet": 75,
+  "noise_flags": [
+   "Freeway 109 m away (Eastern Freeway)"
+  ],
+  "air": 60,
+  "air_flags": [
+   "Within 150 m of a freeway (Eastern Freeway)"
+  ],
+  "safety": 100,
+  "crime": {
+   "rate": 30.8,
+   "burglary": 3.9,
+   "assault": 2.5,
+   "offences": 235,
+   "population": 7627
+  },
+  "first_seen": "2026-12-28"
  },
  {
   "id": 6081694,
@@ -103220,131 +103463,6 @@
    "population": 30926
   },
   "first_seen": "2026-10-29"
- },
- {
-  "id": 6516237,
-  "url": "https://www.rent.com.au/property/3-rosamond-cres-doncaster-east-vic-3109-6516237",
-  "type": "House",
-  "street": "3 Rosamond Crescent",
-  "suburb": "Doncaster East",
-  "postcode": "3109",
-  "rent_text": "$695 pw",
-  "rent": 695,
-  "beds": 4,
-  "baths": 1,
-  "cars": 2,
-  "pets": false,
-  "lat": -37.786689,
-  "lng": 145.163382,
-  "available": "now",
-  "listed": "2026-10-16",
-  "walk_score": 69,
-  "transit_score": 49,
-  "agency": "Hudson Bond",
-  "photos": [
-   "268586370/4d0b067712f427ef15886375-155287548122123664-1793241910-primary.jpg",
-   "268586389/74e218b6b32e96d1e69708de-155287547618614526-1793241932-primary.jpg",
-   "268586387/795d4ed5b59724e561a81c0d-155287548270834438-1793241932-primary.jpg",
-   "268586390/048b75dc3a28a734c06b14dd-155287547867501212-1793241933-primary.jpg"
-  ],
-  "region": "East",
-  "lga": "Manningham",
-  "cbd_km": 17.6,
-  "near": {
-   "supermarket": {
-    "m": 396,
-    "name": "KFL Supermarkets"
-   },
-   "fresh": {
-    "m": 436,
-    "name": "KFL Butchery & Seafood"
-   },
-   "pharmacy": {
-    "m": 682,
-    "name": "Amcal"
-   },
-   "gp": {
-    "m": 208,
-    "name": "Family Doctor"
-   },
-   "cafe": {
-    "m": 458,
-    "name": "Tangchu"
-   },
-   "park": {
-    "m": 256,
-    "name": "Carisbrook Reserve"
-   },
-   "gym": {
-    "m": 1580,
-    "name": "Doncaster Action Indoor Sports"
-   },
-   "library": {
-    "m": 3499,
-    "name": "Blackburn North Neighbourhood House"
-   },
-   "train": {
-    "m": 5520,
-    "name": "Laburnum"
-   },
-   "tram": {
-    "m": 6504,
-    "name": "Stop 58: Box Hill Central"
-   },
-   "bus": {
-    "m": 113,
-    "name": "Colchester Drive/Blackburn Road"
-   },
-   "bar": {
-    "m": 2302,
-    "name": "Doncaster Hotel"
-   },
-   "cinema": {
-    "m": 4386,
-    "name": "Village Cinemas"
-   }
-  },
-  "counts": {
-   "cafe": 24,
-   "bar": 0,
-   "bus": 6,
-   "tram": 0,
-   "shops": 5
-  },
-  "met": [
-   "supermarket",
-   "fresh",
-   "pharmacy",
-   "gp",
-   "cafe",
-   "park"
-  ],
-  "twenty": 67,
-  "transit": 20,
-  "roads": {
-   "motorway": 1582,
-   "motorway_name": "Blackburn Road Offramp",
-   "major": 75,
-   "major_name": "Blackburn Road",
-   "rail": 3810
-  },
-  "quiet": 85,
-  "noise_flags": [
-   "Main road 75 m away (Blackburn Road)"
-  ],
-  "air": 88,
-  "air_flags": [
-   "Main road 75 m away (Blackburn Road)"
-  ],
-  "safety": 100,
-  "crime": {
-   "rate": 32.0,
-   "burglary": 3.4,
-   "assault": 2.8,
-   "offences": 990,
-   "population": 30926
-  },
-  "first_seen": "2026-10-17"
  },
  {
   "id": 6554882,
@@ -139572,15 +139690,15 @@
   "street": "18 Daisy Way",
   "suburb": "Carrum Downs",
   "postcode": "3201",
-  "rent_text": "$625 pw",
-  "rent": 625,
+  "rent_text": "$600 pw",
+  "rent": 600,
   "beds": 4,
   "baths": 2,
   "cars": 1,
   "pets": false,
   "lat": -38.0991,
   "lng": 145.179332,
-  "available": "now",
+  "available": "28th December 2026",
   "listed": "2026-11-24",
   "walk_score": 57,
   "transit_score": 34,
@@ -146708,122 +146826,6 @@
   "first_seen": "2026-12-19"
  },
  {
-  "id": 6577746,
-  "url": "https://www.rent.com.au/property/21-whitecross-dr-thornhill-park-vic-3335-6577746",
-  "type": "Townhouse",
-  "street": "21 Whitecross Drive",
-  "suburb": "Thornhill Park",
-  "postcode": "3335",
-  "rent_text": "$460 pw",
-  "rent": 460,
-  "beds": 4,
-  "baths": 2,
-  "cars": 2,
-  "pets": false,
-  "lat": -37.72257,
-  "lng": 144.618657,
-  "available": "22nd January 2027",
-  "listed": "2026-12-18",
-  "walk_score": 9,
-  "transit_score": 0,
-  "agency": "Ray White Bacchus Marsh",
-  "photos": [
-   "269448571/e5fc3b5a751a82afb756452f-68371336__1690157993-4576-001Open2viewID831008-21WhitecrossDrive-1797561380-primary.jpg",
-   "269448572/546ef7ae130887797237034c-68371340__1690157998-30715-003Open2viewID831008-21WhitecrossDrive-1797561384-primary.jpg",
-   "269448574/ee9d5d913dbd6f5e0932c02f-68371339__1690157995-14796-002Open2viewID831008-21WhitecrossDrive-1797561385-primary.jpg",
-   "269448576/bc63a80f05da3dde5e9a291c-68371341__1690158000-4627-004Open2viewID831008-21WhitecrossDrive-1797561386-primary.jpg"
-  ],
-  "region": "West",
-  "lga": "Melton",
-  "cbd_km": 32.4,
-  "near": {
-   "supermarket": {
-    "m": 1714,
-    "name": "IGA"
-   },
-   "fresh": {
-    "m": 5413,
-    "name": "The Cheesecake Shop"
-   },
-   "pharmacy": {
-    "m": 5126,
-    "name": "Chemist Warehouse"
-   },
-   "gp": {
-    "m": 1605,
-    "name": "Thornhill Park Medical Centre and Dental Clinic"
-   },
-   "cafe": {
-    "m": 4852,
-    "name": "Gloria Jean's"
-   },
-   "park": {
-    "m": 392,
-    "name": ""
-   },
-   "gym": {
-    "m": 2428,
-    "name": "Cobblebank Indoor Stadium"
-   },
-   "library": {
-    "m": 1525,
-    "name": "Thornhill Park Community Centre"
-   },
-   "train": {
-    "m": 2202,
-    "name": "Cobblebank"
-   },
-   "tram": {
-    "m": 9999,
-    "name": ""
-   },
-   "bus": {
-    "m": 133,
-    "name": "Alfred Rd/Mount Cottrell Rd"
-   },
-   "bar": {
-    "m": 6788,
-    "name": "Golden Fleece"
-   },
-   "cinema": {
-    "m": 9999,
-    "name": ""
-   }
-  },
-  "counts": {
-   "cafe": 0,
-   "bar": 0,
-   "bus": 3,
-   "tram": 0,
-   "shops": 0
-  },
-  "met": [
-   "park"
-  ],
-  "twenty": 11,
-  "transit": 20,
-  "roads": {
-   "motorway": 1784,
-   "motorway_name": "Western Freeway",
-   "major": 3081,
-   "major_name": "Melton Highway",
-   "rail": 528
-  },
-  "quiet": 100,
-  "noise_flags": [],
-  "air": 100,
-  "air_flags": [],
-  "safety": 0,
-  "crime": {
-   "rate": 219.2,
-   "burglary": 10.8,
-   "assault": 16.6,
-   "offences": 672,
-   "population": 3066
-  },
-  "first_seen": "2026-12-19"
- },
- {
   "id": 6124641,
   "url": "https://www.rent.com.au/property/68-sunnybank-dr-point-cook-vic-3030-6124641",
   "type": "House",
@@ -153291,7 +153293,7 @@
   "pets": false,
   "lat": -37.861425,
   "lng": 144.976763,
-  "available": "27th December 2026",
+  "available": "now",
   "listed": "2026-11-28",
   "walk_score": 92,
   "transit_score": 76,
@@ -179634,122 +179636,6 @@
   "first_seen": "2026-10-31"
  },
  {
-  "id": 6517506,
-  "url": "https://www.rent.com.au/property/34-greyhound-dr-wyndham-vale-vic-3024-6517506",
-  "type": "House",
-  "street": "34 Greyhound Drive",
-  "suburb": "Wyndham Vale",
-  "postcode": "3024",
-  "rent_text": "$650 pw",
-  "rent": 650,
-  "beds": 4,
-  "baths": 3,
-  "cars": 2,
-  "pets": false,
-  "lat": -37.865202,
-  "lng": 144.628289,
-  "available": "now",
-  "listed": "2026-10-18",
-  "walk_score": 7,
-  "transit_score": 0,
-  "agency": "RentBetter",
-  "photos": [
-   "268392397/307dcc1f40ca8079d96fefb2-842906c091ce288c59cf751ef3f7273675e60e296bdabc5e568c178fa3f448b4-1792475739-primary.jpg",
-   "268392407/2021c7403e146ba5d85638ce-477109208c04929f8a098670e90d10b0676869680f36700cb881ab43b0f70231-1792475744-primary.jpg",
-   "268392406/d638672a3f15d1a7483722df-bd323939be1ea7d9176cff4f749029b9cb5e3a5cc23cbcbb30b8a28a5029be3d-1792475743-primary.jpg",
-   "268392398/80cc4106f2adda6ded7b0947-1b69c424657b811fa82922f188407a08541e67e8df01c5f8555a169d206dae33-1792475741-primary.jpg"
-  ],
-  "region": "West",
-  "lga": "Wyndham",
-  "cbd_km": 30.2,
-  "near": {
-   "supermarket": {
-    "m": 2185,
-    "name": "Coles"
-   },
-   "fresh": {
-    "m": 6294,
-    "name": "Bakers Delight"
-   },
-   "pharmacy": {
-    "m": 4151,
-    "name": "Adam's Chemist"
-   },
-   "gp": {
-    "m": 1979,
-    "name": "Wyndham Vale GP Super Clinic IPC Health"
-   },
-   "cafe": {
-    "m": 2192,
-    "name": "The Bangkok Manor Lakes"
-   },
-   "park": {
-    "m": 134,
-    "name": ""
-   },
-   "gym": {
-    "m": 1871,
-    "name": ""
-   },
-   "library": {
-    "m": 1578,
-    "name": ""
-   },
-   "train": {
-    "m": 2486,
-    "name": "Wyndham Vale"
-   },
-   "tram": {
-    "m": 9999,
-    "name": ""
-   },
-   "bus": {
-    "m": 2057,
-    "name": "GP Super Clinic/Ballan Road"
-   },
-   "bar": {
-    "m": 6395,
-    "name": "The Park Hotel"
-   },
-   "cinema": {
-    "m": 9999,
-    "name": ""
-   }
-  },
-  "counts": {
-   "cafe": 0,
-   "bar": 0,
-   "bus": 0,
-   "tram": 0,
-   "shops": 0
-  },
-  "met": [
-   "park"
-  ],
-  "twenty": 11,
-  "transit": 0,
-  "roads": {
-   "motorway": 6563,
-   "motorway_name": "Princes Freeway",
-   "major": 1565,
-   "major_name": "Ballan Road",
-   "rail": 1694
-  },
-  "quiet": 100,
-  "noise_flags": [],
-  "air": 100,
-  "air_flags": [],
-  "safety": 76,
-  "crime": {
-   "rate": 85.3,
-   "burglary": 6.6,
-   "assault": 9.3,
-   "offences": 1751,
-   "population": 20518
-  },
-  "first_seen": "2026-10-19"
- },
- {
   "id": 5734819,
   "url": "https://www.rent.com.au/property/47-vogue-dr-wyndham-vale-vic-3024-5734819",
   "type": "House",
@@ -194756,6 +194642,122 @@
   "first_seen": "2026-11-11"
  },
  {
+  "id": 5563833,
+  "url": "https://www.rent.com.au/property/23-akron-st-manor-lakes-vic-3024-5563833",
+  "type": "House",
+  "street": "23 Akron Street",
+  "suburb": "Manor Lakes",
+  "postcode": "3024",
+  "rent_text": "$480 pw",
+  "rent": 480,
+  "beds": 5,
+  "baths": 2,
+  "cars": 2,
+  "pets": false,
+  "lat": -37.875529,
+  "lng": 144.582902,
+  "available": "now",
+  "listed": "2026-12-28",
+  "walk_score": 2,
+  "transit_score": 0,
+  "agency": "The Agents Excellence In Real Estate ",
+  "photos": [
+   "269096109/23aa1baae9d14cd819601600-170614315565613625-1795680304-primary.jpg",
+   "269096117/eea64721bd53df7d1e8e52a9-170614315509968476-1795680309-primary.jpg",
+   "269096118/c242e6d5b78744b037b07151-170614320064807506-1795680309-primary.jpg",
+   "269096115/1464719da1b34a7da0273fab-170614315709806406-1795680308-primary.jpg"
+  ],
+  "region": "West",
+  "lga": "Wyndham",
+  "cbd_km": 34.4,
+  "near": {
+   "supermarket": {
+    "m": 3009,
+    "name": "IGA Jubilee Plus"
+   },
+   "fresh": {
+    "m": 9999,
+    "name": ""
+   },
+   "pharmacy": {
+    "m": 9999,
+    "name": ""
+   },
+   "gp": {
+    "m": 3479,
+    "name": "Wyndham Vale GP Super Clinic IPC Health"
+   },
+   "cafe": {
+    "m": 3468,
+    "name": "Kesari Indian"
+   },
+   "park": {
+    "m": 536,
+    "name": ""
+   },
+   "gym": {
+    "m": 2327,
+    "name": ""
+   },
+   "library": {
+    "m": 1306,
+    "name": "Birnbial Family Centre"
+   },
+   "train": {
+    "m": 2954,
+    "name": "Wyndham Vale"
+   },
+   "tram": {
+    "m": 9999,
+    "name": ""
+   },
+   "bus": {
+    "m": 1634,
+    "name": "Ampelon Street/Kinglake Drive"
+   },
+   "bar": {
+    "m": 9999,
+    "name": ""
+   },
+   "cinema": {
+    "m": 9999,
+    "name": ""
+   }
+  },
+  "counts": {
+   "cafe": 0,
+   "bar": 0,
+   "bus": 0,
+   "tram": 0,
+   "shops": 0
+  },
+  "met": [
+   "park"
+  ],
+  "twenty": 11,
+  "transit": 0,
+  "roads": {
+   "motorway": 7064,
+   "motorway_name": "Princes Fwy Off-ramp",
+   "major": 2073,
+   "major_name": "Ballan Road",
+   "rail": 2176
+  },
+  "quiet": 100,
+  "noise_flags": [],
+  "air": 100,
+  "air_flags": [],
+  "safety": 82,
+  "crime": {
+   "rate": 74.5,
+   "burglary": 4.0,
+   "assault": 6.7,
+   "offences": 944,
+   "population": 12675
+  },
+  "first_seen": "2026-11-27"
+ },
+ {
   "id": 6537044,
   "url": "https://www.rent.com.au/property/14-amaretto-cct-manor-lakes-vic-3024-6537044",
   "type": "House",
@@ -195338,122 +195340,6 @@
    "population": 12675
   },
   "first_seen": "2026-12-16"
- },
- {
-  "id": 5563833,
-  "url": "https://www.rent.com.au/property/23-akron-st-manor-lakes-vic-3024-5563833",
-  "type": "House",
-  "street": "23 Akron Street",
-  "suburb": "Manor Lakes",
-  "postcode": "3024",
-  "rent_text": "$480 pw",
-  "rent": 480,
-  "beds": 5,
-  "baths": 2,
-  "cars": 2,
-  "pets": false,
-  "lat": -37.875529,
-  "lng": 144.582902,
-  "available": "now",
-  "listed": "2026-12-12",
-  "walk_score": 2,
-  "transit_score": 0,
-  "agency": "The Agents Excellence In Real Estate ",
-  "photos": [
-   "269096109/23aa1baae9d14cd819601600-170614315565613625-1795680304-primary.jpg",
-   "269096117/eea64721bd53df7d1e8e52a9-170614315509968476-1795680309-primary.jpg",
-   "269096118/c242e6d5b78744b037b07151-170614320064807506-1795680309-primary.jpg",
-   "269096115/1464719da1b34a7da0273fab-170614315709806406-1795680308-primary.jpg"
-  ],
-  "region": "West",
-  "lga": "Wyndham",
-  "cbd_km": 34.4,
-  "near": {
-   "supermarket": {
-    "m": 3009,
-    "name": "IGA Jubilee Plus"
-   },
-   "fresh": {
-    "m": 9999,
-    "name": ""
-   },
-   "pharmacy": {
-    "m": 9999,
-    "name": ""
-   },
-   "gp": {
-    "m": 3479,
-    "name": "Wyndham Vale GP Super Clinic IPC Health"
-   },
-   "cafe": {
-    "m": 3468,
-    "name": "Kesari Indian"
-   },
-   "park": {
-    "m": 536,
-    "name": ""
-   },
-   "gym": {
-    "m": 2327,
-    "name": ""
-   },
-   "library": {
-    "m": 1306,
-    "name": "Birnbial Family Centre"
-   },
-   "train": {
-    "m": 2954,
-    "name": "Wyndham Vale"
-   },
-   "tram": {
-    "m": 9999,
-    "name": ""
-   },
-   "bus": {
-    "m": 1634,
-    "name": "Ampelon Street/Kinglake Drive"
-   },
-   "bar": {
-    "m": 9999,
-    "name": ""
-   },
-   "cinema": {
-    "m": 9999,
-    "name": ""
-   }
-  },
-  "counts": {
-   "cafe": 0,
-   "bar": 0,
-   "bus": 0,
-   "tram": 0,
-   "shops": 0
-  },
-  "met": [
-   "park"
-  ],
-  "twenty": 11,
-  "transit": 0,
-  "roads": {
-   "motorway": 7064,
-   "motorway_name": "Princes Fwy Off-ramp",
-   "major": 2073,
-   "major_name": "Ballan Road",
-   "rail": 2176
-  },
-  "quiet": 100,
-  "noise_flags": [],
-  "air": 100,
-  "air_flags": [],
-  "safety": 82,
-  "crime": {
-   "rate": 74.5,
-   "burglary": 4.0,
-   "assault": 6.7,
-   "offences": 944,
-   "population": 12675
-  },
-  "first_seen": "2026-11-27"
  },
  {
   "id": 6572416,
@@ -198716,6 +198602,122 @@
    "population": 24407
   },
   "first_seen": "2026-12-03"
+ },
+ {
+  "id": 6217010,
+  "url": "https://www.rent.com.au/property/16-equestrian-st-fraser-rise-vic-3336-6217010",
+  "type": "House",
+  "street": "16 Equestrian Street",
+  "suburb": "Fraser Rise",
+  "postcode": "3336",
+  "rent_text": "$500 pw",
+  "rent": 500,
+  "beds": 4,
+  "baths": 2,
+  "cars": 2,
+  "pets": true,
+  "lat": -37.705881,
+  "lng": 144.714125,
+  "available": "now",
+  "listed": "2026-12-04",
+  "walk_score": 7,
+  "transit_score": 0,
+  "agency": "OpenCorp Property Management VIC ",
+  "photos": [
+   "261262193/e3bc4f91e0280b78561cde28-d90c67bd_2Dac62_2Ddc43_2D3fe8_2D3e77793254ca-1765263303-primary.jpg",
+   "261262325/275d65db4f27686aa129a55e-2e0c33d7_2Df47e_2D7c19_2Dd968_2Db89cbb6d0599-1765263445-primary.jpg",
+   "261262327/e6746d8dedcc7741c2491add-999a2e73_2D0cae_2Db6f7_2D9939_2Df5001fcaad58-1765263446-primary.jpg",
+   "261262324/290ede5354c201a48c0123e6-db16f5e4_2D1bd0_2D47d8_2Def32_2Dbed3c0802e3c-1765263445-primary.jpg"
+  ],
+  "region": "West",
+  "lga": "Melton",
+  "cbd_km": 25.5,
+  "near": {
+   "supermarket": {
+    "m": 1665,
+    "name": "IGA"
+   },
+   "fresh": {
+    "m": 4394,
+    "name": "Banchory Bakery"
+   },
+   "pharmacy": {
+    "m": 3205,
+    "name": ""
+   },
+   "gp": {
+    "m": 3308,
+    "name": "United Medical Centres"
+   },
+   "cafe": {
+    "m": 1647,
+    "name": "Bella Vista Caf\u00e9"
+   },
+   "park": {
+    "m": 181,
+    "name": ""
+   },
+   "gym": {
+    "m": 1497,
+    "name": ""
+   },
+   "library": {
+    "m": 2104,
+    "name": "Fraser Rise Children's & Community Centre"
+   },
+   "train": {
+    "m": 9999,
+    "name": ""
+   },
+   "tram": {
+    "m": 9999,
+    "name": ""
+   },
+   "bus": {
+    "m": 1397,
+    "name": "Mawson Gardens/Aspire Bvd"
+   },
+   "bar": {
+    "m": 3883,
+    "name": "The Sugar Gum Hotel"
+   },
+   "cinema": {
+    "m": 9999,
+    "name": ""
+   }
+  },
+  "counts": {
+   "cafe": 0,
+   "bar": 0,
+   "bus": 0,
+   "tram": 0,
+   "shops": 0
+  },
+  "met": [
+   "park"
+  ],
+  "twenty": 11,
+  "transit": 0,
+  "roads": {
+   "motorway": 4201,
+   "motorway_name": "Hopkins Road Offramp",
+   "major": 1828,
+   "major_name": "Melton Highway",
+   "rail": 4754
+  },
+  "quiet": 100,
+  "noise_flags": [],
+  "air": 100,
+  "air_flags": [],
+  "safety": 81,
+  "crime": {
+   "rate": 76.4,
+   "burglary": 5.7,
+   "assault": 6.4,
+   "offences": 695,
+   "population": 9097
+  },
+  "first_seen": "2026-12-05"
  },
  {
   "id": 6562679,
@@ -207929,10 +207931,10 @@
   "transit_score": 33,
   "agency": "LJ Hooker Hampton Park",
   "photos": [
-   "269180293/5fe9a593ac6e5327871fd559-179616773306396732-1796168489-primary.jpg",
-   "269180341/d1bcb7e2987129a4bb73f73e-179616773167644168-1796168595-primary.jpg",
-   "269180342/e2466e2b531c289e51f227e6-179616772300405102-1796168595-primary.jpg",
-   "269180343/e4d3172edb2e00934fbf1a90-179616773170177362-1796168596-primary.jpg"
+   "269180293/2bd0cc9f3a3ac8ab8be424e6-179616773306396732-1798330084-primary.jpg",
+   "269180341/5585f934f918d6513dbd2c15-179616773167644168-1798330087-primary.jpg",
+   "269180342/a121fd343f6ec65fcb2e6599-179616772300405102-1798330088-primary.jpg",
+   "269180343/42b98f6d1976873f026420a0-179616773170177362-1798330091-primary.jpg"
   ],
   "region": "South-east",
   "lga": "Casey",
@@ -218710,7 +218712,7 @@
   "transit_score": 32,
   "agency": "LJ Hooker Hampton Park",
   "photos": [
-   "269209394/f75c63ea6adeedea5658d9bb-161351899043911179-1796261799-primary.jpg"
+   "269209394/95958a0c7581f81e4b2de153-161351899043911179-1798330108-primary.jpg"
   ],
   "region": "South-east",
   "lga": "Casey",
@@ -219858,6 +219860,122 @@
    "population": 24679
   },
   "first_seen": "2026-09-30"
+ },
+ {
+  "id": 6577746,
+  "url": "https://www.rent.com.au/property/21-whitecross-dr-thornhill-park-vic-3335-6577746",
+  "type": "Townhouse",
+  "street": "21 Whitecross Drive",
+  "suburb": "Thornhill Park",
+  "postcode": "3335",
+  "rent_text": "$460 pw",
+  "rent": 460,
+  "beds": 4,
+  "baths": 2,
+  "cars": 2,
+  "pets": false,
+  "lat": -37.72257,
+  "lng": 144.618657,
+  "available": "22nd January 2027",
+  "listed": "2026-12-18",
+  "walk_score": 9,
+  "transit_score": 0,
+  "agency": "Ray White Bacchus Marsh",
+  "photos": [
+   "269448571/e5fc3b5a751a82afb756452f-68371336__1690157993-4576-001Open2viewID831008-21WhitecrossDrive-1797561380-primary.jpg",
+   "269448572/546ef7ae130887797237034c-68371340__1690157998-30715-003Open2viewID831008-21WhitecrossDrive-1797561384-primary.jpg",
+   "269448574/ee9d5d913dbd6f5e0932c02f-68371339__1690157995-14796-002Open2viewID831008-21WhitecrossDrive-1797561385-primary.jpg",
+   "269448576/bc63a80f05da3dde5e9a291c-68371341__1690158000-4627-004Open2viewID831008-21WhitecrossDrive-1797561386-primary.jpg"
+  ],
+  "region": "West",
+  "lga": "Melton",
+  "cbd_km": 32.4,
+  "near": {
+   "supermarket": {
+    "m": 1714,
+    "name": "IGA"
+   },
+   "fresh": {
+    "m": 5413,
+    "name": "The Cheesecake Shop"
+   },
+   "pharmacy": {
+    "m": 5126,
+    "name": "Chemist Warehouse"
+   },
+   "gp": {
+    "m": 1605,
+    "name": "Thornhill Park Medical Centre and Dental Clinic"
+   },
+   "cafe": {
+    "m": 4852,
+    "name": "Gloria Jean's"
+   },
+   "park": {
+    "m": 392,
+    "name": ""
+   },
+   "gym": {
+    "m": 2428,
+    "name": "Cobblebank Indoor Stadium"
+   },
+   "library": {
+    "m": 1525,
+    "name": "Thornhill Park Community Centre"
+   },
+   "train": {
+    "m": 2202,
+    "name": "Cobblebank"
+   },
+   "tram": {
+    "m": 9999,
+    "name": ""
+   },
+   "bus": {
+    "m": 133,
+    "name": "Alfred Rd/Mount Cottrell Rd"
+   },
+   "bar": {
+    "m": 6788,
+    "name": "Golden Fleece"
+   },
+   "cinema": {
+    "m": 9999,
+    "name": ""
+   }
+  },
+  "counts": {
+   "cafe": 0,
+   "bar": 0,
+   "bus": 3,
+   "tram": 0,
+   "shops": 0
+  },
+  "met": [
+   "park"
+  ],
+  "twenty": 11,
+  "transit": 20,
+  "roads": {
+   "motorway": 1784,
+   "motorway_name": "Western Freeway",
+   "major": 3081,
+   "major_name": "Melton Highway",
+   "rail": 528
+  },
+  "quiet": 100,
+  "noise_flags": [],
+  "air": 100,
+  "air_flags": [],
+  "safety": 0,
+  "crime": {
+   "rate": 219.2,
+   "burglary": 10.8,
+   "assault": 16.6,
+   "offences": 672,
+   "population": 3066
+  },
+  "first_seen": "2026-12-19"
  },
  {
   "id": 6573375,
@@ -225078,7 +225196,7 @@
   "transit_score": 29,
   "agency": "LJ Hooker Hampton Park",
   "photos": [
-   "269219871/258d837897e1cbc981edca4d-173009372601964018-1796275990-primary.jpg",
+   "269219871/fb0febaa1cb380c937606dd6-173009372601964018-1798330076-primary.jpg",
    "269219880/f8ed0d587c17f0f3c0101b87-173009372859176466-1797899211-primary.jpg",
    "269219872/2985f9607ec9f651bf471857-173009372721453309-1797899212-primary.jpg",
    "269219874/bb60e3315f788d04f2c4466c-173009372859302118-1797899213-primary.jpg"
@@ -227748,6 +227866,131 @@
   "first_seen": "2026-10-17"
  },
  {
+  "id": 6516237,
+  "url": "https://www.rent.com.au/property/3-rosamond-cres-doncaster-east-vic-3109-6516237",
+  "type": "House",
+  "street": "3 Rosamond Crescent",
+  "suburb": "Doncaster East",
+  "postcode": "3109",
+  "rent_text": "$695 pw",
+  "rent": 695,
+  "beds": 4,
+  "baths": 1,
+  "cars": 2,
+  "pets": false,
+  "lat": -37.786689,
+  "lng": 145.163382,
+  "available": "now",
+  "listed": "2026-10-16",
+  "walk_score": 69,
+  "transit_score": 49,
+  "agency": "Hudson Bond",
+  "photos": [
+   "268586370/4d0b067712f427ef15886375-155287548122123664-1793241910-primary.jpg",
+   "268586389/74e218b6b32e96d1e69708de-155287547618614526-1793241932-primary.jpg",
+   "268586387/795d4ed5b59724e561a81c0d-155287548270834438-1793241932-primary.jpg",
+   "268586390/048b75dc3a28a734c06b14dd-155287547867501212-1793241933-primary.jpg"
+  ],
+  "region": "East",
+  "lga": "Manningham",
+  "cbd_km": 17.6,
+  "near": {
+   "supermarket": {
+    "m": 396,
+    "name": "KFL Supermarkets"
+   },
+   "fresh": {
+    "m": 436,
+    "name": "KFL Butchery & Seafood"
+   },
+   "pharmacy": {
+    "m": 682,
+    "name": "Amcal"
+   },
+   "gp": {
+    "m": 208,
+    "name": "Family Doctor"
+   },
+   "cafe": {
+    "m": 458,
+    "name": "Tangchu"
+   },
+   "park": {
+    "m": 256,
+    "name": "Carisbrook Reserve"
+   },
+   "gym": {
+    "m": 1580,
+    "name": "Doncaster Action Indoor Sports"
+   },
+   "library": {
+    "m": 3499,
+    "name": "Blackburn North Neighbourhood House"
+   },
+   "train": {
+    "m": 5520,
+    "name": "Laburnum"
+   },
+   "tram": {
+    "m": 6504,
+    "name": "Stop 58: Box Hill Central"
+   },
+   "bus": {
+    "m": 113,
+    "name": "Colchester Drive/Blackburn Road"
+   },
+   "bar": {
+    "m": 2302,
+    "name": "Doncaster Hotel"
+   },
+   "cinema": {
+    "m": 4386,
+    "name": "Village Cinemas"
+   }
+  },
+  "counts": {
+   "cafe": 24,
+   "bar": 0,
+   "bus": 6,
+   "tram": 0,
+   "shops": 5
+  },
+  "met": [
+   "supermarket",
+   "fresh",
+   "pharmacy",
+   "gp",
+   "cafe",
+   "park"
+  ],
+  "twenty": 67,
+  "transit": 20,
+  "roads": {
+   "motorway": 1582,
+   "motorway_name": "Blackburn Road Offramp",
+   "major": 75,
+   "major_name": "Blackburn Road",
+   "rail": 3810
+  },
+  "quiet": 85,
+  "noise_flags": [
+   "Main road 75 m away (Blackburn Road)"
+  ],
+  "air": 88,
+  "air_flags": [
+   "Main road 75 m away (Blackburn Road)"
+  ],
+  "safety": 100,
+  "crime": {
+   "rate": 32.0,
+   "burglary": 3.4,
+   "assault": 2.8,
+   "offences": 990,
+   "population": 30926
+  },
+  "first_seen": "2026-10-17"
+ },
+ {
   "id": 6462801,
   "url": "https://www.rent.com.au/property/16-gardenview-ct-templestowe-vic-3106-6462801",
   "type": "House",
@@ -229863,6 +230106,250 @@
    "population": 9448
   },
   "first_seen": "2026-10-02"
+ },
+ {
+  "id": 6392770,
+  "url": "https://www.rent.com.au/property/7-wandin-rd-camberwell-vic-3124-6392770",
+  "type": "House",
+  "street": "7 Wandin Road",
+  "suburb": "Camberwell",
+  "postcode": "3124",
+  "rent_text": "$1,225 pw",
+  "rent": 1225,
+  "beds": 4,
+  "baths": 3,
+  "cars": 2,
+  "pets": true,
+  "lat": -37.831975,
+  "lng": 145.068929,
+  "available": "now",
+  "listed": "2026-12-17",
+  "walk_score": 60,
+  "transit_score": 65,
+  "agency": "SeaScape RE",
+  "photos": [
+   "267933762/0333f97f626f89139f9da332-PIC-007_Large-1789694409-primary.jpg",
+   "267933767/b9135ea70ec4b4113583ef95-16CHOCHRANEAVE_4-1789694441-primary.jpg",
+   "267933763/496bb836be92ff2fef9194c5-16CHOCHRANEAVE_2-1789694426-primary.jpg",
+   "267933768/12d7c32a266f7cc303d87829-PIC-005_Large-1789694441-primary.jpg"
+  ],
+  "region": "East",
+  "lga": "Boroondara",
+  "cbd_km": 9.1,
+  "near": {
+   "supermarket": {
+    "m": 983,
+    "name": "Coles"
+   },
+   "fresh": {
+    "m": 979,
+    "name": "Penny For Pound"
+   },
+   "pharmacy": {
+    "m": 908,
+    "name": "Shulman & Stephens Pharmacy"
+   },
+   "gp": {
+    "m": 616,
+    "name": "Riversdale Dermatology"
+   },
+   "cafe": {
+    "m": 86,
+    "name": ""
+   },
+   "park": {
+    "m": 324,
+    "name": ""
+   },
+   "gym": {
+    "m": 45,
+    "name": ""
+   },
+   "library": {
+    "m": 360,
+    "name": "Vision Church of Christ Camberwell Hall"
+   },
+   "train": {
+    "m": 510,
+    "name": "Willison"
+   },
+   "tram": {
+    "m": 120,
+    "name": "Stop 46: Riversdale Station"
+   },
+   "bus": {
+    "m": 108,
+    "name": "Rail Replacement Bus Stop"
+   },
+   "bar": {
+    "m": 1542,
+    "name": "Palace Hotel"
+   },
+   "cinema": {
+    "m": 1553,
+    "name": "Village Rivoli"
+   }
+  },
+  "counts": {
+   "cafe": 1,
+   "bar": 0,
+   "bus": 2,
+   "tram": 7,
+   "shops": 0
+  },
+  "met": [
+   "gp",
+   "cafe",
+   "park",
+   "gym",
+   "library",
+   "pt"
+  ],
+  "twenty": 67,
+  "transit": 100,
+  "roads": {
+   "motorway": 2586,
+   "motorway_name": "Monash Freeway On Ramp",
+   "major": 84,
+   "major_name": "Riversdale Road",
+   "rail": 53
+  },
+  "quiet": 65,
+  "noise_flags": [
+   "Main road 84 m away (Riversdale Road)",
+   "Railway line 53 m away"
+  ],
+  "air": 88,
+  "air_flags": [
+   "Main road 84 m away (Riversdale Road)"
+  ],
+  "safety": 85,
+  "crime": {
+   "rate": 69.3,
+   "burglary": 7.9,
+   "assault": 4.6,
+   "offences": 1522,
+   "population": 21965
+  },
+  "first_seen": "2026-12-19",
+  "gone": "2026-12-28"
+ },
+ {
+  "id": 6517506,
+  "url": "https://www.rent.com.au/property/34-greyhound-dr-wyndham-vale-vic-3024-6517506",
+  "type": "House",
+  "street": "34 Greyhound Drive",
+  "suburb": "Wyndham Vale",
+  "postcode": "3024",
+  "rent_text": "$650 pw",
+  "rent": 650,
+  "beds": 4,
+  "baths": 3,
+  "cars": 2,
+  "pets": false,
+  "lat": -37.865202,
+  "lng": 144.628289,
+  "available": "now",
+  "listed": "2026-10-18",
+  "walk_score": 7,
+  "transit_score": 0,
+  "agency": "RentBetter",
+  "photos": [
+   "268392397/307dcc1f40ca8079d96fefb2-842906c091ce288c59cf751ef3f7273675e60e296bdabc5e568c178fa3f448b4-1792475739-primary.jpg",
+   "268392407/2021c7403e146ba5d85638ce-477109208c04929f8a098670e90d10b0676869680f36700cb881ab43b0f70231-1792475744-primary.jpg",
+   "268392406/d638672a3f15d1a7483722df-bd323939be1ea7d9176cff4f749029b9cb5e3a5cc23cbcbb30b8a28a5029be3d-1792475743-primary.jpg",
+   "268392398/80cc4106f2adda6ded7b0947-1b69c424657b811fa82922f188407a08541e67e8df01c5f8555a169d206dae33-1792475741-primary.jpg"
+  ],
+  "region": "West",
+  "lga": "Wyndham",
+  "cbd_km": 30.2,
+  "near": {
+   "supermarket": {
+    "m": 2185,
+    "name": "Coles"
+   },
+   "fresh": {
+    "m": 6294,
+    "name": "Bakers Delight"
+   },
+   "pharmacy": {
+    "m": 4151,
+    "name": "Adam's Chemist"
+   },
+   "gp": {
+    "m": 1979,
+    "name": "Wyndham Vale GP Super Clinic IPC Health"
+   },
+   "cafe": {
+    "m": 2192,
+    "name": "The Bangkok Manor Lakes"
+   },
+   "park": {
+    "m": 134,
+    "name": ""
+   },
+   "gym": {
+    "m": 1871,
+    "name": ""
+   },
+   "library": {
+    "m": 1578,
+    "name": ""
+   },
+   "train": {
+    "m": 2486,
+    "name": "Wyndham Vale"
+   },
+   "tram": {
+    "m": 9999,
+    "name": ""
+   },
+   "bus": {
+    "m": 2057,
+    "name": "GP Super Clinic/Ballan Road"
+   },
+   "bar": {
+    "m": 6395,
+    "name": "The Park Hotel"
+   },
+   "cinema": {
+    "m": 9999,
+    "name": ""
+   }
+  },
+  "counts": {
+   "cafe": 0,
+   "bar": 0,
+   "bus": 0,
+   "tram": 0,
+   "shops": 0
+  },
+  "met": [
+   "park"
+  ],
+  "twenty": 11,
+  "transit": 0,
+  "roads": {
+   "motorway": 6563,
+   "motorway_name": "Princes Freeway",
+   "major": 1565,
+   "major_name": "Ballan Road",
+   "rail": 1694
+  },
+  "quiet": 100,
+  "noise_flags": [],
+  "air": 100,
+  "air_flags": [],
+  "safety": 76,
+  "crime": {
+   "rate": 85.3,
+   "burglary": 6.6,
+   "assault": 9.3,
+   "offences": 1751,
+   "population": 20518
+  },
+  "first_seen": "2026-10-19",
+  "gone": "2026-12-28"
  },
  {
   "id": 6544702,
@@ -308758,124 +309245,5 @@
   },
   "first_seen": "2026-09-10",
   "gone": "2026-12-16"
- },
- {
-  "id": 6318363,
-  "url": "https://www.rent.com.au/property/3-hinkler-cres-brookfield-vic-3338-6318363",
-  "type": "House",
-  "street": "3 Hinkler Crescent",
-  "suburb": "Brookfield",
-  "postcode": "3338",
-  "rent_text": "$470 pw",
-  "rent": 470,
-  "beds": 4,
-  "baths": 2,
-  "cars": 2,
-  "pets": false,
-  "lat": -37.713735,
-  "lng": 144.55001,
-  "available": "now",
-  "listed": "2026-03-11",
-  "walk_score": 4,
-  "transit_score": 0,
-  "agency": "House N Keys Real Estate",
-  "photos": [
-   "265234205/dbcb331c97b14f2a6bd18fa4-uploads_2F1777161010743-17n37gt1plv-91184c1c1a9aec11cdd6d45f50fd960a_2FAvi_Gutta-1777161329-primary.jpg",
-   "264034008/8629ceb37605450f266fec63-uploads_2F1773171540402-jb16t7p371c-89b4daeb919eed29c34dc8b9936f337c_2F3_Hinkler__282_29-1773172019-primary.jpg",
-   "264367892/09d1f67be4b0d5d39ccaa1eb-uploads_2F1774221675951-cptj8s5fa3-3e69c930635a7816f466fc3af34445e4_2F3_hin__286_29-1774222142-primary.jpeg",
-   "264367891/21a7d7bd02df87e00567d119-uploads_2F1774221675963-shnqzfllfw8-3e69c930635a7816f466fc3af34445e4_2F3_hin__284_29-1774222144-primary.jpeg"
-  ],
-  "region": "West",
-  "lga": "Melton",
-  "cbd_km": 38.4,
-  "near": {
-   "supermarket": {
-    "m": 2669,
-    "name": "Woolworths"
-   },
-   "fresh": {
-    "m": 2621,
-    "name": "Baba Sweets"
-   },
-   "pharmacy": {
-    "m": 2684,
-    "name": "Chemist Warehouse"
-   },
-   "gp": {
-    "m": 2566,
-    "name": "Melton South Medical Clinic"
-   },
-   "cafe": {
-    "m": 2608,
-    "name": "Dosa Hut"
-   },
-   "park": {
-    "m": 632,
-    "name": ""
-   },
-   "gym": {
-    "m": 2428,
-    "name": "Genesis Fitness"
-   },
-   "library": {
-    "m": 1653,
-    "name": "Botanica Springs Children's and Community Centre"
-   },
-   "train": {
-    "m": 2808,
-    "name": "Melton"
-   },
-   "tram": {
-    "m": 9999,
-    "name": ""
-   },
-   "bus": {
-    "m": 1478,
-    "name": "Hume Avenue/Rees Road"
-   },
-   "bar": {
-    "m": 5792,
-    "name": "Macs Hotel"
-   },
-   "cinema": {
-    "m": 4225,
-    "name": "Reading Cinemas"
-   }
-  },
-  "counts": {
-   "cafe": 0,
-   "bar": 0,
-   "bus": 0,
-   "tram": 0,
-   "shops": 0
-  },
-  "met": [
-   "park"
-  ],
-  "twenty": 11,
-  "transit": 0,
-  "roads": {
-   "motorway": 2757,
-   "motorway_name": "Western Freeway",
-   "major": 5036,
-   "major_name": "Melton Highway",
-   "rail": 106
-  },
-  "quiet": 92,
-  "noise_flags": [
-   "Railway line 106 m away"
-  ],
-  "air": 100,
-  "air_flags": [],
-  "safety": 98,
-  "crime": {
-   "rate": 46.4,
-   "burglary": 2.1,
-   "assault": 5.3,
-   "offences": 500,
-   "population": 10782
-  },
-  "first_seen": "2026-03-11",
-  "gone": "2026-12-13"
  }
 ]

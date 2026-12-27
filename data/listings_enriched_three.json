@@ -1610,10 +1610,10 @@
   "transit_score": 44,
   "agency": "LJ Hooker Hampton Park",
   "photos": [
-   "269345857/39cad16a98ef87a81446f56b-159366003873166497-1796945262-primary.jpg",
-   "269345873/908b83eb461ca0e488a6f128-159366003869200111-1796945277-primary.jpg",
-   "269345874/f57bf4a73fb53deac4c67da3-159366003826189824-1796945278-primary.jpg",
-   "269345871/ce47593136d9017e77137f42-159366003833375648-1796945277-primary.jpg"
+   "269345857/a698ef4cccdfeb72542f5857-159366003873166497-1798330051-primary.jpg",
+   "269345873/92cf983036c57c025fa5affb-159366003869200111-1798330054-primary.jpg",
+   "269345874/7468e37acb351f6d96f44da1-159366003826189824-1798330055-primary.jpg",
+   "269345871/f9e8060b4d9d8c06ad95ea54-159366003833375648-1798330057-primary.jpg"
   ],
   "region": "South-east",
   "lga": "Casey",
@@ -34226,10 +34226,10 @@
   "transit_score": 0,
   "agency": "LJ Hooker Hampton Park",
   "photos": [
-   "269266644/553ddba002b4d3188f19b7da-179661543115505332-1796615953-primary.jpg",
-   "269266658/8ecaa433111a11463a93137e-179661543555823043-1796615982-primary.jpg",
+   "269266644/46236c269cd9ad4cecd15525-179661543115505332-1798330054-primary.jpg",
+   "269266658/2943cca180f6b5b4651c99e3-179661543555823043-1798330056-primary.jpg",
    "269266660/b6ec89ad61d22ba01e55a70d-179661543051463599-1796615983-primary.jpg",
-   "269266659/a5e7b292a797e950bb29893b-179661543550754841-1796615983-primary.jpg"
+   "269266659/271d5299f74d3459d4310827-179661543550754841-1798330059-primary.jpg"
   ],
   "region": "South-east",
   "lga": "Cardinia",
@@ -34457,7 +34457,7 @@
   "pets": false,
   "lat": -37.772444,
   "lng": 144.951759,
-  "available": "27th December 2026",
+  "available": "now",
   "listed": "2026-12-22",
   "walk_score": 81,
   "transit_score": 65,
@@ -43201,124 +43201,6 @@
   "first_seen": "2026-12-05"
  },
  {
-  "id": 6543589,
-  "url": "https://www.rent.com.au/property/144-jester-dr-cobblebank-vic-3338-6543589",
-  "type": "House",
-  "street": "144 Jester Drive",
-  "suburb": "Cobblebank",
-  "postcode": "3338",
-  "rent_text": "$420/w & Available Now",
-  "rent": 420,
-  "beds": 3,
-  "baths": 2,
-  "cars": 1,
-  "pets": false,
-  "lat": -37.709358,
-  "lng": 144.592844,
-  "available": "now",
-  "listed": "2026-11-14",
-  "walk_score": 21,
-  "transit_score": 34,
-  "agency": "Austrump - Glen",
-  "photos": [
-   "268975440/9793463b0fff6e64ef9fafc1-f469f4fa_2D5808_2D0b4c_2Ded89_2Deaa49c5a38ed-1795077494-primary.jpg",
-   "268975442/ad0bc9a6fb46daf281e235c6-97104bcd_2Dcdc7_2Df380_2D6075_2Da3ac57804fc0-1795077504-primary.jpg",
-   "268975443/75fa3a9950af5ee2a6317143-c04bdc1a_2D8ba0_2D274f_2D01c4_2D62f3a45471c8-1795077504-primary.jpg",
-   "268975444/0ebc443ac23e1621e74bf683-9d657676_2De27a_2De8a5_2D5d04_2Db62f743c6532-1795077505-primary.jpg"
-  ],
-  "region": "West",
-  "lga": "Melton",
-  "cbd_km": 35.0,
-  "near": {
-   "supermarket": {
-    "m": 1267,
-    "name": "Coles"
-   },
-   "fresh": {
-    "m": 3025,
-    "name": "The Cheesecake Shop"
-   },
-   "pharmacy": {
-    "m": 2374,
-    "name": "UFS"
-   },
-   "gp": {
-    "m": 2469,
-    "name": "Station Medical Centre"
-   },
-   "cafe": {
-    "m": 2377,
-    "name": "Matilda"
-   },
-   "park": {
-    "m": 330,
-    "name": ""
-   },
-   "gym": {
-    "m": 1174,
-    "name": "Cobblebank Indoor Stadium"
-   },
-   "library": {
-    "m": 1071,
-    "name": "Bridge Road Childrens and Community Centre"
-   },
-   "train": {
-    "m": 1363,
-    "name": "Cobblebank"
-   },
-   "tram": {
-    "m": 9999,
-    "name": ""
-   },
-   "bus": {
-    "m": 910,
-    "name": "Ambervue Drive/Bridge Road"
-   },
-   "bar": {
-    "m": 3830,
-    "name": "Golden Fleece"
-   },
-   "cinema": {
-    "m": 4719,
-    "name": "Reading Cinemas"
-   }
-  },
-  "counts": {
-   "cafe": 0,
-   "bar": 0,
-   "bus": 0,
-   "tram": 0,
-   "shops": 0
-  },
-  "met": [
-   "park"
-  ],
-  "twenty": 11,
-  "transit": 15,
-  "roads": {
-   "motorway": 1541,
-   "motorway_name": "Melton Highway Offramp",
-   "major": 1621,
-   "major_name": "Melton Highway",
-   "rail": 43
-  },
-  "quiet": 80,
-  "noise_flags": [
-   "Railway line 43 m away"
-  ],
-  "air": 100,
-  "air_flags": [],
-  "safety": 81,
-  "crime": {
-   "rate": 76.6,
-   "burglary": 2.5,
-   "assault": 7.5,
-   "offences": 276,
-   "population": 3601
-  },
-  "first_seen": "2026-11-15"
- },
- {
   "id": 6180408,
   "url": "https://www.rent.com.au/property/46-kingia-st-cobblebank-vic-3338-6180408",
   "type": "House",
@@ -51112,6 +50994,130 @@
   "first_seen": "2026-12-23"
  },
  {
+  "id": 6552502,
+  "url": "https://www.rent.com.au/property/1-182-balaclava-rd-caulfield-north-vic-3161-6552502",
+  "type": "Townhouse",
+  "street": "1/182 Balaclava Road",
+  "suburb": "Caulfield North",
+  "postcode": "3161",
+  "rent_text": "$1,250 pw",
+  "rent": 1250,
+  "beds": 3,
+  "baths": 3,
+  "cars": 2,
+  "pets": true,
+  "lat": -37.872043,
+  "lng": 145.021026,
+  "available": "now",
+  "listed": "2026-12-28",
+  "walk_score": 72,
+  "transit_score": 71,
+  "agency": "Wilson Agents - Glen Eira",
+  "photos": [
+   "269041611/3d2e5f4cfc49259ff1d027fd-f1e96d76_2Da26c_2D297a_2D52bb_2D31c1e8e1054b-1795491576-primary.jpeg",
+   "269041623/ecaa080eedd4c887621aad2e-c5b627ab_2Df496_2D6b92_2D9d40_2Dbe4ea04575f8-1795491579-primary.jpg",
+   "269041614/7cf5770a4dc729ed8b24d063-2a2b0040_2D1fa4_2D731c_2D51d2_2D9bbf630957e5-1795491578-primary.png",
+   "269041612/d1f00dfd824fc29fd6705bea-b06d48fa_2D7c95_2D7a08_2D3a92_2D7f8ecdfc394a-1795491577-primary.jpeg"
+  ],
+  "region": "South-east",
+  "lga": "Glen Eira",
+  "cbd_km": 7.6,
+  "near": {
+   "supermarket": {
+    "m": 487,
+    "name": "IGA"
+   },
+   "fresh": {
+    "m": 449,
+    "name": "Hawthorn Rd Bakery"
+   },
+   "pharmacy": {
+    "m": 455,
+    "name": "Caulfield Park Pharmacy"
+   },
+   "gp": {
+    "m": 516,
+    "name": "North Caulfield Medical Centre"
+   },
+   "cafe": {
+    "m": 412,
+    "name": "Banksia"
+   },
+   "park": {
+    "m": 470,
+    "name": ""
+   },
+   "gym": {
+    "m": 422,
+    "name": "Gelbarts Gym"
+   },
+   "library": {
+    "m": 555,
+    "name": "NCJWA Vic"
+   },
+   "train": {
+    "m": 3002,
+    "name": "Ripponlea"
+   },
+   "tram": {
+    "m": 21,
+    "name": "Stop 47: Elmhurst Road"
+   },
+   "bus": {
+    "m": 364,
+    "name": "Balaclava Rd/Kooyong Rd"
+   },
+   "bar": {
+    "m": 1176,
+    "name": "The Angel"
+   },
+   "cinema": {
+    "m": 2879,
+    "name": "Classic Cinema Elsternwick"
+   }
+  },
+  "counts": {
+   "cafe": 10,
+   "bar": 0,
+   "bus": 2,
+   "tram": 11,
+   "shops": 4
+  },
+  "met": [
+   "supermarket",
+   "fresh",
+   "pharmacy",
+   "gp",
+   "cafe",
+   "park",
+   "gym",
+   "library",
+   "pt"
+  ],
+  "twenty": 100,
+  "transit": 55,
+  "roads": {
+   "motorway": 3256,
+   "motorway_name": "Monash Freeway",
+   "major": 821,
+   "major_name": "Dandenong Road",
+   "rail": 956
+  },
+  "quiet": 100,
+  "noise_flags": [],
+  "air": 100,
+  "air_flags": [],
+  "safety": 93,
+  "crime": {
+   "rate": 56.4,
+   "burglary": 7.0,
+   "assault": 3.3,
+   "offences": 953,
+   "population": 16903
+  },
+  "first_seen": "2026-11-24"
+ },
+ {
   "id": 6579728,
   "url": "https://www.rent.com.au/property/2-22-hawthorn-ave-caulfield-north-vic-3161-6579728",
   "type": "Unit",
@@ -51234,130 +51240,6 @@
    "population": 16903
   },
   "first_seen": "2026-12-23"
- },
- {
-  "id": 6552502,
-  "url": "https://www.rent.com.au/property/1-182-balaclava-rd-caulfield-north-vic-3161-6552502",
-  "type": "Townhouse",
-  "street": "1/182 Balaclava Road",
-  "suburb": "Caulfield North",
-  "postcode": "3161",
-  "rent_text": "$1,250 pw",
-  "rent": 1250,
-  "beds": 3,
-  "baths": 3,
-  "cars": 2,
-  "pets": true,
-  "lat": -37.872043,
-  "lng": 145.021026,
-  "available": "now",
-  "listed": "2026-12-12",
-  "walk_score": 72,
-  "transit_score": 71,
-  "agency": "Wilson Agents - Glen Eira",
-  "photos": [
-   "269041611/3d2e5f4cfc49259ff1d027fd-f1e96d76_2Da26c_2D297a_2D52bb_2D31c1e8e1054b-1795491576-primary.jpeg",
-   "269041623/ecaa080eedd4c887621aad2e-c5b627ab_2Df496_2D6b92_2D9d40_2Dbe4ea04575f8-1795491579-primary.jpg",
-   "269041614/7cf5770a4dc729ed8b24d063-2a2b0040_2D1fa4_2D731c_2D51d2_2D9bbf630957e5-1795491578-primary.png",
-   "269041612/d1f00dfd824fc29fd6705bea-b06d48fa_2D7c95_2D7a08_2D3a92_2D7f8ecdfc394a-1795491577-primary.jpeg"
-  ],
-  "region": "South-east",
-  "lga": "Glen Eira",
-  "cbd_km": 7.6,
-  "near": {
-   "supermarket": {
-    "m": 487,
-    "name": "IGA"
-   },
-   "fresh": {
-    "m": 449,
-    "name": "Hawthorn Rd Bakery"
-   },
-   "pharmacy": {
-    "m": 455,
-    "name": "Caulfield Park Pharmacy"
-   },
-   "gp": {
-    "m": 516,
-    "name": "North Caulfield Medical Centre"
-   },
-   "cafe": {
-    "m": 412,
-    "name": "Banksia"
-   },
-   "park": {
-    "m": 470,
-    "name": ""
-   },
-   "gym": {
-    "m": 422,
-    "name": "Gelbarts Gym"
-   },
-   "library": {
-    "m": 555,
-    "name": "NCJWA Vic"
-   },
-   "train": {
-    "m": 3002,
-    "name": "Ripponlea"
-   },
-   "tram": {
-    "m": 21,
-    "name": "Stop 47: Elmhurst Road"
-   },
-   "bus": {
-    "m": 364,
-    "name": "Balaclava Rd/Kooyong Rd"
-   },
-   "bar": {
-    "m": 1176,
-    "name": "The Angel"
-   },
-   "cinema": {
-    "m": 2879,
-    "name": "Classic Cinema Elsternwick"
-   }
-  },
-  "counts": {
-   "cafe": 10,
-   "bar": 0,
-   "bus": 2,
-   "tram": 11,
-   "shops": 4
-  },
-  "met": [
-   "supermarket",
-   "fresh",
-   "pharmacy",
-   "gp",
-   "cafe",
-   "park",
-   "gym",
-   "library",
-   "pt"
-  ],
-  "twenty": 100,
-  "transit": 55,
-  "roads": {
-   "motorway": 3256,
-   "motorway_name": "Monash Freeway",
-   "major": 821,
-   "major_name": "Dandenong Road",
-   "rail": 956
-  },
-  "quiet": 100,
-  "noise_flags": [],
-  "air": 100,
-  "air_flags": [],
-  "safety": 93,
-  "crime": {
-   "rate": 56.4,
-   "burglary": 7.0,
-   "assault": 3.3,
-   "offences": 953,
-   "population": 16903
-  },
-  "first_seen": "2026-11-24"
  },
  {
   "id": 6566172,
@@ -54760,123 +54642,6 @@
    "population": 56370
   },
   "first_seen": "2026-12-20"
- },
- {
-  "id": 6578160,
-  "url": "https://www.rent.com.au/property/1-48-emperor-pde-tarneit-vic-3029-6578160",
-  "type": "House",
-  "street": "1/48 Emperor Parade",
-  "suburb": "Tarneit",
-  "postcode": "3029",
-  "rent_text": "$490 pw",
-  "rent": 490,
-  "beds": 3,
-  "baths": 2,
-  "cars": 1,
-  "pets": false,
-  "lat": -37.850781,
-  "lng": 144.666403,
-  "available": "15th January 2027",
-  "listed": "2026-12-18",
-  "walk_score": 40,
-  "transit_score": 33,
-  "agency": "Ray White Tarneit",
-  "photos": [
-   "269455141/ad9c917b4f57b906b8f6d1f2-234723138__1797574589-101504-image-1797575072-primary.jpg",
-   "269455142/ed4ff3a707fec234f20b9e87-234723123__1797574576-267833-image3-1797575075-primary.jpg",
-   "269455143/a03812693f47f57e693ec26e-234723119__1797574571-88874-image2-1797575075-primary.jpg",
-   "269455144/50065fce080ee994511526b0-234723116__1797574569-88868-image1-1797575076-primary.png"
-  ],
-  "region": "West",
-  "lga": "Wyndham",
-  "cbd_km": 26.7,
-  "near": {
-   "supermarket": {
-    "m": 1281,
-    "name": "Coles"
-   },
-   "fresh": {
-    "m": 1745,
-    "name": "Poppie's Bakery"
-   },
-   "pharmacy": {
-    "m": 1342,
-    "name": "Direct Chemist Outlet"
-   },
-   "gp": {
-    "m": 339,
-    "name": ""
-   },
-   "cafe": {
-    "m": 1312,
-    "name": "The Global Local"
-   },
-   "park": {
-    "m": 421,
-    "name": "Farfalla Way Park"
-   },
-   "gym": {
-    "m": 932,
-    "name": "Club Claremont"
-   },
-   "library": {
-    "m": 1871,
-    "name": "The Grange Community Centre"
-   },
-   "train": {
-    "m": 3401,
-    "name": "West Tarneit"
-   },
-   "tram": {
-    "m": 9999,
-    "name": ""
-   },
-   "bus": {
-    "m": 269,
-    "name": "Bethany Road/Tarneit Road"
-   },
-   "bar": {
-    "m": 4021,
-    "name": "Hoppers Club"
-   },
-   "cinema": {
-    "m": 4050,
-    "name": "VIllage Cinemas"
-   }
-  },
-  "counts": {
-   "cafe": 0,
-   "bar": 0,
-   "bus": 8,
-   "tram": 0,
-   "shops": 0
-  },
-  "met": [
-   "gp",
-   "park"
-  ],
-  "twenty": 22,
-  "transit": 20,
-  "roads": {
-   "motorway": 5018,
-   "motorway_name": "Princes Freeway Offramp",
-   "major": 1845,
-   "major_name": "Derrimut Road",
-   "rail": 2480
-  },
-  "quiet": 100,
-  "noise_flags": [],
-  "air": 100,
-  "air_flags": [],
-  "safety": 77,
-  "crime": {
-   "rate": 83.5,
-   "burglary": 6.2,
-   "assault": 7.3,
-   "offences": 4707,
-   "population": 56370
-  },
-  "first_seen": "2026-12-19"
  },
  {
   "id": 6576404,
@@ -99748,10 +99513,10 @@
   "transit_score": 34,
   "agency": "LJ Hooker Hampton Park",
   "photos": [
-   "269017008/a5eb0242bebbc14f64d6a5ba-168930216354475698-1795406812-primary.jpg",
-   "269017009/e74f7963cc32ae505073147e-168930216459471139-1795406814-primary.jpg",
-   "269017011/9d334760f12dd1cc231745b6-168930216364794686-1795406815-primary.jpg",
-   "269017010/1d4041dac8072bd932d8b5f2-168930216356369190-1795406814-primary.jpg"
+   "269017008/f78a614e1d796e80ffbd4b1b-168930216354475698-1798330085-primary.jpg",
+   "269017009/40b3b9782d17120de3e7ee86-168930216459471139-1798330089-primary.jpg",
+   "269017011/357f5ee75ea6dbbb85bdba4f-168930216364794686-1798330091-primary.jpg",
+   "269017010/d9f857473522efefc22c7076-168930216356369190-1798330094-primary.jpg"
   ],
   "region": "South-east",
   "lga": "Casey",
@@ -103593,7 +103358,7 @@
   "pets": null,
   "lat": -37.877089,
   "lng": 145.278948,
-  "available": "27th December 2026",
+  "available": "now",
   "listed": "2026-12-03",
   "walk_score": 39,
   "transit_score": 43,
@@ -105536,10 +105301,10 @@
   "transit_score": 0,
   "agency": "LJ Hooker Hampton Park",
   "photos": [
-   "269304927/4baaf6ce0986d22776e904eb-179677592682295749-1796776410-primary.jpg",
-   "269304945/ffaff3a1ee1acba7fa4e33ca-179677593381685269-1796776420-primary.jpg",
-   "269304946/6f649d95be3465adecc15bf7-179677593311880560-1796776420-primary.jpg",
-   "269304941/73fa672d74ba6d5e73b81735-179677592693188625-1796776419-primary.jpg"
+   "269304927/7c97e5770f27e0ee1f5f5a3c-179677592682295749-1798330110-primary.jpg",
+   "269304945/a51f6a531c8a9ce1be2bc8eb-179677593381685269-1798330112-primary.jpg",
+   "269304946/c606647cac25633f27a164b8-179677593311880560-1798330114-primary.jpg",
+   "269304941/f8a232aa55b07951e17f8cd7-179677592693188625-1798330116-primary.jpg"
   ],
   "region": "South-east",
   "lga": "Casey",
@@ -121258,6 +121023,135 @@
    "population": 8926
   },
   "first_seen": "2026-11-07"
+ },
+ {
+  "id": 6579801,
+  "url": "https://www.rent.com.au/property/1805-18-hoff-bvd-southbank-vic-3006-6579801",
+  "type": "Apartment",
+  "street": "1805/18 Hoff Boulevard",
+  "suburb": "Southbank",
+  "postcode": "3006",
+  "rent_text": "$1,350 pw Furnished",
+  "rent": 1350,
+  "beds": 3,
+  "baths": 2,
+  "cars": 1,
+  "pets": true,
+  "lat": -37.825816,
+  "lng": 144.964034,
+  "available": "now",
+  "listed": "2026-12-22",
+  "walk_score": 95,
+  "transit_score": 100,
+  "agency": "RentBetter",
+  "photos": [
+   "269483346/e45aa190ec637d518ea817bb-e61edbb40051a00279d973c2a50833bb9eab36f0089149d639675785a2829470-1797909210-primary.jpg",
+   "269483335/8cfee99441824b61914e9f9e-6a1fbf7e7ee6d63fe16208595f663952639b1e9b53bb7777a10789d3189516e4-1797909202-primary.jpg",
+   "269483338/936ffa8c2a7e29b1c1fc4ef8-2e1f230257955cb121c9b3a0b818f5d2ab1976663f88b5e5cb76a4cacfb557cb-1797909204-primary.jpg",
+   "269483349/1a9907e7c99b59dea514bc31-6d394024b6de706fdc0314ae6069538c184a125dfd8a4459dd153b4c715a9641-1797909212-primary.jpg"
+  ],
+  "region": "Inner city",
+  "lga": "Melbourne",
+  "cbd_km": 0.9,
+  "near": {
+   "supermarket": {
+    "m": 54,
+    "name": "Woolworths"
+   },
+   "fresh": {
+    "m": 899,
+    "name": "Sunday Market"
+   },
+   "pharmacy": {
+    "m": 407,
+    "name": "Chemist Warehouse"
+   },
+   "gp": {
+    "m": 364,
+    "name": "Capstone Medical Centre Southbank"
+   },
+   "cafe": {
+    "m": 253,
+    "name": "Malay Momma"
+   },
+   "park": {
+    "m": 108,
+    "name": ""
+   },
+   "gym": {
+    "m": 303,
+    "name": ""
+   },
+   "library": {
+    "m": 323,
+    "name": "Southbank Library at Boyd"
+   },
+   "train": {
+    "m": 1099,
+    "name": "Flinders Street"
+   },
+   "tram": {
+    "m": 297,
+    "name": "Stop 18: Grant Street"
+   },
+   "bus": {
+    "m": 419,
+    "name": "City Rd/Southbank Bvd"
+   },
+   "bar": {
+    "m": 363,
+    "name": "The Malthouse Bar"
+   },
+   "cinema": {
+    "m": 751,
+    "name": "Village Cinemas Crown"
+   }
+  },
+  "counts": {
+   "cafe": 62,
+   "bar": 17,
+   "bus": 0,
+   "tram": 9,
+   "shops": 7
+  },
+  "met": [
+   "supermarket",
+   "pharmacy",
+   "gp",
+   "cafe",
+   "park",
+   "gym",
+   "library",
+   "pt"
+  ],
+  "twenty": 89,
+  "transit": 75,
+  "roads": {
+   "motorway": 66,
+   "motorway_name": "West Gate In - Power Ramp Of",
+   "major": 72,
+   "major_name": "Power Street",
+   "rail": 647
+  },
+  "quiet": 40,
+  "noise_flags": [
+   "Freeway 66 m away (West Gate In - Power Ramp Of)",
+   "Main road 72 m away (Power Street)"
+  ],
+  "air": 48,
+  "air_flags": [
+   "Within 150 m of a freeway (West Gate In - Power Ramp Of)",
+   "Main road 72 m away (Power Street)"
+  ],
+  "safety": 8,
+  "crime": {
+   "rate": 203.8,
+   "burglary": 9.9,
+   "assault": 15.9,
+   "offences": 4612,
+   "population": 22631
+  },
+  "first_seen": "2026-12-28"
  },
  {
   "id": 6576921,
@@ -140773,9 +140667,9 @@
   "agency": "LJ Hooker Hampton Park",
   "photos": [
    "269432639/8c9f90525f1be84333139f43-179747776866626264-1797477896-primary.jpg",
-   "269432646/3b9000feac2230abdf6742c3-179747777160696987-1797477899-primary.jpg",
-   "269432642/21a154dca5688469b11d1f89-179747777162844185-1797477899-primary.jpg",
-   "269432640/98cc2ae332b1ef1262c25d47-179747776905170017-1797477899-primary.jpg"
+   "269432646/5ecbc3fac10352e8f8bfaaef-179747777160696987-1798330116-primary.jpg",
+   "269432642/64629f65b8639bfbbd9bb68f-179747777162844185-1798330118-primary.jpg",
+   "269432640/4eb590d69db1d3b695bd9a25-179747776905170017-1798330122-primary.jpg"
   ],
   "region": "South-east",
   "lga": "Casey",
@@ -140895,10 +140789,10 @@
   "transit_score": 39,
   "agency": "LJ Hooker Hampton Park",
   "photos": [
-   "269172801/0fbf931f0b35a59b87721dd7-175938206427794333-1796107053-primary.jpg",
-   "269172818/60968721eb991abaa060d0c8-160755699179674017-1796107056-primary.jpg",
-   "269172822/13df5e0f2b0739752ff20931-160755699049953724-1796107056-primary.jpg",
-   "269172821/85bd3cac2c586234399b088e-160755698986194271-1796107056-primary.jpg"
+   "269172801/840cbec10a933e5b7f11084f-175938206427794333-1798330058-primary.jpg",
+   "269172818/065d336e68d4e9226c2d90ef-160755699179674017-1798330061-primary.jpg",
+   "269172822/630b828483d1c022e9bf781d-160755699049953724-1798330062-primary.jpg",
+   "269172821/4923952fbcfedfc05d534030-160755698986194271-1798330065-primary.jpg"
   ],
   "region": "South-east",
   "lga": "Casey",
@@ -142097,10 +141991,10 @@
   "transit_score": 42,
   "agency": "LJ Hooker Hampton Park",
   "photos": [
-   "268869084/602628aba4f268d56ac170c0-167954297144473970-1794545500-primary.jpg",
-   "268869110/4558ced117858926722616d9-168075407408022370-1794545575-primary.jpg",
-   "268869107/7d0a76c42a822288c875d2ae-168075407459342615-1794545573-primary.jpg",
-   "268869108/935a0b6f078eb40182f99866-168075407526865468-1794545573-primary.jpg"
+   "268869084/0cfa27d48c794f5310933bed-167954297144473970-1798330055-primary.jpg",
+   "268869110/15fcc1565976c460e69bdae2-168075407408022370-1798330057-primary.jpg",
+   "268869107/8c69bfdeb35d6b8d8be03c6d-168075407459342615-1798330059-primary.jpg",
+   "268869108/6dc87e9df1f1f8d8a9d22666-168075407526865468-1798330063-primary.jpg"
   ],
   "region": "South-east",
   "lga": "Casey",
@@ -148096,9 +147990,9 @@
   "agency": "LJ Hooker Hampton Park",
   "photos": [
    "269318927/9683f2ead697c5225655f404-179679855251494662-1796799531-primary.jpg",
-   "269318931/bc16a1d973364d90d0f7f3ca-179679854209888037-1796799532-primary.jpg",
-   "269318935/09bc877898bb637db6ffea9c-179679854203405071-1796799535-primary.jpg",
-   "269318934/7a498603574d96404b0f3a66-179679854210767088-1796799534-primary.jpg"
+   "269318931/163f2ec3ed2f495412665494-179679854209888037-1798330076-primary.jpg",
+   "269318935/2eb1d2c27c3eaeb22b5a5cd5-179679854203405071-1798330078-primary.jpg",
+   "269318934/e607675238bb2b81822210d4-179679854210767088-1798330079-primary.jpg"
   ],
   "region": "Bayside & peninsula",
   "lga": "Frankston",
@@ -159146,124 +159040,6 @@
    "population": 12328
   },
   "first_seen": "2026-10-08"
- },
- {
-  "id": 6105902,
-  "url": "https://www.rent.com.au/property/caulfield-south-vic-3162-6105902",
-  "type": "Apartment",
-  "street": "",
-  "suburb": "Caulfield South",
-  "postcode": "3162",
-  "rent_text": "$750 pw Furnished",
-  "rent": 750,
-  "beds": 3,
-  "baths": 2,
-  "cars": 2,
-  "pets": true,
-  "lat": -37.894534,
-  "lng": 145.027734,
-  "available": "now",
-  "listed": "2026-09-14",
-  "walk_score": 52,
-  "transit_score": 57,
-  "agency": "RentBetter",
-  "photos": [
-   "258148109/7e530f160ff80124094465d9-db2b0c5eadbce91f17dff84112c3778c0eb7c0125d5d31c88ba2b930014d36ce-1753175030-primary.jpg",
-   "258148110/4b78dc00ff51de825d6fc4c0-e45e943a71becbbf14355eb070b889382043ddba55dbb0aae9d05b79467ddc2f-1753175042-primary.jpg",
-   "258148112/c6b08f5914953ec3e10f90fb-bfddcf2daee7b328b116b017d61b687d2fe227c60ad3e80650051e717241aefd-1753175043-primary.jpg",
-   "258148111/b478e1375b91285899858462-531841ed428295b1da2e09dedec8b7b0bbd99362e93c0dc00aa05cbae34671d0-1753175043-primary.jpg"
-  ],
-  "region": "South-east",
-  "lga": "Glen Eira",
-  "cbd_km": 10.0,
-  "near": {
-   "supermarket": {
-    "m": 1124,
-    "name": "Woolworths"
-   },
-   "fresh": {
-    "m": 1202,
-    "name": "Yumorganics"
-   },
-   "pharmacy": {
-    "m": 1196,
-    "name": "Dartnells Compounding Pharmacy"
-   },
-   "gp": {
-    "m": 1326,
-    "name": "Caulfield Natural Health Clinic"
-   },
-   "cafe": {
-    "m": 797,
-    "name": ""
-   },
-   "park": {
-    "m": 393,
-    "name": ""
-   },
-   "gym": {
-    "m": 318,
-    "name": "Glen Eira Tennis Club"
-   },
-   "library": {
-    "m": 1529,
-    "name": "Lamm Jewish Library of Australia"
-   },
-   "train": {
-    "m": 1824,
-    "name": "Glen Huntly"
-   },
-   "tram": {
-    "m": 818,
-    "name": "Stop 59: Princes Park"
-   },
-   "bus": {
-    "m": 201,
-    "name": "Bambra Rd/Dover St"
-   },
-   "bar": {
-    "m": 1825,
-    "name": "Rodolofs"
-   },
-   "cinema": {
-    "m": 3361,
-    "name": "Palace Brighton Bay"
-   }
-  },
-  "counts": {
-   "cafe": 1,
-   "bar": 0,
-   "bus": 8,
-   "tram": 0,
-   "shops": 0
-  },
-  "met": [
-   "cafe",
-   "park",
-   "gym"
-  ],
-  "twenty": 33,
-  "transit": 53,
-  "roads": {
-   "motorway": 4057,
-   "motorway_name": "Monash Freeway",
-   "major": 849,
-   "major_name": "North Road",
-   "rail": 1173
-  },
-  "quiet": 100,
-  "noise_flags": [],
-  "air": 100,
-  "air_flags": [],
-  "safety": 100,
-  "crime": {
-   "rate": 40.8,
-   "burglary": 3.7,
-   "assault": 3.0,
-   "offences": 503,
-   "population": 12328
-  },
-  "first_seen": "2026-09-14"
  },
  {
   "id": 6577687,
@@ -193883,10 +193659,10 @@
   "transit_score": 51,
   "agency": "PropertyNow",
   "photos": [
+   "269513768/eb95e732ac2f17480f24da3c-1798340353632_Seamless_20beige_20wall_20crack_20repair-1798340408-primary.png",
    "269301910/cc628d646463ca8a19b131bc-1796768773910_SADA3737-1796771691-primary.jpg",
-   "269302022/6bcb9c57379ba930eb2e33fc-1796768756336_SADA3724-1796771788-primary.jpg",
-   "269302024/b83a00fc99852c8f4b6e3774-1796768563290_SADA3872-1796771788-primary.jpg",
-   "269302027/a81672ca55d4e51bc56f27d1-1796768573888_SADA3873-1796771789-primary.jpg"
+   "269513765/763cb0a056ef13c4763f1753-1798340353632_Bright_20living_20room_20with_20clear_20TV_20wall-1798340406-primary.png",
+   "269513763/99cf3ee22edde257f4463f5e-1798340353632_Airy_20Kitchen_20With_20Stainless_20Steel_20Fridge-1798340400-primary.png"
   ],
   "region": "Bayside & peninsula",
   "lga": "Bayside",
@@ -196887,10 +196663,10 @@
   "transit_score": 48,
   "agency": "LJ Hooker Hampton Park",
   "photos": [
-   "268611810/1168b90edeb776a453edfaf3-179256400655985686-1793321178-primary.jpg",
-   "268611834/47d4eb6ff8dc1abf2aed25e1-179256400602234606-1793321210-primary.jpg",
-   "268611838/be4b285face98e51cc4a88b0-179256400625894540-1793321211-primary.jpg",
-   "268611842/ec82946cd6806f9b8b4d7ccc-179256400783165779-1793321213-primary.jpg"
+   "268611810/47ba25e8c2eb9f616a098795-179256400655985686-1798330108-primary.jpg",
+   "268611834/d7c25bd915a3cb3d504c903d-179256400602234606-1798330110-primary.jpg",
+   "268611838/e4e113ed6ac547a467b29348-179256400625894540-1798330111-primary.jpg",
+   "268611842/a51d7fe21e36bee68e437cdb-179256400783165779-1798330113-primary.jpg"
   ],
   "region": "South-east",
   "lga": "Casey",
@@ -216540,6 +216316,128 @@
   "first_seen": "2026-10-17"
  },
  {
+  "id": 5902150,
+  "url": "https://www.rent.com.au/property/3-kathleen-ct-sunshine-vic-3020-5902150",
+  "type": "House",
+  "street": "3 Kathleen Court",
+  "suburb": "Sunshine",
+  "postcode": "3020",
+  "rent_text": "$580 pw",
+  "rent": 580,
+  "beds": 3,
+  "baths": 2,
+  "cars": 1,
+  "pets": true,
+  "lat": -37.780015,
+  "lng": 144.840119,
+  "available": "now",
+  "listed": "2026-12-27",
+  "walk_score": 69,
+  "transit_score": 64,
+  "agency": "RentBetter",
+  "photos": [
+   "254491840/57b3d4aede5dad4b9242f18f-c71149c2569b9fd7edcff1a57f9495b98b80e35fbadc77ba340ea733e0a988e9-1735547205-primary.jpg",
+   "254491845/79dfacfd8b00a85ef862f294-5b745c3e6cff64f81f10c26b41044833ca9bd937a539b25915db36567b3c9502-1735547231-primary.jpg",
+   "254491846/bc02e30c797845b8e9b1aed5-e0c54eaa5fe4aa6dd7f068202c497e35467be7105d8fc5b2968cfa424f577217-1735547231-primary.jpg",
+   "254491847/684e9b9d0ed994b5486092a9-c27997146ba7713901b21b3e14a00ae3c13b2066467c6b8f5598b5603bbed1e1-1735547232-primary.jpg"
+  ],
+  "region": "West",
+  "lga": "Brimbank",
+  "cbd_km": 11.9,
+  "near": {
+   "supermarket": {
+    "m": 790,
+    "name": "Aldi"
+   },
+   "fresh": {
+    "m": 715,
+    "name": "Vic Fields Fruit & Veg"
+   },
+   "pharmacy": {
+    "m": 835,
+    "name": "TerryWhite Chemmart"
+   },
+   "gp": {
+    "m": 652,
+    "name": "Northumberland medical Centre"
+   },
+   "cafe": {
+    "m": 765,
+    "name": "Kent's"
+   },
+   "park": {
+    "m": 549,
+    "name": ""
+   },
+   "gym": {
+    "m": 664,
+    "name": "North Sunshine Tennis Club"
+   },
+   "library": {
+    "m": 636,
+    "name": ""
+   },
+   "train": {
+    "m": 3823,
+    "name": "Tottenham"
+   },
+   "tram": {
+    "m": 4620,
+    "name": "Stop 49: Central Park Avenue"
+   },
+   "bus": {
+    "m": 251,
+    "name": "Stonemark Street/Ballarat Road"
+   },
+   "bar": {
+    "m": 941,
+    "name": "Braybrook Hotel"
+   },
+   "cinema": {
+    "m": 1094,
+    "name": "Village Cinemas"
+   }
+  },
+  "counts": {
+   "cafe": 1,
+   "bar": 0,
+   "bus": 12,
+   "tram": 0,
+   "shops": 2
+  },
+  "met": [
+   "supermarket",
+   "fresh",
+   "gp",
+   "cafe",
+   "park",
+   "gym",
+   "library"
+  ],
+  "twenty": 78,
+  "transit": 20,
+  "roads": {
+   "motorway": 2563,
+   "motorway_name": "Western Ring Road Onramp",
+   "major": 179,
+   "major_name": "Ballarat Road",
+   "rail": 1015
+  },
+  "quiet": 100,
+  "noise_flags": [],
+  "air": 100,
+  "air_flags": [],
+  "safety": 0,
+  "crime": {
+   "rate": 360.7,
+   "burglary": 17.3,
+   "assault": 25.6,
+   "offences": 3407,
+   "population": 9445
+  },
+  "first_seen": "2026-12-28"
+ },
+ {
   "id": 1231681,
   "url": "https://www.rent.com.au/property/49-dickson-st-sunshine-vic-3020-1231681",
   "type": "House",
@@ -218743,9 +218641,9 @@
   "agency": "Ray White Cranbourne",
   "photos": [
    "269271011/af8a5ed3cad97397ab2d18bf-232642323__1796619741-91303-WEB-7-75CliftonParkDrCarrumDownsVIC3201-Photo05-1796621141-primary.jpg",
-   "269271019/e7da4aed4ba9f2d2300e1b64-232642334__1796619753-91360-WEB-7-75CliftonParkDrCarrumDownsVIC3201-Photo12-1796621151-primary.jpg",
-   "269271014/bf9bc8a3b009041dff93a448-232642332__1796619750-91238-WEB-7-75CliftonParkDrCarrumDownsVIC3201-Photo11-1796621150-primary.jpg",
-   "269271013/4d9a5b40b5f1952f83e114bd-232642336__1796619755-91122-WEB-7-75CliftonParkDrCarrumDownsVIC3201-Photo14-1796621150-primary.jpg"
+   "269514526/720f8437193f1be0087d1f7c-235327098__1798387197-331922-Generatedimage30-1798387347-primary.jpg",
+   "269514528/89e60996f9cf8f83686e12b5-235327100__1798387201-331158-Generatedimage28-1798387348-primary.jpg",
+   "269514527/f1b05cc78fa29e9a1351e60e-235327099__1798387199-331619-Generatedimage29-1798387347-primary.jpg"
   ],
   "region": "Bayside & peninsula",
   "lga": "Frankston",
@@ -281427,9 +281325,9 @@
   "agency": "LJ Hooker Hampton Park",
   "photos": [
    "268887160/9a8f568d121cd849aa65f933-168177864048143864-1794792968-primary.jpg",
-   "268887180/58c974c387af6059bf446885-170899408737322325-1794792975-primary.jpg",
-   "268887176/e70ba58358c2c7509809b4b9-170899407868402647-1794792974-primary.jpg",
-   "268887181/69ff7c1068445f6c1cc06a09-170899409515924523-1794792976-primary.jpg"
+   "268887180/a1d4c5f0da23b00221e0b8e1-170899408737322325-1798330111-primary.jpg",
+   "268887176/76b013081155e3e8f436fdec-170899407868402647-1798330114-primary.jpg",
+   "268887181/b306f24c7626979aa63cc24c-170899409515924523-1798330116-primary.jpg"
   ],
   "region": "South-east",
   "lga": "Casey",
@@ -284955,6 +284853,362 @@
    "population": 12675
   },
   "first_seen": "2026-04-10"
+ },
+ {
+  "id": 6543589,
+  "url": "https://www.rent.com.au/property/144-jester-dr-cobblebank-vic-3338-6543589",
+  "type": "House",
+  "street": "144 Jester Drive",
+  "suburb": "Cobblebank",
+  "postcode": "3338",
+  "rent_text": "$420/w & Available Now",
+  "rent": 420,
+  "beds": 3,
+  "baths": 2,
+  "cars": 1,
+  "pets": false,
+  "lat": -37.709358,
+  "lng": 144.592844,
+  "available": "now",
+  "listed": "2026-11-14",
+  "walk_score": 21,
+  "transit_score": 34,
+  "agency": "Austrump - Glen",
+  "photos": [
+   "268975440/9793463b0fff6e64ef9fafc1-f469f4fa_2D5808_2D0b4c_2Ded89_2Deaa49c5a38ed-1795077494-primary.jpg",
+   "268975442/ad0bc9a6fb46daf281e235c6-97104bcd_2Dcdc7_2Df380_2D6075_2Da3ac57804fc0-1795077504-primary.jpg",
+   "268975443/75fa3a9950af5ee2a6317143-c04bdc1a_2D8ba0_2D274f_2D01c4_2D62f3a45471c8-1795077504-primary.jpg",
+   "268975444/0ebc443ac23e1621e74bf683-9d657676_2De27a_2De8a5_2D5d04_2Db62f743c6532-1795077505-primary.jpg"
+  ],
+  "region": "West",
+  "lga": "Melton",
+  "cbd_km": 35.0,
+  "near": {
+   "supermarket": {
+    "m": 1267,
+    "name": "Coles"
+   },
+   "fresh": {
+    "m": 3025,
+    "name": "The Cheesecake Shop"
+   },
+   "pharmacy": {
+    "m": 2374,
+    "name": "UFS"
+   },
+   "gp": {
+    "m": 2469,
+    "name": "Station Medical Centre"
+   },
+   "cafe": {
+    "m": 2377,
+    "name": "Matilda"
+   },
+   "park": {
+    "m": 330,
+    "name": ""
+   },
+   "gym": {
+    "m": 1174,
+    "name": "Cobblebank Indoor Stadium"
+   },
+   "library": {
+    "m": 1071,
+    "name": "Bridge Road Childrens and Community Centre"
+   },
+   "train": {
+    "m": 1363,
+    "name": "Cobblebank"
+   },
+   "tram": {
+    "m": 9999,
+    "name": ""
+   },
+   "bus": {
+    "m": 910,
+    "name": "Ambervue Drive/Bridge Road"
+   },
+   "bar": {
+    "m": 3830,
+    "name": "Golden Fleece"
+   },
+   "cinema": {
+    "m": 4719,
+    "name": "Reading Cinemas"
+   }
+  },
+  "counts": {
+   "cafe": 0,
+   "bar": 0,
+   "bus": 0,
+   "tram": 0,
+   "shops": 0
+  },
+  "met": [
+   "park"
+  ],
+  "twenty": 11,
+  "transit": 15,
+  "roads": {
+   "motorway": 1541,
+   "motorway_name": "Melton Highway Offramp",
+   "major": 1621,
+   "major_name": "Melton Highway",
+   "rail": 43
+  },
+  "quiet": 80,
+  "noise_flags": [
+   "Railway line 43 m away"
+  ],
+  "air": 100,
+  "air_flags": [],
+  "safety": 81,
+  "crime": {
+   "rate": 76.6,
+   "burglary": 2.5,
+   "assault": 7.5,
+   "offences": 276,
+   "population": 3601
+  },
+  "first_seen": "2026-11-15",
+  "gone": "2026-12-28"
+ },
+ {
+  "id": 6578160,
+  "url": "https://www.rent.com.au/property/1-48-emperor-pde-tarneit-vic-3029-6578160",
+  "type": "House",
+  "street": "1/48 Emperor Parade",
+  "suburb": "Tarneit",
+  "postcode": "3029",
+  "rent_text": "$490 pw",
+  "rent": 490,
+  "beds": 3,
+  "baths": 2,
+  "cars": 1,
+  "pets": false,
+  "lat": -37.850781,
+  "lng": 144.666403,
+  "available": "15th January 2027",
+  "listed": "2026-12-18",
+  "walk_score": 40,
+  "transit_score": 33,
+  "agency": "Ray White Tarneit",
+  "photos": [
+   "269455141/ad9c917b4f57b906b8f6d1f2-234723138__1797574589-101504-image-1797575072-primary.jpg",
+   "269455142/ed4ff3a707fec234f20b9e87-234723123__1797574576-267833-image3-1797575075-primary.jpg",
+   "269455143/a03812693f47f57e693ec26e-234723119__1797574571-88874-image2-1797575075-primary.jpg",
+   "269455144/50065fce080ee994511526b0-234723116__1797574569-88868-image1-1797575076-primary.png"
+  ],
+  "region": "West",
+  "lga": "Wyndham",
+  "cbd_km": 26.7,
+  "near": {
+   "supermarket": {
+    "m": 1281,
+    "name": "Coles"
+   },
+   "fresh": {
+    "m": 1745,
+    "name": "Poppie's Bakery"
+   },
+   "pharmacy": {
+    "m": 1342,
+    "name": "Direct Chemist Outlet"
+   },
+   "gp": {
+    "m": 339,
+    "name": ""
+   },
+   "cafe": {
+    "m": 1312,
+    "name": "The Global Local"
+   },
+   "park": {
+    "m": 421,
+    "name": "Farfalla Way Park"
+   },
+   "gym": {
+    "m": 932,
+    "name": "Club Claremont"
+   },
+   "library": {
+    "m": 1871,
+    "name": "The Grange Community Centre"
+   },
+   "train": {
+    "m": 3401,
+    "name": "West Tarneit"
+   },
+   "tram": {
+    "m": 9999,
+    "name": ""
+   },
+   "bus": {
+    "m": 269,
+    "name": "Bethany Road/Tarneit Road"
+   },
+   "bar": {
+    "m": 4021,
+    "name": "Hoppers Club"
+   },
+   "cinema": {
+    "m": 4050,
+    "name": "VIllage Cinemas"
+   }
+  },
+  "counts": {
+   "cafe": 0,
+   "bar": 0,
+   "bus": 8,
+   "tram": 0,
+   "shops": 0
+  },
+  "met": [
+   "gp",
+   "park"
+  ],
+  "twenty": 22,
+  "transit": 20,
+  "roads": {
+   "motorway": 5018,
+   "motorway_name": "Princes Freeway Offramp",
+   "major": 1845,
+   "major_name": "Derrimut Road",
+   "rail": 2480
+  },
+  "quiet": 100,
+  "noise_flags": [],
+  "air": 100,
+  "air_flags": [],
+  "safety": 77,
+  "crime": {
+   "rate": 83.5,
+   "burglary": 6.2,
+   "assault": 7.3,
+   "offences": 4707,
+   "population": 56370
+  },
+  "first_seen": "2026-12-19",
+  "gone": "2026-12-28"
+ },
+ {
+  "id": 6105902,
+  "url": "https://www.rent.com.au/property/caulfield-south-vic-3162-6105902",
+  "type": "Apartment",
+  "street": "",
+  "suburb": "Caulfield South",
+  "postcode": "3162",
+  "rent_text": "$750 pw Furnished",
+  "rent": 750,
+  "beds": 3,
+  "baths": 2,
+  "cars": 2,
+  "pets": true,
+  "lat": -37.894534,
+  "lng": 145.027734,
+  "available": "now",
+  "listed": "2026-09-14",
+  "walk_score": 52,
+  "transit_score": 57,
+  "agency": "RentBetter",
+  "photos": [
+   "258148109/7e530f160ff80124094465d9-db2b0c5eadbce91f17dff84112c3778c0eb7c0125d5d31c88ba2b930014d36ce-1753175030-primary.jpg",
+   "258148110/4b78dc00ff51de825d6fc4c0-e45e943a71becbbf14355eb070b889382043ddba55dbb0aae9d05b79467ddc2f-1753175042-primary.jpg",
+   "258148112/c6b08f5914953ec3e10f90fb-bfddcf2daee7b328b116b017d61b687d2fe227c60ad3e80650051e717241aefd-1753175043-primary.jpg",
+   "258148111/b478e1375b91285899858462-531841ed428295b1da2e09dedec8b7b0bbd99362e93c0dc00aa05cbae34671d0-1753175043-primary.jpg"
+  ],
+  "region": "South-east",
+  "lga": "Glen Eira",
+  "cbd_km": 10.0,
+  "near": {
+   "supermarket": {
+    "m": 1124,
+    "name": "Woolworths"
+   },
+   "fresh": {
+    "m": 1202,
+    "name": "Yumorganics"
+   },
+   "pharmacy": {
+    "m": 1196,
+    "name": "Dartnells Compounding Pharmacy"
+   },
+   "gp": {
+    "m": 1326,
+    "name": "Caulfield Natural Health Clinic"
+   },
+   "cafe": {
+    "m": 797,
+    "name": ""
+   },
+   "park": {
+    "m": 393,
+    "name": ""
+   },
+   "gym": {
+    "m": 318,
+    "name": "Glen Eira Tennis Club"
+   },
+   "library": {
+    "m": 1529,
+    "name": "Lamm Jewish Library of Australia"
+   },
+   "train": {
+    "m": 1824,
+    "name": "Glen Huntly"
+   },
+   "tram": {
+    "m": 818,
+    "name": "Stop 59: Princes Park"
+   },
+   "bus": {
+    "m": 201,
+    "name": "Bambra Rd/Dover St"
+   },
+   "bar": {
+    "m": 1825,
+    "name": "Rodolofs"
+   },
+   "cinema": {
+    "m": 3361,
+    "name": "Palace Brighton Bay"
+   }
+  },
+  "counts": {
+   "cafe": 1,
+   "bar": 0,
+   "bus": 8,
+   "tram": 0,
+   "shops": 0
+  },
+  "met": [
+   "cafe",
+   "park",
+   "gym"
+  ],
+  "twenty": 33,
+  "transit": 53,
+  "roads": {
+   "motorway": 4057,
+   "motorway_name": "Monash Freeway",
+   "major": 849,
+   "major_name": "North Road",
+   "rail": 1173
+  },
+  "quiet": 100,
+  "noise_flags": [],
+  "air": 100,
+  "air_flags": [],
+  "safety": 100,
+  "crime": {
+   "rate": 40.8,
+   "burglary": 3.7,
+   "assault": 3.0,
+   "offences": 503,
+   "population": 12328
+  },
+  "first_seen": "2026-09-14",
+  "gone": "2026-12-28"
  },
  {
   "id": 6488100,
@@ -380512,494 +380766,5 @@
   },
   "first_seen": "2026-11-13",
   "gone": "2026-12-16"
- },
- {
-  "id": 6557756,
-  "url": "https://www.rent.com.au/property/8-young-st-seddon-vic-3011-6557756",
-  "type": "House",
-  "street": "8 Young Street",
-  "suburb": "Seddon",
-  "postcode": "3011",
-  "rent_text": "$760 pw",
-  "rent": 760,
-  "beds": 3,
-  "baths": 1,
-  "cars": 0,
-  "pets": true,
-  "lat": -37.804538,
-  "lng": 144.891435,
-  "available": "now",
-  "listed": "2026-11-27",
-  "walk_score": 95,
-  "transit_score": 73,
-  "agency": "Barry Plant Yarraville",
-  "photos": [
-   "269109742/3bff47c7120add9b88d63444-46-1795751453-primary.jpg",
-   "269109785/b8f4c58932201b74b03bc035-46-1795751484-primary.jpg",
-   "269109787/cd6a39bf7c85b8ba6b84b699-ff-1795751484-primary.jpg",
-   "269109789/a97606bc89e8c5c15062fc6b-35-1795751485-primary.jpg"
-  ],
-  "region": "West",
-  "lga": "Maribyrnong",
-  "cbd_km": 6.8,
-  "near": {
-   "supermarket": {
-    "m": 211,
-    "name": "The Happy Apple"
-   },
-   "fresh": {
-    "m": 136,
-    "name": "Pompello"
-   },
-   "pharmacy": {
-    "m": 270,
-    "name": "Melbourne Compounding Centre"
-   },
-   "gp": {
-    "m": 135,
-    "name": "Inner West Health Clinic"
-   },
-   "cafe": {
-    "m": 69,
-    "name": "Seddon Deadly Sins"
-   },
-   "park": {
-    "m": 193,
-    "name": "Footscray Trugo Club Reserve"
-   },
-   "gym": {
-    "m": 221,
-    "name": ""
-   },
-   "library": {
-    "m": 490,
-    "name": "Phoenix Youth Centre"
-   },
-   "train": {
-    "m": 288,
-    "name": "Middle Footscray"
-   },
-   "tram": {
-    "m": 1171,
-    "name": "Stop 62: Nicholson Street"
-   },
-   "bus": {
-    "m": 120,
-    "name": "Pilgrim St/Victoria St"
-   },
-   "bar": {
-    "m": 208,
-    "name": "Seddon Wine Store"
-   },
-   "cinema": {
-    "m": 1647,
-    "name": "Sun Theatre"
-   }
-  },
-  "counts": {
-   "cafe": 18,
-   "bar": 6,
-   "bus": 11,
-   "tram": 0,
-   "shops": 8
-  },
-  "met": [
-   "supermarket",
-   "fresh",
-   "pharmacy",
-   "gp",
-   "cafe",
-   "park",
-   "gym",
-   "library",
-   "pt"
-  ],
-  "twenty": 100,
-  "transit": 65,
-  "roads": {
-   "motorway": 1263,
-   "motorway_name": "West Gate Tunnel",
-   "major": 160,
-   "major_name": "Buckley Street",
-   "rail": 202
-  },
-  "quiet": 92,
-  "noise_flags": [
-   "Railway line 202 m away"
-  ],
-  "air": 100,
-  "air_flags": [],
-  "safety": 76,
-  "crime": {
-   "rate": 85.2,
-   "burglary": 5.2,
-   "assault": 6.6,
-   "offences": 438,
-   "population": 5143
-  },
-  "first_seen": "2026-11-28",
-  "gone": "2026-12-13"
- },
- {
-  "id": 6563130,
-  "url": "https://www.rent.com.au/property/24-hartney-ave-pakenham-vic-3810-6563130",
-  "type": "House",
-  "street": "24 Hartney Avenue",
-  "suburb": "Pakenham",
-  "postcode": "3810",
-  "rent_text": "$550 pw",
-  "rent": 550,
-  "beds": 3,
-  "baths": 2,
-  "cars": 2,
-  "pets": false,
-  "lat": -38.079209,
-  "lng": 145.489955,
-  "available": "now",
-  "listed": "2026-12-02",
-  "walk_score": 79,
-  "transit_score": 44,
-  "agency": "House N Keys Real Estate",
-  "photos": [
-   "269200670/6300bb5dd86d2cd6596253c4-uploads_2F1796205567340-9v7s3h5qz8r-ad26e2f85e2d869afce120ec0741ec53_2Ff078a782-aab1-4c35-ae41-3466320f012d-1796206047-primary.jpg",
-   "269200676/6325f87c580936d5e8d81ba4-uploads_2F1796205567324-tgtmsy525um-ad26e2f85e2d869afce120ec0741ec53_2F1__286_29-1796206053-primary.jpeg",
-   "269200672/e84fae7f42ba3b7e890ad4ab-uploads_2F1796205567327-x21cijum4wg-ad26e2f85e2d869afce120ec0741ec53_2F1__287_29-1796206052-primary.jpeg",
-   "269200673/e4f5d643a4971c2cebcebe86-uploads_2F1796205567331-4weeqtlqt1j-ad26e2f85e2d869afce120ec0741ec53_2F1__289_29-1796206052-primary.jpeg"
-  ],
-  "region": "South-east",
-  "lga": "Cardinia",
-  "cbd_km": 54.3,
-  "near": {
-   "supermarket": {
-    "m": 782,
-    "name": "Woolworths"
-   },
-   "fresh": {
-    "m": 524,
-    "name": "Tasman Market Meats"
-   },
-   "pharmacy": {
-    "m": 785,
-    "name": "Chemist Warehouse"
-   },
-   "gp": {
-    "m": 549,
-    "name": "Station Street Clinic"
-   },
-   "cafe": {
-    "m": 483,
-    "name": "Chives Bar & Bistro"
-   },
-   "park": {
-    "m": 269,
-    "name": ""
-   },
-   "gym": {
-    "m": 886,
-    "name": ""
-   },
-   "library": {
-    "m": 520,
-    "name": "Pakenham Masonic Centre"
-   },
-   "train": {
-    "m": 463,
-    "name": "Pakenham"
-   },
-   "tram": {
-    "m": 9999,
-    "name": ""
-   },
-   "bus": {
-    "m": 224,
-    "name": "Racecourse Rd/Henry St"
-   },
-   "bar": {
-    "m": 450,
-    "name": "Cardinia Club"
-   },
-   "cinema": {
-    "m": 9999,
-    "name": ""
-   }
-  },
-  "counts": {
-   "cafe": 1,
-   "bar": 2,
-   "bus": 6,
-   "tram": 0,
-   "shops": 4
-  },
-  "met": [
-   "supermarket",
-   "fresh",
-   "pharmacy",
-   "gp",
-   "cafe",
-   "park",
-   "library",
-   "pt"
-  ],
-  "twenty": 89,
-  "transit": 65,
-  "roads": {
-   "motorway": 1109,
-   "motorway_name": "",
-   "major": 788,
-   "major_name": "Princes Highway",
-   "rail": 220
-  },
-  "quiet": 92,
-  "noise_flags": [
-   "Railway line 220 m away"
-  ],
-  "air": 100,
-  "air_flags": [],
-  "safety": 73,
-  "crime": {
-   "rate": 90.8,
-   "burglary": 3.9,
-   "assault": 9.1,
-   "offences": 4912,
-   "population": 54118
-  },
-  "first_seen": "2026-12-03",
-  "gone": "2026-12-13"
- },
- {
-  "id": 4005777,
-  "url": "https://www.rent.com.au/property/3-5-myers-ct-noble-park-vic-3174-4005777",
-  "type": "Villa",
-  "street": "3/5 Myers Court",
-  "suburb": "Noble Park",
-  "postcode": "3174",
-  "rent_text": "$520 pw",
-  "rent": 520,
-  "beds": 3,
-  "baths": 1,
-  "cars": 2,
-  "pets": false,
-  "lat": -37.959747,
-  "lng": 145.177362,
-  "available": "now",
-  "listed": "2026-03-06",
-  "walk_score": 47,
-  "transit_score": 47,
-  "agency": "Top Agents",
-  "photos": [
-   "218731097/cecfa7e04040f468e324de30-1500-1595461980-primary.jpeg",
-   "218731524/d963671c84c45d455ab8bdb3-1500-1595462305-primary.jpeg",
-   "218731529/7e106341c3d7647bc460c53a-1500-1595462306-primary.jpeg",
-   "218731527/c897103bfa40debd45474412-1500-1595462305-primary.jpeg"
-  ],
-  "region": "South-east",
-  "lga": "Greater Dandenong",
-  "cbd_km": 24.2,
-  "near": {
-   "supermarket": {
-    "m": 921,
-    "name": "Siem Reap's Grocery"
-   },
-   "fresh": {
-    "m": 845,
-    "name": "Ciro's Bicuits"
-   },
-   "pharmacy": {
-    "m": 966,
-    "name": "Body Fuel Supplements"
-   },
-   "gp": {
-    "m": 851,
-    "name": "Dr Peter Lim"
-   },
-   "cafe": {
-    "m": 864,
-    "name": "Noble Park RSL"
-   },
-   "park": {
-    "m": 519,
-    "name": ""
-   },
-   "gym": {
-    "m": 667,
-    "name": "Springvale Little Athletics Centre"
-   },
-   "library": {
-    "m": 1212,
-    "name": "South East Community Links Youth Links"
-   },
-   "train": {
-    "m": 9999,
-    "name": ""
-   },
-   "tram": {
-    "m": 9999,
-    "name": ""
-   },
-   "bus": {
-    "m": 775,
-    "name": "Callander Rd/Princes Hwy"
-   },
-   "bar": {
-    "m": 860,
-    "name": "Noble Park RSL"
-   },
-   "cinema": {
-    "m": 6052,
-    "name": "Reading Cinema"
-   }
-  },
-  "counts": {
-   "cafe": 0,
-   "bar": 0,
-   "bus": 0,
-   "tram": 0,
-   "shops": 0
-  },
-  "met": [
-   "park",
-   "gym"
-  ],
-  "twenty": 22,
-  "transit": 10,
-  "roads": {
-   "motorway": 1631,
-   "motorway_name": "Princes-Eastlink In Ramp On",
-   "major": 583,
-   "major_name": "Princes Highway",
-   "rail": 608
-  },
-  "quiet": 100,
-  "noise_flags": [],
-  "air": 100,
-  "air_flags": [],
-  "safety": 73,
-  "crime": {
-   "rate": 89.6,
-   "burglary": 4.9,
-   "assault": 9.1,
-   "offences": 2891,
-   "population": 32257
-  },
-  "first_seen": "2026-03-06",
-  "gone": "2026-12-13"
- },
- {
-  "id": 6534731,
-  "url": "https://www.rent.com.au/property/10-tathra-rd-wyndham-vale-vic-3024-6534731",
-  "type": "House",
-  "street": "10 Tathra Road",
-  "suburb": "Wyndham Vale",
-  "postcode": "3024",
-  "rent_text": "$400 Per Week ($1738.00 per calendar month)",
-  "rent": 400,
-  "beds": 3,
-  "baths": 2,
-  "cars": 1,
-  "pets": false,
-  "lat": -37.872498,
-  "lng": 144.624259,
-  "available": "now",
-  "listed": "2026-11-05",
-  "walk_score": 21,
-  "transit_score": 37,
-  "agency": "Bill Wyndham & Co - Bairnsdale",
-  "photos": [
-   "268724961/8701a06542bc45657fd63b55-1500-1793852794-primary.jpeg",
-   "268725013/ac204bdf4de7f777a6177f65-1500-1793852832-primary.jpeg",
-   "268725018/6c22155ba15be715caea685b-1500-1793852833-primary.jpeg",
-   "268725011/a142dc3a12bc3d9bcce9afbd-1500-1793852832-primary.jpeg"
-  ],
-  "region": "West",
-  "lga": "Wyndham",
-  "cbd_km": 30.7,
-  "near": {
-   "supermarket": {
-    "m": 1207,
-    "name": "Coles"
-   },
-   "fresh": {
-    "m": 5825,
-    "name": "Bakers Delight"
-   },
-   "pharmacy": {
-    "m": 5070,
-    "name": "Direct Chemist Outlet"
-   },
-   "gp": {
-    "m": 1300,
-    "name": "Wyndham Vale GP Super Clinic IPC Health"
-   },
-   "cafe": {
-    "m": 1274,
-    "name": "The Bangkok Manor Lakes"
-   },
-   "park": {
-    "m": 266,
-    "name": ""
-   },
-   "gym": {
-    "m": 1200,
-    "name": ""
-   },
-   "library": {
-    "m": 641,
-    "name": ""
-   },
-   "train": {
-    "m": 1810,
-    "name": "Wyndham Vale"
-   },
-   "tram": {
-    "m": 9999,
-    "name": ""
-   },
-   "bus": {
-    "m": 1035,
-    "name": "Wyndham Christian College/Ballan Road"
-   },
-   "bar": {
-    "m": 5800,
-    "name": "Corked Wine Bar Werribee"
-   },
-   "cinema": {
-    "m": 9999,
-    "name": ""
-   }
-  },
-  "counts": {
-   "cafe": 0,
-   "bar": 0,
-   "bus": 0,
-   "tram": 0,
-   "shops": 0
-  },
-  "met": [
-   "park",
-   "library"
-  ],
-  "twenty": 22,
-  "transit": 15,
-  "roads": {
-   "motorway": 5953,
-   "motorway_name": "Princes Fwy On-ramp",
-   "major": 797,
-   "major_name": "C703",
-   "rail": 1382
-  },
-  "quiet": 100,
-  "noise_flags": [],
-  "air": 100,
-  "air_flags": [],
-  "safety": 76,
-  "crime": {
-   "rate": 85.3,
-   "burglary": 6.6,
-   "assault": 9.3,
-   "offences": 1751,
-   "population": 20518
-  },
-  "first_seen": "2026-11-06",
-  "gone": "2026-12-13"
  }
 ]
