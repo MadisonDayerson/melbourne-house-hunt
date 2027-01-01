@@ -62,7 +62,7 @@
  "All Avenues Real Estate": {
   "reviews": null,
   "cav": [],
-  "listings": 25
+  "listings": 26
  },
  "Alliance Estate Agents North": {
   "reviews": null,
@@ -127,7 +127,7 @@
  "Ausky Investment": {
   "reviews": null,
   "cav": [],
-  "listings": 22
+  "listings": 26
  },
  "Aussie Dragon Pty Ltd": {
   "reviews": null,
@@ -152,7 +152,7 @@
  "Ausview Group": {
   "reviews": null,
   "cav": [],
-  "listings": 13
+  "listings": 15
  },
  "Avenue West Real Estate": {
   "reviews": null,
@@ -737,7 +737,7 @@
  "Besser & Co. Estate Agents": {
   "reviews": null,
   "cav": [],
-  "listings": 24
+  "listings": 41
  },
  "Biggin & Scott - Richmond": {
   "reviews": null,
@@ -752,12 +752,12 @@
  "Biggin & Scott Boroondara": {
   "reviews": null,
   "cav": [],
-  "listings": 8
+  "listings": 12
  },
  "Biggin & Scott Glen Waverley": {
   "reviews": null,
   "cav": [],
-  "listings": 63
+  "listings": 64
  },
  "Biggin & Scott Inner North - Brunswick": {
   "reviews": null,
@@ -850,7 +850,7 @@
  "Bricks & Mortar RE": {
   "reviews": null,
   "cav": [],
-  "listings": 23
+  "listings": 24
  },
  "Buckingham & Company Estate Agents Diamond Valley": {
   "reviews": null,
@@ -1264,6 +1264,11 @@
   "listings": 5
  },
  "Collings Real Estate": {
+  "reviews": null,
+  "cav": [],
+  "listings": 1
+ },
+ "Common Ground Property": {
   "reviews": null,
   "cav": [],
   "listings": 1
@@ -1743,12 +1748,12 @@
    "level": "office"
   },
   "cav": [],
-  "listings": 38
+  "listings": 39
  },
  "Forge Group Australia": {
   "reviews": null,
   "cav": [],
-  "listings": 90
+  "listings": 91
  },
  "Four Pillars Real Estate": {
   "reviews": null,
@@ -2104,7 +2109,7 @@
  "Hartrick Property Services - Eview": {
   "reviews": null,
   "cav": [],
-  "listings": 2
+  "listings": 3
  },
  "Harvest Realty": {
   "reviews": null,
@@ -2119,7 +2124,7 @@
  "Haven Agents": {
   "reviews": null,
   "cav": [],
-  "listings": 14
+  "listings": 15
  },
  "Hockingstuart Melton": {
   "reviews": null,
@@ -2149,7 +2154,7 @@
  "Hodges - Brighton": {
   "reviews": null,
   "cav": [],
-  "listings": 7
+  "listings": 8
  },
  "Hodges Bentleigh": {
   "reviews": null,
@@ -2159,7 +2164,7 @@
  "Hodges Mentone": {
   "reviews": null,
   "cav": [],
-  "listings": 12
+  "listings": 13
  },
  "Hodges Rye": {
   "reviews": null,
@@ -2184,12 +2189,12 @@
  "House N Keys Real Estate": {
   "reviews": null,
   "cav": [],
-  "listings": 24
+  "listings": 25
  },
  "Hudson Bond": {
   "reviews": null,
   "cav": [],
-  "listings": 33
+  "listings": 34
  },
  "Hunter French Real Estate": {
   "reviews": null,
@@ -2449,7 +2454,7 @@
  "L Real Estate (Melbourne)": {
   "reviews": null,
   "cav": [],
-  "listings": 27
+  "listings": 29
  },
  "L&J Real Estate": {
   "reviews": null,
@@ -2649,7 +2654,7 @@
  "LOCAL: Residential": {
   "reviews": null,
   "cav": [],
-  "listings": 19
+  "listings": 22
  },
  "La Vera Estate Agency - MOONEE PONDS": {
   "reviews": null,
@@ -2684,7 +2689,7 @@
  "Leap Real Estate": {
   "reviews": null,
   "cav": [],
-  "listings": 33
+  "listings": 34
  },
  "Lease a Property": {
   "reviews": null,
@@ -2709,7 +2714,7 @@
  "Linage Pty Ltd": {
   "reviews": null,
   "cav": [],
-  "listings": 19
+  "listings": 20
  },
  "Living Prospect Real Estate": {
   "reviews": null,
@@ -2929,7 +2934,7 @@
  "Maxion Real Estate": {
   "reviews": null,
   "cav": [],
-  "listings": 20
+  "listings": 21
  },
  "McDonald Upton Real Estate": {
   "reviews": {
@@ -3024,7 +3029,7 @@
  "McMullan & Bird Portfolio Management Pty Ltd": {
   "reviews": null,
   "cav": [],
-  "listings": 6
+  "listings": 7
  },
  "McNeill Real Estate": {
   "reviews": null,
@@ -3316,7 +3321,7 @@
  "O'Brien Real Estate - Berwick": {
   "reviews": null,
   "cav": [],
-  "listings": 18
+  "listings": 19
  },
  "O'Brien Real Estate - Narre Warren": {
   "reviews": null,
@@ -3454,7 +3459,7 @@
    "level": "brand"
   },
   "cav": [],
-  "listings": 8
+  "listings": 9
  },
  "OBrien Real Estate Wantirna": {
   "reviews": {
@@ -3593,7 +3598,12 @@
  "Platinum Property Management Group": {
   "reviews": null,
   "cav": [],
-  "listings": 13
+  "listings": 14
+ },
+ "Portland Seaview Real Estate": {
+  "reviews": null,
+  "cav": [],
+  "listings": 1
  },
  "Precinct Estate Agents - CARLTON": {
   "reviews": null,
@@ -4696,7 +4706,7 @@
    "level": "brand"
   },
   "cav": [],
-  "listings": 36
+  "listings": 37
  },
  "Ray White Taylors Lakes": {
   "reviews": {
@@ -4940,7 +4950,7 @@
  "Schroeder & Wallis": {
   "reviews": null,
   "cav": [],
-  "listings": 13
+  "listings": 14
  },
  "Scott Banks Real Estate Group - TOORAK": {
   "reviews": null,
@@ -5026,7 +5036,7 @@
    "level": "brand"
   },
   "cav": [],
-  "listings": 26
+  "listings": 27
  },
  "Stockdale & Leggo Croydon": {
   "reviews": {
@@ -5126,7 +5136,7 @@
  "Student Housing Australia": {
   "reviews": null,
   "cav": [],
-  "listings": 710
+  "listings": 715
  },
  "Super Key Real Estate": {
   "reviews": null,
@@ -5151,7 +5161,7 @@
  "Sweeney Estate Agents Caroline Springs": {
   "reviews": null,
   "cav": [],
-  "listings": 24
+  "listings": 26
  },
  "THE BISI AGENT": {
   "reviews": null,
@@ -5369,7 +5379,7 @@
     "context": "realestate com au and domain com au the agencies are wyndham realty pty ltd trading as barry plant werribee aam realtor pty ltd trading as ray white point cook white lotus property group truganina yousales pty ltd docklands smart six corporation pty ltd trading as prd mildura the agencies were issued with infringements but chose not to pay their fines and h"
    }
   ],
-  "listings": 7
+  "listings": 8
  },
  "Williams Real Estate": {
   "reviews": {
@@ -5417,7 +5427,7 @@
  "Wood n Bricks Real Estate": {
   "reviews": null,
   "cav": [],
-  "listings": 4
+  "listings": 5
  },
  "Woodards (South Eastern)": {
   "reviews": {
