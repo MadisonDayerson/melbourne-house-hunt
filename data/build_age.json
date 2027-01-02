@@ -210,17 +210,6 @@
   "comfort": [],
   "has_text": true
  },
- "6220782": {
-  "lodging": null,
-  "year": 2026,
-  "era": "Brand new",
-  "bucket": "new",
-  "confidence": "stated",
-  "evidence": "\u2026al light Two well-appointed bathrooms Brand new air-conditioners installed throughout\u2026",
-  "renovated": true,
-  "comfort": [],
-  "has_text": true
- },
  "6556832": {
   "lodging": null,
   "year": null,
@@ -2897,6 +2886,7 @@
   "has_text": true
  },
  "6582866": {
+  "lodging": null,
   "year": null,
   "era": "Unknown",
   "bucket": "unknown",
@@ -2909,8 +2899,7 @@
    "Ducted heating",
    "Ducted cooling"
   ],
-  "has_text": true,
-  "lodging": null
+  "has_text": true
  },
  "6581311": {
   "lodging": null,
@@ -3223,17 +3212,6 @@
   ],
   "has_text": true
  },
- "5794142": {
-  "lodging": null,
-  "year": null,
-  "era": "Unknown",
-  "bucket": "unknown",
-  "confidence": null,
-  "evidence": null,
-  "renovated": false,
-  "comfort": [],
-  "has_text": true
- },
  "6516237": {
   "lodging": null,
   "year": null,
@@ -3423,7 +3401,8 @@
   ],
   "has_text": true
  },
- "6582765": {
+ "6574985": {
+  "lodging": null,
   "year": null,
   "era": "Unknown",
   "bucket": "unknown",
@@ -3431,10 +3410,21 @@
   "evidence": null,
   "renovated": false,
   "comfort": [],
-  "has_text": true,
-  "lodging": null
+  "has_text": true
+ },
+ "6582765": {
+  "lodging": null,
+  "year": null,
+  "era": "Unknown",
+  "bucket": "unknown",
+  "confidence": null,
+  "evidence": null,
+  "renovated": false,
+  "comfort": [],
+  "has_text": true
  },
  "6582687": {
+  "lodging": null,
   "year": null,
   "era": "Unknown",
   "bucket": "unknown",
@@ -3444,8 +3434,7 @@
   "comfort": [
    "Split system"
   ],
-  "has_text": true,
-  "lodging": null
+  "has_text": true
  },
  "6582650": {
   "lodging": null,
@@ -3703,19 +3692,6 @@
   "evidence": null,
   "renovated": false,
   "comfort": [],
-  "has_text": true
- },
- "6571611": {
-  "lodging": null,
-  "year": 2026,
-  "era": "Brand new",
-  "bucket": "new",
-  "confidence": "stated",
-  "evidence": "\u2026ssly connected to a formal dining zone Brand-new central kitchen featuring quality Europ\u2026",
-  "renovated": true,
-  "comfort": [
-   "Split system"
-  ],
   "has_text": true
  },
  "6570556": {
@@ -4521,6 +4497,7 @@
   "has_text": true
  },
  "6582746": {
+  "lodging": null,
   "year": null,
   "era": "Unknown",
   "bucket": "unknown",
@@ -4531,10 +4508,10 @@
    "Split system",
    "Dishwasher"
   ],
-  "has_text": true,
-  "lodging": null
+  "has_text": true
  },
  "6582740": {
+  "lodging": null,
   "year": null,
   "era": "Unknown",
   "bucket": "unknown",
@@ -4544,8 +4521,7 @@
   "comfort": [
    "Split system"
   ],
-  "has_text": true,
-  "lodging": null
+  "has_text": true
  },
  "6580349": {
   "lodging": null,
@@ -6227,7 +6203,21 @@
   ],
   "has_text": true
  },
+ "6577192": {
+  "lodging": null,
+  "year": null,
+  "era": "Unknown",
+  "bucket": "unknown",
+  "confidence": null,
+  "evidence": null,
+  "renovated": false,
+  "comfort": [
+   "Air conditioning"
+  ],
+  "has_text": true
+ },
  "5126811": {
+  "lodging": null,
   "year": null,
   "era": "Unknown",
   "bucket": "unknown",
@@ -6238,8 +6228,7 @@
    "Ducted heating",
    "Evaporative cooling"
   ],
-  "has_text": true,
-  "lodging": null
+  "has_text": true
  },
  "6581679": {
   "lodging": null,
@@ -6357,19 +6346,6 @@
   "comfort": [
    "Ducted heating",
    "Dishwasher"
-  ],
-  "has_text": true
- },
- "6577192": {
-  "lodging": null,
-  "year": null,
-  "era": "Unknown",
-  "bucket": "unknown",
-  "confidence": null,
-  "evidence": null,
-  "renovated": false,
-  "comfort": [
-   "Air conditioning"
   ],
   "has_text": true
  },
@@ -8101,6 +8077,7 @@
   "has_text": true
  },
  "6582704": {
+  "lodging": null,
   "year": 2026,
   "era": "Brand new",
   "bucket": "new",
@@ -8111,8 +8088,7 @@
    "Solar",
    "Dishwasher"
   ],
-  "has_text": true,
-  "lodging": null
+  "has_text": true
  },
  "5218111": {
   "lodging": null,
@@ -8766,17 +8742,6 @@
    "Ducted heating",
    "Split system"
   ],
-  "has_text": true
- },
- "6522639": {
-  "lodging": null,
-  "year": 2026,
-  "era": "Brand new",
-  "bucket": "new",
-  "confidence": "stated",
-  "evidence": "\u2026orary design and premium finishes, this brand-new residence, quality built by Thomas Archer, delive\u2026",
-  "renovated": false,
-  "comfort": [],
   "has_text": true
  },
  "5849613": {
@@ -10613,7 +10578,30 @@
   ],
   "has_text": true
  },
+ "6582963": {
+  "year": 2026,
+  "era": "Brand new",
+  "bucket": "new",
+  "confidence": "stated",
+  "evidence": "\u2026nother. IMPORTANT: As this property is brand new, the driveway, front and backyard lands\u2026",
+  "renovated": false,
+  "comfort": [],
+  "has_text": true,
+  "lodging": null
+ },
+ "6582960": {
+  "year": 2026,
+  "era": "Brand new",
+  "bucket": "new",
+  "confidence": "stated",
+  "evidence": "\u202652 611 234. Apply today to secure this brand-new family home in Clyde North! Disclaimer: We have us\u2026",
+  "renovated": false,
+  "comfort": [],
+  "has_text": true,
+  "lodging": null
+ },
  "6582875": {
+  "lodging": null,
   "year": 2012,
   "era": "Likely 2000s or newer (new-estate suburb)",
   "bucket": "modern",
@@ -10626,10 +10614,10 @@
    "Dishwasher",
    "Evaporative"
   ],
-  "has_text": true,
-  "lodging": null
+  "has_text": true
  },
  "6582847": {
+  "lodging": null,
   "year": 2012,
   "era": "Likely 2000s or newer (new-estate suburb)",
   "bucket": "modern",
@@ -10640,10 +10628,10 @@
    "Ducted heating",
    "Evaporative"
   ],
-  "has_text": true,
-  "lodging": null
+  "has_text": true
  },
  "6582808": {
+  "lodging": null,
   "year": 2012,
   "era": "Likely 2000s or newer (new-estate suburb)",
   "bucket": "modern",
@@ -10655,8 +10643,7 @@
    "Split system",
    "Dishwasher"
   ],
-  "has_text": true,
-  "lodging": null
+  "has_text": true
  },
  "6573351": {
   "lodging": null,
@@ -11172,21 +11159,6 @@
   "evidence": null,
   "renovated": false,
   "comfort": [],
-  "has_text": true
- },
- "6572288": {
-  "lodging": null,
-  "year": 2026,
-  "era": "Brand new",
-  "bucket": "new",
-  "confidence": "stated",
-  "evidence": "\u2026and lifestyle. Key Features: - Be the first tenant to move in! - Solar system to reduce ut\u2026",
-  "renovated": false,
-  "comfort": [
-   "Solar",
-   "Split system",
-   "Dishwasher"
-  ],
   "has_text": true
  },
  "6580955": {
@@ -12418,6 +12390,7 @@
   "has_text": true
  },
  "6582785": {
+  "lodging": null,
   "year": 2026,
   "era": "Brand new",
   "bucket": "new",
@@ -12429,8 +12402,7 @@
    "Evaporative cooling",
    "Evaporative"
   ],
-  "has_text": true,
-  "lodging": null
+  "has_text": true
  },
  "6582523": {
   "lodging": null,
@@ -12456,6 +12428,21 @@
   "renovated": true,
   "comfort": [
    "Ducted heating",
+   "Split system",
+   "Dishwasher"
+  ],
+  "has_text": true
+ },
+ "6572288": {
+  "lodging": null,
+  "year": 2026,
+  "era": "Brand new",
+  "bucket": "new",
+  "confidence": "stated",
+  "evidence": "\u2026and lifestyle. Key Features: - Be the first tenant to move in! - Solar system to reduce ut\u2026",
+  "renovated": false,
+  "comfort": [
+   "Solar",
    "Split system",
    "Dishwasher"
   ],
@@ -12794,31 +12781,20 @@
   ],
   "has_text": true
  },
- "5344344": {
-  "lodging": null,
-  "year": 2012,
-  "era": "Likely 2000s or newer (new-estate suburb)",
-  "bucket": "modern",
-  "confidence": "suburb guess",
+ "6582965": {
+  "year": null,
+  "era": "Unknown",
+  "bucket": "unknown",
+  "confidence": null,
   "evidence": null,
   "renovated": false,
   "comfort": [
-   "Solar",
    "Ducted heating",
-   "Split system"
+   "Evaporative cooling",
+   "Dishwasher"
   ],
-  "has_text": true
- },
- "5184203": {
-  "lodging": null,
-  "year": 2012,
-  "era": "Likely 2000s or newer (new-estate suburb)",
-  "bucket": "modern",
-  "confidence": "suburb guess",
-  "evidence": null,
-  "renovated": false,
-  "comfort": [],
-  "has_text": true
+  "has_text": true,
+  "lodging": null
  },
  "6582479": {
   "lodging": null,
@@ -13805,21 +13781,6 @@
   ],
   "has_text": true
  },
- "6533047": {
-  "lodging": null,
-  "year": 2012,
-  "era": "Likely 2000s or newer (new-estate suburb)",
-  "bucket": "modern",
-  "confidence": "suburb guess",
-  "evidence": null,
-  "renovated": false,
-  "comfort": [
-   "Ducted heating",
-   "Ducted cooling",
-   "Ducted"
-  ],
-  "has_text": true
- },
  "6529901": {
   "lodging": null,
   "year": 2026,
@@ -13955,6 +13916,21 @@
   "evidence": null,
   "renovated": false,
   "comfort": [],
+  "has_text": true
+ },
+ "6572146": {
+  "lodging": null,
+  "year": 2012,
+  "era": "Likely 2000s or newer (new-estate suburb)",
+  "bucket": "modern",
+  "confidence": "suburb guess",
+  "evidence": null,
+  "renovated": false,
+  "comfort": [
+   "Ducted heating",
+   "Evaporative cooling",
+   "Dishwasher"
+  ],
   "has_text": true
  },
  "6520256": {
@@ -16117,6 +16093,7 @@
   "has_text": true
  },
  "6582737": {
+  "lodging": null,
   "year": 2026,
   "era": "Brand new",
   "bucket": "new",
@@ -16126,8 +16103,7 @@
   "comfort": [
    "Split system"
   ],
-  "has_text": true,
-  "lodging": null
+  "has_text": true
  },
  "6136810": {
   "lodging": null,
@@ -16540,21 +16516,6 @@
   ],
   "has_text": true
  },
- "6572146": {
-  "lodging": null,
-  "year": 2012,
-  "era": "Likely 2000s or newer (new-estate suburb)",
-  "bucket": "modern",
-  "confidence": "suburb guess",
-  "evidence": null,
-  "renovated": false,
-  "comfort": [
-   "Ducted heating",
-   "Evaporative cooling",
-   "Dishwasher"
-  ],
-  "has_text": true
- },
  "6572119": {
   "lodging": null,
   "year": 2012,
@@ -16667,6 +16628,19 @@
    "Split system",
    "Dishwasher",
    "Air conditioning"
+  ],
+  "has_text": true
+ },
+ "5468913": {
+  "lodging": null,
+  "year": 2026,
+  "era": "Brand new",
+  "bucket": "new",
+  "confidence": "stated",
+  "evidence": "\u2026Outstanding Newly Built Home . This well maintained family home\u2026",
+  "renovated": false,
+  "comfort": [
+   "Ducted heating"
   ],
   "has_text": true
  },
@@ -16973,19 +16947,6 @@
   "renovated": false,
   "comfort": [
    "Dishwasher"
-  ],
-  "has_text": true
- },
- "5468913": {
-  "lodging": null,
-  "year": 2026,
-  "era": "Brand new",
-  "bucket": "new",
-  "confidence": "stated",
-  "evidence": "\u2026Outstanding Newly Built Home . This well maintained family home\u2026",
-  "renovated": false,
-  "comfort": [
-   "Ducted heating"
   ],
   "has_text": true
  },
@@ -20164,6 +20125,7 @@
   "has_text": true
  },
  "6582810": {
+  "lodging": null,
   "year": 2012,
   "era": "Likely 2000s or newer (new-estate suburb)",
   "bucket": "modern",
@@ -20173,8 +20135,7 @@
   "comfort": [
    "Split system"
   ],
-  "has_text": true,
-  "lodging": null
+  "has_text": true
  },
  "6555801": {
   "lodging": null,
@@ -22190,6 +22151,7 @@
   "has_text": true
  },
  "6582811": {
+  "lodging": null,
   "year": null,
   "era": "Unknown",
   "bucket": "unknown",
@@ -22197,8 +22159,7 @@
   "evidence": null,
   "renovated": false,
   "comfort": [],
-  "has_text": true,
-  "lodging": null
+  "has_text": true
  },
  "6554581": {
   "lodging": null,
@@ -22979,6 +22940,17 @@
    "Ducted heating",
    "Split system"
   ],
+  "has_text": true
+ },
+ "6522639": {
+  "lodging": null,
+  "year": 2026,
+  "era": "Brand new",
+  "bucket": "new",
+  "confidence": "stated",
+  "evidence": "\u2026orary design and premium finishes, this brand-new residence, quality built by Thomas Archer, delive\u2026",
+  "renovated": false,
+  "comfort": [],
   "has_text": true
  },
  "6516841": {
@@ -24026,6 +23998,7 @@
   "has_text": true
  },
  "6582733": {
+  "lodging": null,
   "year": null,
   "era": "Unknown",
   "bucket": "unknown",
@@ -24035,8 +24008,7 @@
   "comfort": [
    "Split system"
   ],
-  "has_text": true,
-  "lodging": null
+  "has_text": true
  },
  "6580832": {
   "lodging": null,
@@ -25315,6 +25287,32 @@
   ],
   "has_text": true
  },
+ "5344344": {
+  "lodging": null,
+  "year": 2012,
+  "era": "Likely 2000s or newer (new-estate suburb)",
+  "bucket": "modern",
+  "confidence": "suburb guess",
+  "evidence": null,
+  "renovated": false,
+  "comfort": [
+   "Solar",
+   "Ducted heating",
+   "Split system"
+  ],
+  "has_text": true
+ },
+ "5184203": {
+  "lodging": null,
+  "year": 2012,
+  "era": "Likely 2000s or newer (new-estate suburb)",
+  "bucket": "modern",
+  "confidence": "suburb guess",
+  "evidence": null,
+  "renovated": false,
+  "comfort": [],
+  "has_text": true
+ },
  "6534474": {
   "lodging": null,
   "year": 2026,
@@ -26488,6 +26486,56 @@
   ],
   "has_text": true
  },
+ "6220782": {
+  "lodging": null,
+  "year": 2026,
+  "era": "Brand new",
+  "bucket": "new",
+  "confidence": "stated",
+  "evidence": "\u2026al light Two well-appointed bathrooms Brand new air-conditioners installed throughout\u2026",
+  "renovated": true,
+  "comfort": [],
+  "has_text": true
+ },
+ "5794142": {
+  "lodging": null,
+  "year": null,
+  "era": "Unknown",
+  "bucket": "unknown",
+  "confidence": null,
+  "evidence": null,
+  "renovated": false,
+  "comfort": [],
+  "has_text": true
+ },
+ "6571611": {
+  "lodging": null,
+  "year": 2026,
+  "era": "Brand new",
+  "bucket": "new",
+  "confidence": "stated",
+  "evidence": "\u2026ssly connected to a formal dining zone Brand-new central kitchen featuring quality Europ\u2026",
+  "renovated": true,
+  "comfort": [
+   "Split system"
+  ],
+  "has_text": true
+ },
+ "6533047": {
+  "lodging": null,
+  "year": 2012,
+  "era": "Likely 2000s or newer (new-estate suburb)",
+  "bucket": "modern",
+  "confidence": "suburb guess",
+  "evidence": null,
+  "renovated": false,
+  "comfort": [
+   "Ducted heating",
+   "Ducted cooling",
+   "Ducted"
+  ],
+  "has_text": true
+ },
  "6576686": {
   "lodging": null,
   "year": 2026,
@@ -27529,17 +27577,6 @@
    "Split system",
    "Dishwasher"
   ],
-  "has_text": true
- },
- "6574985": {
-  "lodging": null,
-  "year": null,
-  "era": "Unknown",
-  "bucket": "unknown",
-  "confidence": null,
-  "evidence": null,
-  "renovated": false,
-  "comfort": [],
   "has_text": true
  },
  "6575538": {
@@ -33353,6 +33390,21 @@
   "comfort": [],
   "has_text": true
  },
+ "6562357": {
+  "lodging": null,
+  "year": null,
+  "era": "Unknown",
+  "bucket": "unknown",
+  "confidence": null,
+  "evidence": null,
+  "renovated": true,
+  "comfort": [
+   "Double glazing",
+   "Split system",
+   "Dishwasher"
+  ],
+  "has_text": true
+ },
  "6576963": {
   "lodging": null,
   "year": null,
@@ -33807,20 +33859,6 @@
   "comfort": [
    "Solar",
    "Ducted heating"
-  ],
-  "has_text": true
- },
- "6544880": {
-  "lodging": null,
-  "year": null,
-  "era": "Unknown",
-  "bucket": "unknown",
-  "confidence": null,
-  "evidence": null,
-  "renovated": false,
-  "comfort": [
-   "Split system",
-   "Air conditioning"
   ],
   "has_text": true
  },
@@ -34571,6 +34609,7 @@
   "has_text": true
  },
  "6582817": {
+  "lodging": null,
   "year": null,
   "era": "Unknown",
   "bucket": "unknown",
@@ -34582,8 +34621,7 @@
    "Ducted cooling",
    "Split system"
   ],
-  "has_text": true,
-  "lodging": null
+  "has_text": true
  },
  "6582409": {
   "lodging": null,
@@ -41592,6 +41630,7 @@
   "has_text": true
  },
  "5807990": {
+  "lodging": null,
   "year": 2012,
   "era": "Likely 2000s or newer (new-estate suburb)",
   "bucket": "modern",
@@ -41599,8 +41638,7 @@
   "evidence": null,
   "renovated": false,
   "comfort": [],
-  "has_text": true,
-  "lodging": null
+  "has_text": true
  },
  "6580721": {
   "lodging": null,
@@ -43363,19 +43401,6 @@
   "renovated": false,
   "comfort": [
    "Dishwasher"
-  ],
-  "has_text": true
- },
- "2758736": {
-  "lodging": null,
-  "year": null,
-  "era": "Unknown",
-  "bucket": "unknown",
-  "confidence": null,
-  "evidence": null,
-  "renovated": false,
-  "comfort": [
-   "Ducted heating"
   ],
   "has_text": true
  },
@@ -47858,6 +47883,17 @@
   "comfort": [],
   "has_text": true
  },
+ "6582930": {
+  "year": null,
+  "era": "Unknown",
+  "bucket": "unknown",
+  "confidence": null,
+  "evidence": null,
+  "renovated": false,
+  "comfort": [],
+  "has_text": true,
+  "lodging": null
+ },
  "6582308": {
   "lodging": null,
   "year": null,
@@ -50030,6 +50066,17 @@
    "Dishwasher"
   ],
   "has_text": true
+ },
+ "6256261": {
+  "year": null,
+  "era": "Unknown",
+  "bucket": "unknown",
+  "confidence": null,
+  "evidence": null,
+  "renovated": false,
+  "comfort": [],
+  "has_text": true,
+  "lodging": null
  },
  "6536688": {
   "lodging": null,
@@ -52246,6 +52293,21 @@
   "comfort": [],
   "has_text": true
  },
+ "6514494": {
+  "lodging": null,
+  "year": null,
+  "era": "Unknown",
+  "bucket": "unknown",
+  "confidence": null,
+  "evidence": null,
+  "renovated": false,
+  "comfort": [
+   "Solar",
+   "Split system",
+   "Dishwasher"
+  ],
+  "has_text": true
+ },
  "6572625": {
   "lodging": null,
   "year": null,
@@ -53275,20 +53337,6 @@
   "comfort": [
    "Dishwasher",
    "Insulation mentioned"
-  ],
-  "has_text": true
- },
- "6186957": {
-  "lodging": null,
-  "year": 2026,
-  "era": "Brand new",
-  "bucket": "new",
-  "confidence": "stated",
-  "evidence": "\u2026(copy and paste link in your browser) Newly completed townhouse of the highest quality. Craft\u2026",
-  "renovated": false,
-  "comfort": [
-   "Split system",
-   "Dishwasher"
   ],
   "has_text": true
  },
@@ -54731,6 +54779,7 @@
   "has_text": true
  },
  "6582766": {
+  "lodging": null,
   "year": 2012,
   "era": "Likely 2000s or newer (new-estate suburb)",
   "bucket": "modern",
@@ -54742,8 +54791,7 @@
    "Evaporative cooling",
    "Dishwasher"
   ],
-  "has_text": true,
-  "lodging": null
+  "has_text": true
  },
  "6130379": {
   "lodging": null,
@@ -55921,6 +55969,7 @@
   "has_text": true
  },
  "6582764": {
+  "lodging": null,
   "year": null,
   "era": "Unknown",
   "bucket": "unknown",
@@ -55931,8 +55980,7 @@
    "Split system",
    "Dishwasher"
   ],
-  "has_text": true,
-  "lodging": null
+  "has_text": true
  },
  "6575304": {
   "lodging": null,
@@ -59346,6 +59394,34 @@
   "comfort": [],
   "has_text": true
  },
+ "6582989": {
+  "year": 1930,
+  "era": "Interwar (1918\u20131940)",
+  "bucket": "period",
+  "confidence": "style",
+  "evidence": "\u2026ly presented family home is filled with Art Deco charm including beautiful high ceilings\u2026",
+  "renovated": true,
+  "comfort": [
+   "Split system",
+   "Dishwasher"
+  ],
+  "has_text": true,
+  "lodging": null
+ },
+ "6572041": {
+  "lodging": null,
+  "year": null,
+  "era": "Unknown",
+  "bucket": "unknown",
+  "confidence": null,
+  "evidence": null,
+  "renovated": false,
+  "comfort": [
+   "Ducted heating",
+   "Dishwasher"
+  ],
+  "has_text": true
+ },
  "6580950": {
   "lodging": null,
   "year": null,
@@ -60603,6 +60679,7 @@
   "has_text": true
  },
  "5150676": {
+  "lodging": null,
   "year": null,
   "era": "Unknown",
   "bucket": "unknown",
@@ -60612,8 +60689,7 @@
   "comfort": [
    "Split system"
   ],
-  "has_text": true,
-  "lodging": null
+  "has_text": true
  },
  "6581654": {
   "lodging": null,
@@ -62579,6 +62655,17 @@
   ],
   "has_text": true
  },
+ "6582990": {
+  "year": null,
+  "era": "Unknown",
+  "bucket": "unknown",
+  "confidence": null,
+  "evidence": null,
+  "renovated": false,
+  "comfort": [],
+  "has_text": true,
+  "lodging": null
+ },
  "6582337": {
   "lodging": null,
   "year": null,
@@ -64433,6 +64520,47 @@
   ],
   "has_text": true
  },
+ "6544880": {
+  "lodging": null,
+  "year": null,
+  "era": "Unknown",
+  "bucket": "unknown",
+  "confidence": null,
+  "evidence": null,
+  "renovated": false,
+  "comfort": [
+   "Split system",
+   "Air conditioning"
+  ],
+  "has_text": true
+ },
+ "2758736": {
+  "lodging": null,
+  "year": null,
+  "era": "Unknown",
+  "bucket": "unknown",
+  "confidence": null,
+  "evidence": null,
+  "renovated": false,
+  "comfort": [
+   "Ducted heating"
+  ],
+  "has_text": true
+ },
+ "6186957": {
+  "lodging": null,
+  "year": 2026,
+  "era": "Brand new",
+  "bucket": "new",
+  "confidence": "stated",
+  "evidence": "\u2026(copy and paste link in your browser) Newly completed townhouse of the highest quality. Craft\u2026",
+  "renovated": false,
+  "comfort": [
+   "Split system",
+   "Dishwasher"
+  ],
+  "has_text": true
+ },
  "6582599": {
   "lodging": null,
   "year": 2012,
@@ -65641,21 +65769,6 @@
   ],
   "has_text": true
  },
- "6562357": {
-  "lodging": null,
-  "year": null,
-  "era": "Unknown",
-  "bucket": "unknown",
-  "confidence": null,
-  "evidence": null,
-  "renovated": true,
-  "comfort": [
-   "Double glazing",
-   "Split system",
-   "Dishwasher"
-  ],
-  "has_text": true
- },
  "6319234": {
   "lodging": null,
   "year": null,
@@ -66066,20 +66179,6 @@
   "comfort": [
    "Ducted heating",
    "Evaporative cooling",
-   "Dishwasher"
-  ],
-  "has_text": true
- },
- "6572041": {
-  "lodging": null,
-  "year": null,
-  "era": "Unknown",
-  "bucket": "unknown",
-  "confidence": null,
-  "evidence": null,
-  "renovated": false,
-  "comfort": [
-   "Ducted heating",
    "Dishwasher"
   ],
   "has_text": true
@@ -66744,21 +66843,6 @@
   "renovated": false,
   "comfort": [
    "Split system"
-  ],
-  "has_text": true
- },
- "6514494": {
-  "lodging": null,
-  "year": null,
-  "era": "Unknown",
-  "bucket": "unknown",
-  "confidence": null,
-  "evidence": null,
-  "renovated": false,
-  "comfort": [
-   "Solar",
-   "Split system",
-   "Dishwasher"
   ],
   "has_text": true
  },
@@ -72865,19 +72949,6 @@
   ],
   "has_text": true
  },
- "6545392": {
-  "lodging": null,
-  "year": null,
-  "era": "Unknown",
-  "bucket": "unknown",
-  "confidence": null,
-  "evidence": null,
-  "renovated": false,
-  "comfort": [
-   "Reverse cycle"
-  ],
-  "has_text": true
- },
  "6538326": {
   "lodging": null,
   "year": 1890,
@@ -72901,6 +72972,7 @@
   "has_text": true
  },
  "1314776": {
+  "lodging": null,
   "year": null,
   "era": "Unknown",
   "bucket": "unknown",
@@ -72908,8 +72980,7 @@
   "evidence": null,
   "renovated": false,
   "comfort": [],
-  "has_text": true,
-  "lodging": null
+  "has_text": true
  },
  "6394917": {
   "lodging": null,
@@ -73530,20 +73601,6 @@
   "renovated": false,
   "comfort": [
    "Split system"
-  ],
-  "has_text": true
- },
- "6563175": {
-  "lodging": null,
-  "year": null,
-  "era": "Unknown",
-  "bucket": "unknown",
-  "confidence": null,
-  "evidence": null,
-  "renovated": true,
-  "comfort": [
-   "Split system",
-   "Dishwasher"
   ],
   "has_text": true
  },
@@ -74694,6 +74751,7 @@
   "has_text": true
  },
  "6582813": {
+  "lodging": null,
   "year": null,
   "era": "Unknown",
   "bucket": "unknown",
@@ -74704,10 +74762,10 @@
    "Ducted heating",
    "Split system"
   ],
-  "has_text": true,
-  "lodging": null
+  "has_text": true
  },
  "6582754": {
+  "lodging": null,
   "year": null,
   "era": "Unknown",
   "bucket": "unknown",
@@ -74718,8 +74776,7 @@
    "Ducted heating",
    "Dishwasher"
   ],
-  "has_text": true,
-  "lodging": null
+  "has_text": true
  },
  "4583690": {
   "lodging": null,
@@ -75108,6 +75165,7 @@
   "has_text": true
  },
  "6582779": {
+  "lodging": null,
   "year": null,
   "era": "Unknown",
   "bucket": "unknown",
@@ -75115,8 +75173,7 @@
   "evidence": null,
   "renovated": false,
   "comfort": [],
-  "has_text": true,
-  "lodging": null
+  "has_text": true
  },
  "6580900": {
   "lodging": null,
@@ -76521,6 +76578,20 @@
   ],
   "has_text": true
  },
+ "6522135": {
+  "lodging": null,
+  "year": null,
+  "era": "Unknown",
+  "bucket": "unknown",
+  "confidence": null,
+  "evidence": null,
+  "renovated": true,
+  "comfort": [
+   "Ducted heating",
+   "Split system"
+  ],
+  "has_text": true
+ },
  "6186984": {
   "lodging": null,
   "year": null,
@@ -77893,19 +77964,6 @@
   ],
   "has_text": true
  },
- "6465149": {
-  "lodging": null,
-  "year": null,
-  "era": "Unknown",
-  "bucket": "unknown",
-  "confidence": null,
-  "evidence": null,
-  "renovated": true,
-  "comfort": [
-   "Split system"
-  ],
-  "has_text": true
- },
  "6158591": {
   "lodging": null,
   "year": null,
@@ -79171,6 +79229,7 @@
   "has_text": true
  },
  "6582710": {
+  "lodging": null,
   "year": null,
   "era": "Unknown",
   "bucket": "unknown",
@@ -79181,8 +79240,7 @@
    "Split system",
    "Dishwasher"
   ],
-  "has_text": true,
-  "lodging": null
+  "has_text": true
  },
  "6582703": {
   "lodging": null,
@@ -80343,6 +80401,11 @@
   "has_text": true
  },
  "3434769": {
+  "lodging": [
+   "student",
+   "Student accommodation",
+   "\u2026Student Accommodation 1 min walk to Deakin . Purpose Built Student Only\u2026"
+  ],
   "year": null,
   "era": "Unknown",
   "bucket": "unknown",
@@ -80350,12 +80413,7 @@
   "evidence": null,
   "renovated": false,
   "comfort": [],
-  "has_text": true,
-  "lodging": [
-   "student",
-   "Student accommodation",
-   "\u2026Student Accommodation 1 min walk to Deakin . Purpose Built Student Only\u2026"
-  ]
+  "has_text": true
  },
  "848741": {
   "lodging": [
@@ -81708,6 +81766,7 @@
   "has_text": true
  },
  "6582741": {
+  "lodging": null,
   "year": 2023,
   "era": "Near new (about 1\u20135 years)",
   "bucket": "new",
@@ -81715,10 +81774,10 @@
   "evidence": "\u2026Welcome to Ripponlea Village . Near new apartment with stunning easterly views.\u2026",
   "renovated": false,
   "comfort": [],
-  "has_text": true,
-  "lodging": null
+  "has_text": true
  },
  "6582731": {
+  "lodging": null,
   "year": null,
   "era": "Unknown",
   "bucket": "unknown",
@@ -81726,8 +81785,7 @@
   "evidence": null,
   "renovated": false,
   "comfort": [],
-  "has_text": true,
-  "lodging": null
+  "has_text": true
  },
  "6577604": {
   "lodging": null,
@@ -84706,6 +84764,7 @@
   "has_text": true
  },
  "6582747": {
+  "lodging": null,
   "year": null,
   "era": "Unknown",
   "bucket": "unknown",
@@ -84713,10 +84772,10 @@
   "evidence": null,
   "renovated": false,
   "comfort": [],
-  "has_text": true,
-  "lodging": null
+  "has_text": true
  },
  "6582738": {
+  "lodging": null,
   "year": null,
   "era": "Unknown",
   "bucket": "unknown",
@@ -84726,8 +84785,7 @@
   "comfort": [
    "Dishwasher"
   ],
-  "has_text": true,
-  "lodging": null
+  "has_text": true
  },
  "6467662": {
   "lodging": null,
@@ -86217,6 +86275,7 @@
   "has_text": true
  },
  "6582723": {
+  "lodging": null,
   "year": null,
   "era": "Unknown",
   "bucket": "unknown",
@@ -86226,10 +86285,10 @@
   "comfort": [
    "Split system"
   ],
-  "has_text": true,
-  "lodging": null
+  "has_text": true
  },
  "6582719": {
+  "lodging": null,
   "year": null,
   "era": "Unknown",
   "bucket": "unknown",
@@ -86240,8 +86299,7 @@
    "Double glazing",
    "Split system"
   ],
-  "has_text": true,
-  "lodging": null
+  "has_text": true
  },
  "6551596": {
   "lodging": null,
@@ -86438,19 +86496,6 @@
   "comfort": [
    "Split system",
    "Dishwasher"
-  ],
-  "has_text": true
- },
- "6522560": {
-  "lodging": null,
-  "year": null,
-  "era": "Unknown",
-  "bucket": "unknown",
-  "confidence": null,
-  "evidence": null,
-  "renovated": true,
-  "comfort": [
-   "Split system"
   ],
   "has_text": true
  },
@@ -86950,7 +86995,21 @@
   "comfort": [],
   "has_text": true
  },
+ "6582964": {
+  "year": null,
+  "era": "Unknown",
+  "bucket": "unknown",
+  "confidence": null,
+  "evidence": null,
+  "renovated": false,
+  "comfort": [
+   "Dishwasher"
+  ],
+  "has_text": true,
+  "lodging": null
+ },
  "6582857": {
+  "lodging": null,
   "year": null,
   "era": "Unknown",
   "bucket": "unknown",
@@ -86958,10 +87017,10 @@
   "evidence": null,
   "renovated": false,
   "comfort": [],
-  "has_text": true,
-  "lodging": null
+  "has_text": true
  },
  "5529489": {
+  "lodging": null,
   "year": 2023,
   "era": "Near new (about 1\u20135 years)",
   "bucket": "new",
@@ -86969,8 +87028,7 @@
   "evidence": "\u2026Near New Spacious Furnished - Woolworth Downstai\u2026",
   "renovated": false,
   "comfort": [],
-  "has_text": true,
-  "lodging": null
+  "has_text": true
  },
  "6582570": {
   "lodging": null,
@@ -90455,6 +90513,11 @@
   "has_text": true
  },
  "4211143": {
+  "lodging": [
+   "student",
+   "Student accommodation",
+   "\u2026Student Accommodation Only in Footscray . LARGER THAN USUAL STUDENT ON\u2026"
+  ],
   "year": null,
   "era": "Unknown",
   "bucket": "unknown",
@@ -90462,14 +90525,14 @@
   "evidence": null,
   "renovated": false,
   "comfort": [],
-  "has_text": true,
+  "has_text": true
+ },
+ "2620134": {
   "lodging": [
    "student",
    "Student accommodation",
-   "\u2026Student Accommodation Only in Footscray . LARGER THAN USUAL STUDENT ON\u2026"
-  ]
- },
- "2620134": {
+   "\u2026Purpose Built Student Only Accommodation. . LOCATION LARGER THAN USU\u2026"
+  ],
   "year": null,
   "era": "Unknown",
   "bucket": "unknown",
@@ -90479,14 +90542,14 @@
   "comfort": [
    "Split system"
   ],
-  "has_text": true,
+  "has_text": true
+ },
+ "835123": {
   "lodging": [
    "student",
    "Student accommodation",
-   "\u2026Purpose Built Student Only Accommodation. . LOCATION LARGER THAN USU\u2026"
-  ]
- },
- "835123": {
+   "\u2026Purpose Built Student Only Accommodation . LARGER THAN USUAL STUDENT ON\u2026"
+  ],
   "year": null,
   "era": "Unknown",
   "bucket": "unknown",
@@ -90494,14 +90557,10 @@
   "evidence": null,
   "renovated": false,
   "comfort": [],
-  "has_text": true,
-  "lodging": [
-   "student",
-   "Student accommodation",
-   "\u2026Purpose Built Student Only Accommodation . LARGER THAN USUAL STUDENT ON\u2026"
-  ]
+  "has_text": true
  },
  "6582770": {
+  "lodging": null,
   "year": null,
   "era": "Unknown",
   "bucket": "unknown",
@@ -90511,8 +90570,7 @@
   "comfort": [
    "Dishwasher"
   ],
-  "has_text": true,
-  "lodging": null
+  "has_text": true
  },
  "6582675": {
   "lodging": null,
@@ -91821,6 +91879,7 @@
   "has_text": true
  },
  "6582867": {
+  "lodging": null,
   "year": null,
   "era": "Unknown",
   "bucket": "unknown",
@@ -91828,10 +91887,10 @@
   "evidence": null,
   "renovated": true,
   "comfort": [],
-  "has_text": true,
-  "lodging": null
+  "has_text": true
  },
  "6582784": {
+  "lodging": null,
   "year": null,
   "era": "Unknown",
   "bucket": "unknown",
@@ -91839,8 +91898,7 @@
   "evidence": null,
   "renovated": false,
   "comfort": [],
-  "has_text": true,
-  "lodging": null
+  "has_text": true
  },
  "6582677": {
   "lodging": null,
@@ -92674,6 +92732,7 @@
   "has_text": true
  },
  "6582760": {
+  "lodging": null,
   "year": null,
   "era": "Unknown",
   "bucket": "unknown",
@@ -92684,8 +92743,7 @@
    "Split system",
    "Dishwasher"
   ],
-  "has_text": true,
-  "lodging": null
+  "has_text": true
  },
  "6582622": {
   "lodging": null,
@@ -93929,6 +93987,7 @@
   "has_text": true
  },
  "5766428": {
+  "lodging": null,
   "year": null,
   "era": "Unknown",
   "bucket": "unknown",
@@ -93938,8 +93997,7 @@
   "comfort": [
    "Split system"
   ],
-  "has_text": true,
-  "lodging": null
+  "has_text": true
  },
  "4827714": {
   "lodging": null,
@@ -94802,6 +94860,7 @@
   "has_text": true
  },
  "6582786": {
+  "lodging": null,
   "year": null,
   "era": "Unknown",
   "bucket": "unknown",
@@ -94812,8 +94871,7 @@
    "Ducted heating",
    "Dishwasher"
   ],
-  "has_text": true,
-  "lodging": null
+  "has_text": true
  },
  "5509598": {
   "lodging": null,
@@ -95633,6 +95691,7 @@
   "has_text": true
  },
  "6218751": {
+  "lodging": null,
   "year": null,
   "era": "Unknown",
   "bucket": "unknown",
@@ -95644,8 +95703,7 @@
    "Split system",
    "Dishwasher"
   ],
-  "has_text": true,
-  "lodging": null
+  "has_text": true
  },
  "6575234": {
   "lodging": null,
@@ -96622,6 +96680,7 @@
   "has_text": true
  },
  "6582831": {
+  "lodging": null,
   "year": null,
   "era": "Unknown",
   "bucket": "unknown",
@@ -96632,8 +96691,7 @@
    "Split system",
    "Dishwasher"
   ],
-  "has_text": true,
-  "lodging": null
+  "has_text": true
  },
  "6578235": {
   "lodging": null,
@@ -96704,6 +96762,7 @@
   "has_text": true
  },
  "6582807": {
+  "lodging": null,
   "year": null,
   "era": "Unknown",
   "bucket": "unknown",
@@ -96711,8 +96770,7 @@
   "evidence": null,
   "renovated": false,
   "comfort": [],
-  "has_text": true,
-  "lodging": null
+  "has_text": true
  },
  "6572357": {
   "lodging": null,
@@ -98380,6 +98438,19 @@
   ],
   "has_text": true
  },
+ "6582935": {
+  "year": null,
+  "era": "Unknown",
+  "bucket": "unknown",
+  "confidence": null,
+  "evidence": null,
+  "renovated": false,
+  "comfort": [
+   "Split system"
+  ],
+  "has_text": true,
+  "lodging": null
+ },
  "6575483": {
   "lodging": null,
   "year": null,
@@ -98465,6 +98536,7 @@
   "has_text": true
  },
  "6582735": {
+  "lodging": null,
   "year": null,
   "era": "Unknown",
   "bucket": "unknown",
@@ -98472,8 +98544,7 @@
   "evidence": null,
   "renovated": false,
   "comfort": [],
-  "has_text": true,
-  "lodging": null
+  "has_text": true
  },
  "5517547": {
   "lodging": null,
@@ -100485,6 +100556,20 @@
   ],
   "has_text": true
  },
+ "6582969": {
+  "year": null,
+  "era": "Unknown",
+  "bucket": "unknown",
+  "confidence": null,
+  "evidence": null,
+  "renovated": true,
+  "comfort": [
+   "Dishwasher",
+   "Air conditioning"
+  ],
+  "has_text": true,
+  "lodging": null
+ },
  "5660909": {
   "lodging": null,
   "year": null,
@@ -100645,17 +100730,6 @@
   ],
   "has_text": true
  },
- "6545409": {
-  "lodging": null,
-  "year": null,
-  "era": "Unknown",
-  "bucket": "unknown",
-  "confidence": null,
-  "evidence": null,
-  "renovated": false,
-  "comfort": [],
-  "has_text": true
- },
  "6548405": {
   "lodging": null,
   "year": null,
@@ -100694,6 +100768,7 @@
   "has_text": true
  },
  "6582727": {
+  "lodging": null,
   "year": null,
   "era": "Unknown",
   "bucket": "unknown",
@@ -100704,8 +100779,7 @@
    "Double glazing",
    "Dishwasher"
   ],
-  "has_text": true,
-  "lodging": null
+  "has_text": true
  },
  "4008745": {
   "lodging": null,
@@ -101020,6 +101094,7 @@
   "has_text": true
  },
  "6582864": {
+  "lodging": null,
   "year": null,
   "era": "Unknown",
   "bucket": "unknown",
@@ -101029,10 +101104,10 @@
   "comfort": [
    "Split system"
   ],
-  "has_text": true,
-  "lodging": null
+  "has_text": true
  },
  "6582829": {
+  "lodging": null,
   "year": null,
   "era": "Unknown",
   "bucket": "unknown",
@@ -101040,8 +101115,7 @@
   "evidence": null,
   "renovated": false,
   "comfort": [],
-  "has_text": true,
-  "lodging": null
+  "has_text": true
  },
  "5331878": {
   "lodging": null,
@@ -101475,6 +101549,7 @@
   "has_text": true
  },
  "6582713": {
+  "lodging": null,
   "year": null,
   "era": "Unknown",
   "bucket": "unknown",
@@ -101485,8 +101560,7 @@
    "Ducted heating",
    "Ducted"
   ],
-  "has_text": true,
-  "lodging": null
+  "has_text": true
  },
  "6580943": {
   "lodging": null,
@@ -101839,6 +101913,7 @@
   "has_text": true
  },
  "803233": {
+  "lodging": null,
   "year": null,
   "era": "Unknown",
   "bucket": "unknown",
@@ -101846,8 +101921,7 @@
   "evidence": null,
   "renovated": false,
   "comfort": [],
-  "has_text": true,
-  "lodging": null
+  "has_text": true
  },
  "6582645": {
   "lodging": null,
@@ -106554,6 +106628,19 @@
   "comfort": [],
   "has_text": true
  },
+ "6582915": {
+  "year": null,
+  "era": "Unknown",
+  "bucket": "unknown",
+  "confidence": null,
+  "evidence": null,
+  "renovated": false,
+  "comfort": [
+   "Split system"
+  ],
+  "has_text": true,
+  "lodging": null
+ },
  "6581675": {
   "lodging": null,
   "year": null,
@@ -108707,6 +108794,7 @@
   "has_text": true
  },
  "6582721": {
+  "lodging": null,
   "year": null,
   "era": "Unknown",
   "bucket": "unknown",
@@ -108717,8 +108805,7 @@
    "Split system",
    "Dishwasher"
   ],
-  "has_text": true,
-  "lodging": null
+  "has_text": true
  },
  "4557273": {
   "lodging": null,
@@ -110614,6 +110701,7 @@
   "has_text": true
  },
  "5201718": {
+  "lodging": null,
   "year": null,
   "era": "Unknown",
   "bucket": "unknown",
@@ -110624,8 +110712,7 @@
    "Split system",
    "Dishwasher"
   ],
-  "has_text": true,
-  "lodging": null
+  "has_text": true
  },
  "4886354": {
   "lodging": null,
@@ -111097,7 +111184,21 @@
   ],
   "has_text": true
  },
+ "6582962": {
+  "year": null,
+  "era": "Unknown",
+  "bucket": "unknown",
+  "confidence": null,
+  "evidence": null,
+  "renovated": false,
+  "comfort": [
+   "Dishwasher"
+  ],
+  "has_text": true,
+  "lodging": null
+ },
  "6582890": {
+  "lodging": null,
   "year": null,
   "era": "Unknown",
   "bucket": "unknown",
@@ -111108,10 +111209,10 @@
    "Split system",
    "Dishwasher"
   ],
-  "has_text": true,
-  "lodging": null
+  "has_text": true
  },
  "5079006": {
+  "lodging": null,
   "year": null,
   "era": "Unknown",
   "bucket": "unknown",
@@ -111119,10 +111220,10 @@
   "evidence": null,
   "renovated": false,
   "comfort": [],
-  "has_text": true,
-  "lodging": null
+  "has_text": true
  },
  "4221655": {
+  "lodging": null,
   "year": null,
   "era": "Unknown",
   "bucket": "unknown",
@@ -111130,10 +111231,10 @@
   "evidence": null,
   "renovated": false,
   "comfort": [],
-  "has_text": true,
-  "lodging": null
+  "has_text": true
  },
  "5832123": {
+  "lodging": null,
   "year": null,
   "era": "Unknown",
   "bucket": "unknown",
@@ -111143,10 +111244,10 @@
   "comfort": [
    "Split system"
   ],
-  "has_text": true,
-  "lodging": null
+  "has_text": true
  },
  "6582718": {
+  "lodging": null,
   "year": null,
   "era": "Unknown",
   "bucket": "unknown",
@@ -111154,8 +111255,7 @@
   "evidence": null,
   "renovated": false,
   "comfort": [],
-  "has_text": true,
-  "lodging": null
+  "has_text": true
  },
  "6582708": {
   "lodging": null,
@@ -116408,17 +116508,6 @@
   "comfort": [],
   "has_text": true
  },
- "6531378": {
-  "lodging": null,
-  "year": null,
-  "era": "Unknown",
-  "bucket": "unknown",
-  "confidence": null,
-  "evidence": null,
-  "renovated": false,
-  "comfort": [],
-  "has_text": true
- },
  "6531265": {
   "lodging": null,
   "year": null,
@@ -119371,20 +119460,6 @@
   ],
   "has_text": true
  },
- "5787287": {
-  "lodging": null,
-  "year": null,
-  "era": "Unknown",
-  "bucket": "unknown",
-  "confidence": null,
-  "evidence": null,
-  "renovated": true,
-  "comfort": [
-   "Split system",
-   "Dishwasher"
-  ],
-  "has_text": true
- },
  "6560456": {
   "lodging": null,
   "year": null,
@@ -120661,6 +120736,20 @@
   ],
   "has_text": true
  },
+ "4501498": {
+  "lodging": null,
+  "year": null,
+  "era": "Unknown",
+  "bucket": "unknown",
+  "confidence": null,
+  "evidence": null,
+  "renovated": false,
+  "comfort": [
+   "Split system",
+   "Dishwasher"
+  ],
+  "has_text": true
+ },
  "6582716": {
   "lodging": null,
   "year": null,
@@ -120794,20 +120883,6 @@
    "Dishwasher",
    "Gas",
    "Air conditioning"
-  ],
-  "has_text": true
- },
- "4501498": {
-  "lodging": null,
-  "year": null,
-  "era": "Unknown",
-  "bucket": "unknown",
-  "confidence": null,
-  "evidence": null,
-  "renovated": false,
-  "comfort": [
-   "Split system",
-   "Dishwasher"
   ],
   "has_text": true
  },
@@ -121029,6 +121104,7 @@
   "has_text": true
  },
  "5710823": {
+  "lodging": null,
   "year": null,
   "era": "Unknown",
   "bucket": "unknown",
@@ -121038,8 +121114,7 @@
   "comfort": [
    "Dishwasher"
   ],
-  "has_text": true,
-  "lodging": null
+  "has_text": true
  },
  "6582705": {
   "lodging": null,
@@ -123003,6 +123078,7 @@
   "has_text": true
  },
  "6582835": {
+  "lodging": null,
   "year": null,
   "era": "Unknown",
   "bucket": "unknown",
@@ -123012,8 +123088,7 @@
   "comfort": [
    "Split system"
   ],
-  "has_text": true,
-  "lodging": null
+  "has_text": true
  },
  "803422": {
   "lodging": [
@@ -123872,19 +123947,6 @@
    "Student accommodation",
    "\u2026VICINITY apartments - Student Accommodation Clayton . Open For Inspection : Please refer to h\u2026"
   ],
-  "year": null,
-  "era": "Unknown",
-  "bucket": "unknown",
-  "confidence": null,
-  "evidence": null,
-  "renovated": false,
-  "comfort": [
-   "Split system"
-  ],
-  "has_text": true
- },
- "6533698": {
-  "lodging": null,
   "year": null,
   "era": "Unknown",
   "bucket": "unknown",
@@ -125248,6 +125310,19 @@
   "comfort": [],
   "has_text": true
  },
+ "6582993": {
+  "year": null,
+  "era": "Unknown",
+  "bucket": "unknown",
+  "confidence": null,
+  "evidence": null,
+  "renovated": false,
+  "comfort": [
+   "Split system"
+  ],
+  "has_text": true,
+  "lodging": null
+ },
  "6574765": {
   "lodging": null,
   "year": null,
@@ -125547,6 +125622,7 @@
   "has_text": true
  },
  "6582818": {
+  "lodging": null,
   "year": null,
   "era": "Unknown",
   "bucket": "unknown",
@@ -125557,10 +125633,10 @@
    "Double glazing",
    "Split system"
   ],
-  "has_text": true,
-  "lodging": null
+  "has_text": true
  },
  "6582815": {
+  "lodging": null,
   "year": null,
   "era": "Unknown",
   "bucket": "unknown",
@@ -125571,10 +125647,10 @@
    "Double glazing",
    "Split system"
   ],
-  "has_text": true,
-  "lodging": null
+  "has_text": true
  },
  "6582814": {
+  "lodging": null,
   "year": null,
   "era": "Unknown",
   "bucket": "unknown",
@@ -125585,8 +125661,7 @@
    "Double glazing",
    "Split system"
   ],
-  "has_text": true,
-  "lodging": null
+  "has_text": true
  },
  "6577618": {
   "lodging": null,
@@ -126004,6 +126079,108 @@
   "evidence": null,
   "renovated": false,
   "comfort": [],
+  "has_text": true
+ },
+ "6545392": {
+  "lodging": null,
+  "year": null,
+  "era": "Unknown",
+  "bucket": "unknown",
+  "confidence": null,
+  "evidence": null,
+  "renovated": false,
+  "comfort": [
+   "Reverse cycle"
+  ],
+  "has_text": true
+ },
+ "6563175": {
+  "lodging": null,
+  "year": null,
+  "era": "Unknown",
+  "bucket": "unknown",
+  "confidence": null,
+  "evidence": null,
+  "renovated": true,
+  "comfort": [
+   "Split system",
+   "Dishwasher"
+  ],
+  "has_text": true
+ },
+ "6465149": {
+  "lodging": null,
+  "year": null,
+  "era": "Unknown",
+  "bucket": "unknown",
+  "confidence": null,
+  "evidence": null,
+  "renovated": true,
+  "comfort": [
+   "Split system"
+  ],
+  "has_text": true
+ },
+ "6522560": {
+  "lodging": null,
+  "year": null,
+  "era": "Unknown",
+  "bucket": "unknown",
+  "confidence": null,
+  "evidence": null,
+  "renovated": true,
+  "comfort": [
+   "Split system"
+  ],
+  "has_text": true
+ },
+ "6545409": {
+  "lodging": null,
+  "year": null,
+  "era": "Unknown",
+  "bucket": "unknown",
+  "confidence": null,
+  "evidence": null,
+  "renovated": false,
+  "comfort": [],
+  "has_text": true
+ },
+ "6531378": {
+  "lodging": null,
+  "year": null,
+  "era": "Unknown",
+  "bucket": "unknown",
+  "confidence": null,
+  "evidence": null,
+  "renovated": false,
+  "comfort": [],
+  "has_text": true
+ },
+ "5787287": {
+  "lodging": null,
+  "year": null,
+  "era": "Unknown",
+  "bucket": "unknown",
+  "confidence": null,
+  "evidence": null,
+  "renovated": true,
+  "comfort": [
+   "Split system",
+   "Dishwasher"
+  ],
+  "has_text": true
+ },
+ "6533698": {
+  "lodging": null,
+  "year": null,
+  "era": "Unknown",
+  "bucket": "unknown",
+  "confidence": null,
+  "evidence": null,
+  "renovated": false,
+  "comfort": [
+   "Split system"
+  ],
   "has_text": true
  },
  "6545528": {
@@ -128615,20 +128792,6 @@
   "comfort": [
    "Split system",
    "Dishwasher"
-  ],
-  "has_text": true
- },
- "6522135": {
-  "lodging": null,
-  "year": null,
-  "era": "Unknown",
-  "bucket": "unknown",
-  "confidence": null,
-  "evidence": null,
-  "renovated": true,
-  "comfort": [
-   "Ducted heating",
-   "Split system"
   ],
   "has_text": true
  },
